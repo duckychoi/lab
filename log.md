@@ -6019,3 +6019,7 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - 후속 후보: KRAFTON/Raon-1-mini(트리거 있음 — 다음 배치 기대)
 
 <!-- logged at 2026-11-28 09:38:51 -->
+
+## [2026-11-29 09:19:16] ingest | 대기 항목 없음
+
+<!-- logged at 2026-11-29 09:19:16 -->

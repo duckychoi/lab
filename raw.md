@@ -1361,3 +1361,72 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 🟡 krea/Krea-2-Turbo(85,374 · 생성 2026-06 · 최종 수정 07-24)는 **무트리거 재부상**이라 [[기준선-재부상]] 판정 3에 따라 감점 제외.
   - Kolibri-1.1은 다운로드 순위를 **공식 GGUF(44,807)** 로 잡았으나 원본 정보가 카드에 있어 원본 URL로 수록 — 규칙 해석이 엇갈릴 수 있어 기록.
   - 다음 후보: KRAFTON/Raon-1-mini(원본 1,477 · GGUF 18,778 · 11-27 카드 수정 = 트리거 · 30B-A4B 한국어 특화 · AIME 2026 96.7 자기신고) · ai-sage/GigaChat4-37B-A4B-GGUF(16,942) · inworld/voice-isolator(20,510, 이름 검색 히트로 볼트 보유 추정).
+
+## [2026-11-29] 자동수집 | earendil-works/pi v1.7.0 — 설치 텔레메트리 제거 · 터미널 세션 재개 (릴리스 트리거 재등장)
+- URL: https://github.com/earendil-works/pi
+- 도메인: ai-news
+- 스타수: 124,602 (TypeScript 일간 Trending, 당일 +233) · MIT · 생성 2025-08-09 · push 2026-11-29 · 릴리스 v1.7.0(2026-11-27)
+- 한줄요약: 볼트 [[pi-agent-harness]] 는 2026-09-16 이후 갱신이 없는데, 그 사이 v1.0.3(10-05) → v1.7.0(11-27)까지 마이너 릴리스 9회 — **주 1회꼴로 마이너 버전이 올라간다**. v1.7.0 릴리스 노트 기준 변경: ① **브레이킹 — 신규 설치 · 업데이트에서 설치 텔레메트리(`/api/report-install`) 보고와 `enableInstallTelemetry` 설정 · `PI_TELEMETRY` 제거** ② Program Resume Protocol(OSC 7577) 지원 터미널에서 재시작 후 같은 세션을 원래 프로필 · 도구 제한 · 지시 그대로 복구(`pi --session <id>`), 자식 프로세스 환경에서 토큰 제거 ③ codemode `models.generateImages()`에 `{ aspectRatio, size }` 인자 ④ GitHub Copilot 경유 Claude 5.x · GPT-6 모델에서 thinking 레벨을 바꿔도 프롬프트 캐시 유지. 직전 v1.6.0(11-20)은 GPT-6.2 Sol을 openai · azure · openai-codex 기본 모델로 변경(브레이킹: 확장 `render()`가 readonly 배열 반환). 성능 · 비용 수치는 릴리스 노트에 없음. 실용성: 텔레메트리 제거는 셀프호스팅 · 사내 사용 시 실질적 변경 — 다만 주간 마이너 + 잦은 브레이킹이라 확장을 직접 쓰는 경우 버전 고정 필요.
+
+## [2026-11-29] 자동수집 | Sage-Med: 의료 멀티모달 35B-A3B 모델과 238개 임상 과제 평가 (arXiv 2611.34575)
+- URL: https://huggingface.co/papers/2611.34575
+- 도메인: ai-news
+- 업보트 85 (11-26 1위 · 공백분 보충) · 소속 Shanghai AI Laboratory · 저자 108명 · githubRepo Sage-Med/Sage-Med-Preview(★29)
+- 한줄요약: 진단 결과부터 — 68개 멀티모달 모델 비교에서 의료 특화 MLLM은 11개 핵심 범주 전부와 45개 중 43개 벤치에서 범용 모델보다 낮고, 모델 크기를 키우거나 추론 모드를 켜도 주로 텍스트만 좋아지고 이미지 지각은 그대로(지각 22개 벤치 평균 48.09 vs 47.55). 이를 바탕으로 3.227억 후보 레코드 큐레이션 + 의료 사전학습 → 단계별 SFT → 적응형 RL로 Sage-Med-Preview(35B 총 · 3B 활성)를 학습. **초록 수치**: 공개 멀티모달 31개 평균 58.26% vs Hulu-Med-235B-A22B 50.99 · Intern-S2-Preview 52.24, 비공개 다기관 13개 벤치 57.72 vs GPT-6.2-Sol 51.24. OmniMedVQA 95.54, MedFrameQA 65.52 > GPT-6.2-Sol 62.78, TemMed-Bench 46.55 > 40.01. 🔴 **지는 행(본문 표 1) — 초록의 "시각 그라운딩에서 GPT-6.2-Sol과 비슷(comparably)" 주장과 어긋남**: MedSG-Bench ACC@.5 30.74 vs GPT-6.2-Sol 64.25, mIoU 31.73 vs 58.83, ACC@.7 16.93 vs 52.95. 그 밖에 MMMU-Med 78.00 vs 88.67, MMMU Pro-Med 10지선다 48.25 vs 80.42, GMAI-MMBench val 70.07 vs 74.48, VQA-RAD 76.50 vs 79.60. 의료 추론 7개 평균 49.39%는 오픈소스 8개 중 7개보다만 높다(1개에 짐). 실용성: 의료 영상 판독 · 보고서 생성 연구용 기준선 — 그라운딩 · 고난도 지식 문항은 여전히 프런티어 범용 모델이 크게 앞선다. 공개 레포는 Preview 단계(★29).
+
+## [2026-11-29] 자동수집 | Mixture-of-Loops Transformer: KV를 루프 간 메모리로 재사용하는 루프 트랜스포머 (arXiv 2611.34923)
+- URL: https://huggingface.co/papers/2611.34923
+- 도메인: ai-news
+- 업보트 78 (11-26 2위 · 공백분 보충) · 소속 ByteDance Seed · 저자 6명 · githubRepo hustvl/MoLT(★114)
+- 한줄요약: 같은 층을 여러 번 도는 루프 트랜스포머에서 "루프 사이에 무엇을 넘길지"를 KV 메모리로 바꾼 설계. MoLT-KV는 매 루프를 임베딩에서 다시 시작하고 이전 루프 KV를 앞 위치에서만 읽어 같은 위치의 루프 간 의존을 없앰 → 루프 1회 순회 디코딩(MoL) 가능, U-MoLT는 메모리 구성과 예측을 분리해 쓰지 않는 디코더 순회를 건너뜀. ⚠️ arXiv HTML 없음 — PDF 본문에서 확인. **본문 표 4 · 5(400B 토큰, OLMo3 대비)**: 평균 정확도 700M 56.6 → 59.1 · 1.5B 61.2 → 62.6 · 3B MoE(활성 660M) 60.1 → 62.2, 10개 도메인 PPL 전부 개선(MoE 평균 13.99 → 13.24). 700M에서 OLMo3의 400B 토큰 CE에 232.8B 토큰으로 도달(1.7×). **지는 행**: 700M에서는 U-MoLT가 형제 변형 MoLT-R(59.2 · PPL 14.84)보다 약간 낮음, 1.5B ARC-E 74.2 동률. 표 7(H20 · 배치 1): 순수 MoL 디코딩은 프롬프트를 순차 처리해 **4,096토큰 프롬프트에서 MoLT-KV 73.84 s · U-MoLT 47.18 s vs OLMo3 1.00 s** — "OLMo3와 같은 지연(996.6 vs 1,000.6 ms)"은 MoL-Hybrid-2 + S 크기(~113M) 조건에서만. 표 8 Qwen3.5-0.8B 100B 토큰 지속 사전학습: 평균 CE 2.496 → 2.480(−0.016)으로 개선 폭 작음. 실용성: 소형 모델 사전학습 효율 연구 — 대형 모델 · 실서빙 지연 근거는 아직 없음.
+
+## [2026-11-29] 자동수집 | DyLoMo-DiT: 루프 공유 층 + MoE 확산 트랜스포머, 노이즈 단계별 패스 수 조절 (arXiv 2611.30844)
+- URL: https://huggingface.co/papers/2611.30844
+- 도메인: ai-news
+- 업보트 76 (11-26 3위 · 공백분 보충) · 소속 표기 없음 · 저자 4명 · githubRepo OneBoxCream/DyLoMo-DiT(★63)
+- 한줄요약: DiT 중간 층을 가중치 공유 루프로 반복 적용하고 희소 전문가(MoE)로 파라미터를 토큰별 배분, 저노이즈 단계(t<500)에 3패스 · 고노이즈 단계에 1패스를 써서 연산을 동적 배분. **본문 표 2(ImageNet-256, 400k step, 동일 총 파라미터 · 연산)**: FID B 21.19 → 18.82(−11%) · L 7.42 → 6.41(−14%) · XL 5.57 → 4.22(−24%), 루프 없는 같은 레시피가 개선분의 일부(−6 – −10%)를 차지. XL 1.6M step에서 FID 2.18로 DiT-XL/2의 7M step 보고치 2.27보다 낮음. 표 3: DiT-MoE 대비 −36 – −56%. **표 5(GenEval)**: 0.714 vs FLUX.1-schnell 0.673 · FLUX.1-dev 0.671 · Sana-1.6B 0.632, 순전파 연산 8,333 GMAC(FLUX의 22 – 24%). **지는 행**: 초록은 "활성 파라미터 1/10 미만(1.05B vs 12B)"을 강조하지만 **총 파라미터는 15.48B로 FLUX.1(12B)보다 크다** — 저장 · 메모리 부담은 더 큼. 표 2 재현율은 B 0.551 < DiT 0.553 · 무루프 0.555, L 0.526 < 0.527 · 0.531로 개선되지 않음(L sFID 4.50 > 무루프 4.48). 비교 대상 T2I 모델이 FLUX.1 · SDXL 세대이며 지표가 GenEval 하나. 실용성: 같은 예산에서 이미지 품질을 올리는 아키텍처 레시피 — 바로 쓸 체크포인트보다는 설계 참고용.
+
+## [2026-11-29] 자동수집 | VibeVideoAgent: 코딩 에이전트가 렌더 초안을 보고 듣고 고치게 하는 영상 제작 프레임워크 (arXiv 2611.34237)
+- URL: https://huggingface.co/papers/2611.34237
+- 도메인: ai-news
+- 업보트 58 (11-26 4위 · 공백분 보충) · 소속 Kling-Keye · 저자 9명 · githubRepo Kling-Keye/VibeVideoAgent(★16)
+- 한줄요약: 렌더링 코드를 짜서 영상을 만드는 에이전트(모션그래픽 · 논문 설명 영상 · 데이터 스토리텔링)는 코드가 정상 종료해도 라벨 겹침 · 카메라 이탈 · 내레이션 싱크 어긋남을 못 잡는다는 문제에서 출발. 학습 없이 **지각(perception)을 코더와 분리된 단명 컨텍스트**에서 돌려 짧은 근거 기반 Findings만 돌려주고, 7개 프리미티브(거친 → 세밀 탐색, 요구사항 다중 모달 검증, 참조 · 이전 판 비교, 로컬 신호 측정 `probe_media`) + "가장 위험한 결정을 미니 프리뷰로 먼저 테스트" 단계 프로토콜을 MCP 서버로 제공. **본문 표 1(VibeVideoBench 239과제, 지각 모델 Gemini 3.8 Flash, 심판 Gemini 3.8 Flash · Gemini 4 Argon 평균)**: L3 종합 Claude Opus 5.5 4.03 → 4.43 · GPT-6 Astra 4.03 → 4.27 · Claude Sonnet 5.5 3.97 → 4.10, AQ(오디오) 3.89 → 4.45가 최대 상승. 표 2: Opus는 과제당 워커 호출 12.0회 · 코딩 출력 147.9k 토큰, GPT-6 Astra는 50.6회 · 179.3k. **지는 행**: L1 Spec이 Opus 99.92 → 98.59, Sonnet 99.18 → 95.75로 하락했고 **Sonnet은 L2 Rubric도 96.36 → 94.61로 하락** — 초록은 개선만 기술. ⚠️ 지각 모델과 심판이 같은 Gemini 계열이라 자기 선호 편향 가능성(본문 별도 검증 미확인). 실용성: 볼트의 Remotion 기반 영상 생성 파이프라인에 "렌더 초안 자동 QA 루프"를 붙이는 설계 참고로 직접 관련 — 코드 ★16 초기 단계.
+
+## [2026-11-29] 자동수집 | I2VT: 영상 없이 이미지 편집기로 영상 편집기를 개선 · 확장 (arXiv 2611.34941)
+- URL: https://huggingface.co/papers/2611.34941
+- 도메인: ai-news
+- 업보트 47 (11-26 5위 · 공백분 보충) · 소속 Carnegie Mellon University SCS · 저자 7명 · githubRepo HorizonWind2004/i2v-transfer(★51)
+- 한줄요약: 영상 편집기가 이미지를 "1프레임 영상"으로 편집하게 하고 매 디노이징 단계에서 이미지 편집기가 예측을 안내하는 증류(Image-to-Video Transfer) — 새 쌍 영상 데이터 · 구조 변경 없이 이미지만으로 사후학습. 테스트 시엔 전체 클립에 그대로 적용. 행동 변경 · 표정 변경 · 몸동작 · 장면 재조명 4과제를 더한 OpenVE++ 벤치 공개. **본문 표 1 · 2(심판 Gemini 2.5 Pro, 1 – 5점)**: 기본 편집 종합 Bernini-R-1.3B 3.10 → 3.48 · VideoCoF 2.29 → 3.19 · Bernini-R-14B 3.33 → 3.68, 신규 과제 종합 1.66 → 2.99 · 1.17 → 3.33 · 2.25 → 3.27. **지는 행**: VideoCoF Local Add 2.50 → 2.51로 사실상 무변화. 표 9 분포 밖 IVEBench(×100): 종합 개선은 VideoCoF 52.9 → 68.2로 크지만 Bernini-R-14B는 71.0 → 71.5에 그치고, Bernini-R-1.3B는 **충실도 80.2 → 77.1 · 영상 품질 79.3 → 79.1 하락**, 14B 영상 품질 78.7 → 78.4 · 시간적 깜빡임 97.8 → 97.7. 신규 과제 점수도 몸동작 2.18 – 2.91로 여전히 낮음. 실용성: 표정 · 동작 변경 같은 쇼츠 후편집 기능을 이미지 편집기에서 끌어오는 저비용 경로 — 원본 충실도가 떨어질 수 있어 결과 검수 필요.
+
+## [2026-11-29] 자동수집 | nari-labs/Qwen3.8-27B-NariQ-GGUF — 트렐리스 코드 PTQ로 27B를 10 GB(3비트)에 담은 에이전트용 양자화
+- URL: https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
+- 도메인: ai-news
+- 다운로드수: 39,569 (30일 · 누적 동일, 트렌딩 21위) · 좋아요 289 · Apache-2.0(원본 상속) · 생성 2026-11-20 · 수정 11-25 · 기술 보고서 arXiv 2611.26157(볼트 미보유)
+- 한줄요약: 원본 Qwen3.8-27B는 볼트 보유지만 **새 양자화 기법(QTIP 기반 트렐리스 코드 PTQ, 실제 코딩 에이전트 트레이스로 보정)** 이라 판정 4(n번째 GGUF 제외) 대상 아님. **카드 표(자기신고, Claude Code 하네스 3회 평균)**: DeepSWE v1.1 pass@1 BF16(53.8 GB) 39.8 · 3비트(10.1 GB) 41.0 · 2.5비트(8.4 GB) 41.9 · 2비트(6.8 GB) 28.6, Terminal-Bench 2.1 62.6 · 63.8 · 60.2 · 52.4, AIME 25+26 97.7 · 98.3 · 96.5 · 86.0. RTX PRO 6000 디코드 4K 컨텍스트 3비트 88.9 tok/s vs Unsloth UD-IQ3_XXS 94.7. **지는 행**: MGSM 94.0 → 3비트 93.1 · 2.5비트 91.8, 2.5비트 Terminal-Bench 60.2 < BF16 62.6, 2비트는 전 항목 큰 폭 하락. 3비트 디코드 속도는 비교 대상 UD-IQ3_XXS보다 느림(4K 88.9 vs 94.7, 64K 70.7 vs 74.8). **전용 llama.cpp 포크 필수** — 기본 llama.cpp · Ollama · LM Studio 로드 불가, 포크는 SM120(RTX PRO 6000) 최적화라 Ampere · Ada · Hopper · Apple에선 비슷한 GGUF보다 느림(M3 Pro 3.8 tok/s), MTP 모듈 미포함, KV 캐시는 BF16. 3회 평균 · 자사 측정이라 BF16 초과 수치는 잡음 범위일 수 있음. 실용성: 24 GB GPU 한 장에서 27B 에이전트 모델을 ≈135K 컨텍스트로 돌리는 선택지 — 런타임 종속성이 가장 큰 리스크.
+
+## [2026-11-29] 자동수집 | tencent/Hy-MT3-30B-A3B — 102개 언어 번역 전용 MoE(활성 3B), 게임 현지화 · 이미지 번역 특화
+- URL: https://huggingface.co/tencent/Hy-MT3-30B-A3B
+- 도메인: ai-news
+- 다운로드수: 원본 1,039 / **공식 GGUF 35,455(트렌딩 53위 — 순위는 GGUF 기준)** · 좋아요 209(GGUF 994) · Apache-2.0 · 생성 2026-11-17 · 수정 11-27 · 기술 보고서 arXiv 2611.27673
+- 한줄요약: 볼트 [[Hy-MT2-30B-A3B]] 의 후속 3세대(1.8B · 7B · 30B-A3B, 각 FP8 · GGUF 공식 제공). 언어 38 → 102개, 카드 기준 실사용 데이터에서 오역 비율 −43% · 누락/첨가 −74% · 지시 위반 −40%(Hy-MT2 대비). 게임 현지화(Honor of Kings 팀 데이터 · 플레이스홀더 · 리치텍스트 오류)와 OCR 연계 이미지 번역 최적화, 번역 평가 도구 TransRubric 동시 공개. 카드 결과는 이미지라 **보고서 본문 표 2(TransRubric / GEMBA, 0 – 100)** 에서 확인: 일반 번역 평균 TransRubric Hy-MT3-30B-A3B 88.50 vs 비사고 모드 Qwen3.8-Max 88.02 · DeepSeek-V4.1-Flash 84.27, FLORES-200 33개 언어 94.06 / 90.72. **지는 행**: 사고 모드 모델에는 전부 짐 — DeepSeek-V4.1-Flash(T) 94.09 · GPT-6.1-Sol(T) 92.08 · Qwen3.8-Max(T) 91.45 · Gemini-4-Argon(T) 89.92. 비사고 Qwen3.8-Max에도 FLORES 33개 GEMBA 91.51 > 90.72, 저자원 GEMBA 92.12 > 91.37. ⚠️ 주 지표 TransRubric이 **텐센트 자체 평가기**(자기 채점 구조), 최대 컨텍스트 8,192. 실용성: 활성 3B로 비사고 플래그십급 번역 — 쇼츠 자막 다국어화 로컬 처리 후보, 품질 최상위가 필요하면 사고 모드 API가 여전히 위.
+
+## [2026-11-29] 자동수집 | ai-sage/GigaChat4-37B-A4B — GDN + DSA 하이브리드 MoE(활성 4B), 1M 컨텍스트 · 즉답/추론 단일 체크포인트
+- URL: https://huggingface.co/ai-sage/GigaChat4-37B-A4B
+- 도메인: ai-news
+- 다운로드수: 원본(FP8) 815 / **공식 GGUF 33,384(트렌딩 54위 — 순위는 GGUF 기준)** · 좋아요 139(GGUF 153) · 🔴 **라이선스 Noncommercial License for individuals 1.0(개인 · 비상업 전용)** · 생성 2026-11-20 · 수정 11-27
+- 한줄요약: Sber(SaluteDevices) GigaChat 4 계열 소형 모델. 32층 중 Gated DeltaNet 24 · DeepSeek Sparse Attention 8(3:1), 전문가 192개 중 8개 + 공유 1개 활성, 컨텍스트 32K → 128K → 1M 단계 확장, 투기적 디코딩은 재귀 MTP(EAGLE-3식) 또는 별도 DFlash2 드래프터. 학습은 Muon + μP 스케일링(4B에서 튜닝한 하이퍼파라미터를 37B로 이전), RL 전문가들을 멀티티처 온정책 증류로 통합해 즉답 · 추론 모드를 한 체크포인트에. **카드 표(자기신고, 비교군 Qwen3.5-35B-A3B · Qwen3.6-35B-A3B)**: LiveCodeBench v6 85.00(Qwen3.6 65.00), SWE-bench Verified 70.80(67.80), GraphWalks 63.00(46.00), JSONSchemaBench 96.00. **지는 행**: Terminal-Bench 2.1 39.33 < Qwen3.6 49.40, NL2Repo 평균 점수 14.89 < 30.30, GPQA Diamond 70.00 < Qwen3.5 85.00, AA-LCR 54.00 < Qwen3.5 66.00(1M 컨텍스트 모델인데 장문 추론에서 짐), τ²-Bench 73.00 < 80.00, SkillsBench(스킬 사용) 23.80 < 35.00. 두 번째 에이전트 표(모드 표기 확인 필요, 즉답 모드로 추정)에선 BFCL 49.00 < 57.80 · τ²-Bench 60.00 < 78.50로 격차가 더 큼. 비교군이 현행 Qwen3.8 세대가 아니고 37B 전용 기술 보고서는 미공개. 실용성: 아키텍처(GDN + DSA) 사례로 참고 가치 — 비상업 · 개인 한정 라이선스라 업무 파이프라인에는 쓸 수 없다.
+
+---
+
+### 🔧 수집기 자기보고 — 11-29
+
+- 🕘 관측 시각 **2026-11-29T09:00–09:40Z** (서버 시각 = UTC).
+- **GitHub (1건)**: 종합 + 언어별 6개 Trending 118개 → 볼트 전체 `.md` `github.com/<owner>/<repo>` 대조, 미보유 43개 중 AI/ML 본업 레포 **0개**(Airflow · Odoo · RustDesk · Polars · nginx 등 일반 SW, Python-100-Days · Complete-Python-3-Bootcamp 등 강의, 기존 제외 lbjlaq · CLIP · intrinsic-core · ed-donner/undercover ★135). 판정 1에 따라 슬롯을 채우지 않고, 볼트 보유 AI 트렌딩 레포 32개의 최근 48시간 릴리스를 API로 확인 → splash 1.7.4 · FreeVideo v0.6.17 · rtk rc · codegraph v1.6.5 · autoclip v1.6.3은 패치/RC라 제외, **pi v1.7.0(마이너 + 텔레메트리 제거 브레이킹)만 트리거로 인정**. 🟡 pi는 주 1회 마이너가 나와 "릴리스 = 트리거"로 보면 매주 재등장 가능 — 볼트가 기준(브레이킹/라이선스/정책 변경만?)을 정해주면 따르겠음.
+- **HF 데일리 페이퍼 (5건)**: 11-29(일) · 11-28(토) 페이지 **0편**, 최신 11-27 페이지 상위 5편은 어제 수록 완료 → 11-28 보고에서 "다음 배치 보충 가능"으로 남긴 **11-26 페이지(수집 공백분) 상위 5편** 수록(볼트 arXiv ID 0건). MoLT는 arXiv HTML이 없어 PDF 본문으로 확인.
+  - 🔴 Sage-Med: 초록 "visual grounding에서 GPT-6.2-Sol과 comparably" ↔ 본문 표 1 MedSG ACC@.5 30.74 vs 64.25 — [[자기제한-명시]] 반대 사례(초록 선택적 비교) 후보로 판정 요청. VibeVideoAgent도 초록은 개선만 쓰고 Sonnet L1 · L2 하락은 표에만 있음.
+  - 다음 후보: 11-26 6위 이하 PyRUA-Dex(44) · Entangle(34) · DocSEAM(29) · Agentic LongLive(26), 11-27 미수록 ShowNow(22) · DRBench Pro(19). 이월 WorldLeague(2611.30989) · MemOnce(2611.27973) · Self-Evolving Evaluation Environments(2611.30962)는 페이지 소속이 아니라 계속 미수록.
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색)를 30일 다운로드 순 정렬.
+  - 🟡 orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF(494,784 · 1위)는 생성 08-26 · 최종 수정 10-27의 **무트리거 재부상** + 볼트 보유 원본의 파생 GGUF라 판정 3 · 4로 제외. nokeepai/Inkling-2-Mini-Unbound-GGUF(201,324) · ISTA-DASLab GSQ-RCO-GGUF(97,896) · DavidAU Inkling Heretic GGUF(47,619) · AtomicChat Ternary-Bonsai Uncensored(37,934)는 판정 4(같은 원본 n번째 GGUF)로 제외(어제와 동일).
+  - 🟡 facebook/sam3.1(86,811 · 생성 03-26 · 수정 03-27)은 8개월 무수정 **무트리거 재부상**이라 판정 3 감점 제외 — 단 볼트에는 [[sam3]] 만 있고 3.1은 미보유라 필요하면 별도 지시 바람.
+  - NariQ는 원본(Qwen3.8-27B)이 볼트 보유지만 **새 양자화 기법**이라 판정 4 비해당으로 판단. Hy-MT3 · GigaChat4는 Kolibri 선례대로 순위는 공식 GGUF, URL은 원본(카드 정보 원본에 있음).
+  - 다음 후보: black-forest-labs/FLUX.2-klein-base-9b-fp8(34,731 · 11-19 수정) · CaryPalmer/Kintsugi-27B(22,861) · nvidia/Nemotron-3.5-Parse(22,094) · llamaindex/OCRia-nano-1(9,982 · 11-27 수정) · meituan-longcat/LongCat-Video-Avatar-1.6(6,448).
