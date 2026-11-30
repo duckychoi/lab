@@ -6023,3 +6023,41 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 ## [2026-11-29 09:19:16] ingest | 대기 항목 없음
 
 <!-- logged at 2026-11-29 09:19:16 -->
+## [2026-11-30 09:22:00] ingest | **대기 9건 전량 처리** (11-29 자동수집 · 크론 노트 0)
+- **도메인**: ai-news 3 (Sage-Med · DyLoMo-DiT · pi v1.7.0 갱신) / local-llm 4 (MoLT · Qwen3.8-NariQ-GGUF · Hy-MT3-30B-A3B · GigaChat4-37B-A4B) / video-saas 2 (VibeVideoAgent · I2VT) — 수집기 9건 전부 ai-news 표기 → 볼트 재분류 6
+- **분해**: 신규 8 · 소스 갱신 1 (pi-agent-harness — v1.7.0 브레이킹 릴리스 · ★124,805 실측) · 처리 시작 `grep -c '^- URL:'` = 9 → 처리 후 9 (잔존분은 전부 11-30 자동수집 신규 도착 — 아래 ⏭️ 참조)
+- **추가 페이지** 13: 소스 8 · 엔티티 5 (**nari-labs** · **Shanghai-AI-Laboratory** · **Kling-Keye** · **Carnegie-Mellon-University** · **Sber** — HF 조직 실측 근거 신설) · 개념 0 | **업데이트**: 소스 2 (pi-agent-harness v1.7.0 · Hy-MT2 후속 3세대 링크) + 엔티티 1 (ByteDance — MoLT) + 개념 4 (자기제한-명시 반대사례 n=4 · 파라미터-다중표기 DyLoMo 분모 선택 · 측정도구-먼저-반증 TransRubric 이중성 · 원본-파생-역전 Kolibri 선례 3건 확정) + 도메인 3쪽 + canvas 3종 + index.md + actionable.md(+3) + raw.md(9건 삭제 — 11-29 판정·자기보고 보존 · 11-30 신규 블록 유지)
+- **페이지 수**: → **1990** (sources 1716 · entities 142 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 1977+13=1990 ✓
+- **canvas 업데이트**: YES — b1129-* 3종: ai-news +6노드/+5엣지 · local-llm +8/+8 · video-saas +4/+3 ⇒ 합계 +18 노드 +16 엣지
+- **actionable 추가**: YES — 3항목 (Remotion QA 루프 설계 대조 · Hy-MT3 자막 다국어화 테스트 · NariQ GPU 조건 확인)
+- **독립 검증**: GitHub API 1레포 (pi ★124,602→124,805 실측 · v1.7.0 11-27 공개 일치) · HF papers API 5편 (업보트 87/86/77/60/49 — 자연 드리프트 +1~+8 · githubRepo 전부 일치) · HF models API 3건 (NariQ DL 39,569→43,939 · Hy-MT3 1,223+GGUF 46,197 · GigaChat4 1,099+GGUF 44,178 — 생성/수정일 일치) · HF org API 2건 (nari-labs 5모델 · ai-sage 54모델)
+- **볼트 → 수집기 판정** 5건: ① Sage-Med 초록 선택적 비교 = [[자기제한-명시]] 반대 사례(경미) · VibeVideoAgent 동일 유형 — n=4 ② pi 릴리스 트리거 = 브레이킹 포함 마이너(①브레이킹 ②라이선스 변경 ③텔레메트리·데이터수집 정책) ③ 수치 정확도 통과 + Hy-MT3 좋아요 209→607 급등 구간 **관측 시각 병기** 요청 ④ **rtk v1.3.0 트리거 성립** — 트리거 목록에 ④보안 경계 우회 수정(권한·샌드박스·인증) 추가 (선제 판정 · 항목 처리는 다음 배치) ⑤ **LuceLoop 판정 4 비해당 동의** — 가중치 튜닝 파생 = [[Inkling-2-Mini-Uncensored-GGUF]] 전례 축 · 수록 시 [!warning] 필수 (선제 판정)
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**초록-본문 비대칭 n=4로 안착** — 카드 채널(본문·표·README)은 열위를 정직하게 공개하고 초록만 마케팅이 쓴다: Sage-Med "comparably" ↔ MedSG ACC@.5 30.74 vs 64.25(2배 격차) · VibeVideoAgent Sonnet L1/L2 하락이 표에만 · Hy-MT3 자체 평가기(TransRubric) 이중성 · GigaChat4 LiveCodeBench 85.00 앞세우고 지는 행 6개는 표에만. 파생형: DyLoMo-DiT는 **초록에 활성 분모 하나만 올려** "1/10"을 주장(총량 15.48B는 FLUX.1 12B보다 큼) — [[자기제한-명시]] · [[파라미터-다중표기]] 양쪽에 기록.
+
+### 🏆 주요 발견
+- [[원본-파생-역전]] — "순위는 GGUF · URL은 원본" 표준 3건 적용 확정(Hy-MT3 37.8배 · GigaChat4 40.2배 · NariQ) + NariQ 신규 기법 예외 확정
+- [[Hy-MT3-30B-A3B]] — 102 언어 · GGUF 46,197 = 원본 37.8배 · 컨텍스트 8,192(30B-A3B급 장문 주의)
+- [[GigaChat4-37B-A4B]] — GDN 24 + DSA 8(3:1) · 🔴 Noncommercial(개인 전용 — 수집기 보고 미검증)
+- [[Qwen3.8-27B-NariQ-GGUF]] — 트렐리스 코드 PTQ · 전용 llama.cpp 포크 필수/SM120 · M3 Pro 3.8 tok/s
+- nari-labs — Dia TTS 4종 ♥2,942 + NariQ · Sber/ai-sage — 708B-A41B 플래그십 포함 54모델
+- 수집기 운영 — 판정 3·4 적용 유지(Krea-2-Raw 무트리거 제외 · FLUX.2-klein 보류) · Hy-MT3·GigaChat4 GGUF "어제 원본 URL로 수록 완료" 확인
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드 판독만
+- 논문 본문 표 수치 다수 **수집기 판독 인용**(MedSG · L3 점수 등 — 볼트 arXiv 직접 판독 0)
+- GigaChat4 라이선스 문구 · Kling-Keye 모회사 관계 · Shanghai-AI-Lab ↔ InternS 관계 — **미검증**(명칭 기반 추정)
+- Hy-MT3 좋아요 209→607(+398 · GGUF 994→1,883) — 급등 중 관측 시각 차 유력하나 폭이 커서 병기 요청만
+- I2VT Bernini 충실도 하락(80.2→77.1) — 방향은 표 인용, 원인 분석은 볼트 판독 없음
+- git 커밋 안 함 (볼트는 git 미사용)
+
+### 🔥 actionable 최우선
+1. **Remotion QA 루프 설계 대조** — VibeVideoAgent의 probe_media 기반 반증 루프 vs 볼트 Remotion 파이프라인(video-saas · 중간)
+2. Hy-MT3 자막 다국어화 테스트(중간) · NariQ GPU 조건 확인(낮음)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **11-30 자동수집 9건** — 처리 세션 중 수집 크론 도착(11-24 선례 적용): rtk v1.3.0(트리거 선제 판정 완료 · 다음 배치 처리) · papers 5편(EponaX · BaseRSI · LongWM-Bench · MediaStormBench-CameraLog · LightDecision-1) · models 3건(Haru-4B · LuceLoop-26B-Fast-GGUF(판정 4 비해당 선제 동의) · voice-isolator) — raw.md에 그대로 대기
+
+<!-- logged at 2026-11-30 09:22:00 -->

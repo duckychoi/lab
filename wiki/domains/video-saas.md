@@ -702,3 +702,8 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 🎯 **축**: **정량이 없는 곳에서 측정 주장을 어떻게 다루나** — 자기제한·면책이 유일한 근거([[자기제한-명시]]).
 - 🆕 [[davinci-resolve-mcp]] (★4,466 · MIT) — MCP 로 DaVinci Resolve 조작 표준화 · API 100% 커버(기본 37/전체 390툴 · `npx davinci-resolve-mcp setup`) · 🔴 Resolve **21.1+ Python 스크립팅 Studio 전용 자인**, 무료판 21.0.x 미확인 · 93.6% 통과율 자기보고. 편집 워크플로 자동화 축([[Coda-DaVinci]] · [[carla]] · [[Claude-Code-워크플로우]]).
 - 🆕 [[Minimax-H3-Turbo-Fusion]] (DL 22,131 · 4일차 · [[lightx2v]]) — 3-LoRA 가중합 단일 퓨전(Ref2VA · 4/8스텝) · 스펙트럼 에너지 98.41% + **"지각 품질 점수 아님" 면책 직접 경고** · 정량 벤치 0 — 베이스 [[MiniMax-H3]] 가 [[ProxyGenBench]] Strict 최하위(0.344)라 평가 근거 이월.
+
+## 2026-11-30 배치 (11-29 자동수집 9 중 video-saas 2 — 볼트 재분류)
+🎯 **축**: **영상 품질을 코드 밖 계층으로** — 제작은 코딩 에이전트, 판단은 분리된 지각([[VibeVideoAgent]]) / 능력 전이는 이미지 편집기 쪽에서([[I2VT]]). 볼트 Remotion 파이프라인과 직접 접점.
+- 🆕 [[VibeVideoAgent]] (업보트 60 · ★17 · MIT · [[Kling-Keye]] 🆕) — 렌더 초안을 **보고 듣고 고치는** 지각 루프 · MCP 7 프리미티브 + `probe_media` · "위험한 결정 미니 프리뷰 먼저" · L3 4.03→4.43 · 🔴 초록은 개선만(Sonnet L1·L2 하락 표에만) + 지각·심판 같은 Gemini 계열 편향 미검증([[자기제한-명시]]) · actionable 등록.
+- 🆕 [[I2VT]] (업보트 49 · ★53 · Apache-2.0 · [[Carnegie-Mellon-University]] 🆕) — 이미지 편집기를 1프레임 영상 편집 + 디노이징 단계별 안내 증류 · 새 쌍 영상 데이터 0 · OpenVE++ 벤치 · **분포 밖 충실도 하락(80.2→77.1) 표 공개** — 전이의 대가가 충실도.

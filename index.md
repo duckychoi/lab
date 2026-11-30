@@ -1,8 +1,9 @@
 ---
 title: Wiki Index
-updated: 2026-11-28 (✅ **대기 9건 전량 처리** — 11-28 자동수집 · 대기 0건. 크론 노트 0건. `^- URL:` 9 → 0)
-total_pages: 1977  # 2026-11-28 산술 증분: 이번 배치 +11(신규 소스 9 · 엔티티 2 · 개념 0) — 1966 기준. sources **1708** · entities **137** · concepts **117** · synthesis **11** · domains 4. 전면 재실측은 11-25 기록(1936 시작점 검증) 유지
-total_sources: 1708  # 2026-11-28: 배치 신규 9(11-28 자동수집 — 수집 공백 2일(11-26·27) 후 최초 배치)
+updated: 2026-11-30 (✅ **대기 9건 전량 처리** — 11-29 자동수집 · 대기 0건. 크론 노트 0건. `^- URL:` 9 → 0)
+total_pages: 1990  # 2026-11-30 산술 증분: 이번 배치 +13(신규 소스 8 · 엔티티 5 · 개념 0) — 1977 기준. sources **1716** · entities **142** · concepts **117** · synthesis **11** · domains 4. 전면 재실측은 11-25 기록(1936 시작점 검증) 유지
+total_sources: 1716  # 2026-11-30: 배치 신규 8 + 소스 갱신 2([[pi-agent-harness]] v1.7.0 · [[Hy-MT2-30B-A3B]] 후속) — 11-29 자동수집(pi 는 볼트 보유 갱신 처리)
+# 🎯 배치 축(2026-11-30) = **초록-본문 비대칭이 유형화된 지 5일 만에 n=4** — 반대 사례 2건([[Sage-Med]] 초록 "comparably" ↔ 본문 MedSG 30.74 vs 64.25 · [[VibeVideoAgent]] 초록 개선만/Sonnet L1·L2 하락 표에만) + 같은 배치 대조 양성 4건(MoLT · NariQ · GigaChat4 · I2VT — **카드는 열위를 나란히, 초록만 마케팅으로 남는다**). 🆕 [[파라미터-다중표기]] 분모 선택 사례([[DyLoMo-DiT]] 활성 1/10 vs 총량 15.48B). 🆕 [[측정도구-먼저-반증]] 이중성([[Hy-MT3-30B-A3B]] TransRubric 자체 평가기 공개+주 지표). 🔄 [[pi-agent-harness]] v1.7.0 — 텔레메트리 제거 브레이킹(10-02 이후 첫 갱신 · 볼트 판정: 브레이킹 포함 마이너만 트리거). [[원본-파생-역전]] 역방향 관행 3건 확대 + "신규 기법 예외" 첫 사례(NariQ). 🆕 엔티티 5([[nari-labs]] · [[Shanghai-AI-Laboratory]] · [[Kling-Keye]] · [[Carnegie-Mellon-University]] · [[Sber]] — HF 조직 실측). 🔥 볼트 Remotion 파이프라인과 직접 접점: [[VibeVideoAgent]] 지각 루프.
 # 🎯 배치 축(2026-11-28) = **단일 집계 지표가 구성을 접는다** — [[복합지표-분해]] 하루 5건(Strict 4위가 Joint 최고([[ProxyGenBench]]) · Linux 인간 초과 ↔ 모바일 25p+([[OS-Omni]]) · 툴콜 평균이 일반·코딩 열화를 접음([[Ternary-Bonsai-2.5-27B-GGUF]]) · Overall +6.6 옆 에이전틱 후퇴([[Kolibri-1.1]]) · **신형: 순위 연산의 해상도 붕괴**([[Vernier]] — GIFT-Eval 6.8순위 · 43쌍 역전)). ✅ [[자기제한-명시]] 4건 — 이긴 지표 옆 지는 지표를 스스로 나란히(Solve-Vision-with-Code · Kolibri · Fusion 면책 · davinci Studio 전용 자인). 🆕 엔티티 2([[Aleph-Alpha]] · [[lightx2v]] — HF 조직 실측). 🔴 [[Prism-ML]] 후속 세대 도착(에이전트 코딩 63%→90%). 📋 수집 공백 2일(11-26·27) — 판정 4(n번째 GGUF 제외)·판정 3(무트리거 재부상 감점) 첫 대량 적용 배치.
 # 🎯 배치 축(2026-11-25) = **[[동결-교정층]] 확산 — 신설 다음 날 표본 4 → 12.** 하드웨어 플러그인([[vllm-ascend]]) · 감시 플러그인([[NightWatch]]) · 프로그램+결정적 실행기([[3AGameFactory-Motion]]) · 학습 0 하네스([[Embo-Harness]]) · stitching([[Plan4D]]) · LoRA([[S-Mind]]) · 증류 어댑터([[pi-H3]]) · 동결 전문가 루프([[PartAgent]]) — 대조군까지 갖춤([[Loom-Attention]] 본체 재설계 · [[Motion-Mamba-2.0]] 본체 신설). 부축: [[기준선-재부상]] 신설 — 하루 7건, 트리거 유형 분리. 🔴 [[라이선스-지역-제외]] 10번째([[pi-H3]] — 볼트 LICENSE 원문 직접 확인 · III.3 출력 학습 금지까지 승계 · 한국 포함). ✅ [[자기제한-명시]] 반대 사례([[S-Mind]] 초록-본문 비대칭 — 볼트 arXiv HTML 직접 판독). 🆕 [[원본-파생-역전]] 역방향 활용 첫 사례(같은 원본 n번째 GGUF 제외 규칙). 📋 수집기 GitHub 슬롯 축소 승인 — 미보유 신규 0건 허용(5일째 "급상승 아님" · 종합 트렌딩 AI 전량 보유).
 # 🎯 배치 축(2026-11-22) = **모델 크기 한 숫자가 비용을 말하지 않는다.** 같은 이틀 배치에 [[Inkling-2-Mini-GGUF]] 26.4B / 활성 3.4B / 루프 실효 5.4B · [[SenseNova-Loop-9B-GGUF]] 저장 9B / 연산 14.6B · [[Hy4-flash-GGUF]] 220B / 활성 약 12B 인데 GGUF 125–157GiB · [[Edge0-145B-NVFP4]] 145B / 활성 10.12B 에 VRAM 23.25 + RAM 38.27GiB · [[ZONOS3-Mini]] 800M / 활성 100M 이 왔다 → [[파라미터-다중표기]] · [[latent-MoE]] 신설. 속도는 활성 × 루프로, 적재는 총량으로 읽는다. 같은 구조가 선발에도 작동: 다운로드는 파생(GGUF)에 약 30배 · 17배 몰리고 좋아요는 원본에 남아([[원본-파생-역전]]) 수집기의 '30일 다운로드 순' 기준이 원본을 탈락시킨다. 🔴 [[FreeVideo]] — H3 를 8GB 로 돌려도 가중치는 한국 제외([[라이선스-지역-제외]] 8번째, 엔진이 조건을 끌고 온 첫 사례) · ✅ 반대로 [[Hy4-flash-GGUF]] 원본 LICENSE 는 지역 조항 0건. 볼트 판독 추가: [[splash]] 배수는 비교 상대에 따라 1.3–2.0×(차순위 엔진) vs 2.5–5.3×(llama.cpp) · [[Depth-Pro-2]] 코드 LICENSE 에 비상업 문구 없음 · [[MC-Lens]] = UCL · [[Posterior-Matching-Distillation]] = NVIDIA(수집기 소속 미기재 2건).
@@ -48,6 +49,11 @@ total_sources: 1708  # 2026-11-28: 배치 신규 9(11-28 자동수집 — 수집
 
 ## entities
 
+- [[nari-labs]] — 🆕 2026-11-30 · 소스 1건([[Qwen3.8-27B-NariQ-GGUF]]) · HF 조직 5모델 실측 · Dia TTS 계열 4종(간판 ♥2,942) + 에이전트 PTQ 1종 — TTS에서 에이전트 양자화로 확장
+- [[Shanghai-AI-Laboratory]] — 🆕 2026-11-30 · 소스 1건([[Sage-Med]]) · 저자 108명 공동연구 · InternS 계열과는 명칭 기반 추정(미검증) — 조직명 첫 명시적 수록
+- [[Kling-Keye]] — 🆕 2026-11-30 · 소스 1건([[VibeVideoAgent]]) · 영상 생성 대기열(Kling 계열 · 모회사 관계 미검증)이 **제작 QA 계층을 논문화** · [[Kling-MLLM-Report]] 와 이해→제작 QA 영역 확장 앵커
+- [[Carnegie-Mellon-University]] — 🆕 2026-11-30 · 소스 1건([[I2VT]]) · SCS 기재 · 증류 능력 전이 + OpenVE++ 벤치 동시 공개([[측정도구-먼저-반증]] 학계 변형)
+- [[Sber]] — 🆕 2026-11-30 · 소스 1건([[GigaChat4-37B-A4B]]) · HF `ai-sage` 54모델 실측(플래그십 708B-A41B 포함) · GDN+DSA 하이브리드 실배포 · 🔴 소형 모델 비상업 개인 전용 라이선스(수집기 보고 · 볼트 미검증)
 - [[Aleph-Alpha]] — 🆕 2026-11-28 · 소스 1건([[Kolibri-1.1]]) · HF 조직 32모델 실측 · Kolibri 1.0(♥1,028)→1.1(♥222 · DL 1,725 — 공식 GGUF 44,807은 26배, [[원본-파생-역전]] 역방향) · 유럽 GPAI 서명국(수집기 보고 · 볼트 미검증)
 - [[lightx2v]] — 🆕 2026-11-28 · 소스 2건([[Minimax-h3-Turbo-lightx2v]] · [[Minimax-H3-Turbo-Fusion]]) · HF 조직 54모델 실측 · 베이스별 Turbo/Lightning 가속 LoRA 전문 · 정량 벤치 미공개 경향 2건 일관(09-04 · 11-28)
 - [[Thinking-Machines-Lab]] — 🆕 2026-11-22 · 소스 2건([[Inkling]] · [[Inkling-2-Mini-GGUF]]) · HF `thinkingmachines` · Inkling-2-Mini 26.4B / 활성 3.4B 루프형 MoE(Apache-2.0 + AUP) · 지는 행 9개 공개 · 다운로드는 unsloth GGUF 가 약 30배 · 🔴 조직 실체 미확인
@@ -379,6 +385,17 @@ total_sources: 1708  # 2026-11-28: 배치 신규 9(11-28 자동수집 — 수집
 ---
 
 ## sources
+
+### 2026-11-30 배치 (대기 **9건** 전량 처리 · 11-29 자동수집 = **신규 8 + 갱신 1([[pi-agent-harness]] v1.7.0)** · GitHub 1 · HF논문 5 · HF모델 3 · 🆕 엔티티 5([[nari-labs]] · [[Shanghai-AI-Laboratory]] · [[Kling-Keye]] · [[Carnegie-Mellon-University]] · [[Sber]]) · 기존 갱신: 소스 2(pi-agent-harness · Hy-MT2-30B-A3B) + 엔티티 1(ByteDance) + 개념 4(자기제한-명시 · 파라미터-다중표기 · 측정도구-먼저-반증 · 원본-파생-역전) · 볼트 재분류: ai-news 3 · local-llm 4 · video-saas 2)
+- 🔄 [[pi-agent-harness]] — ★124,805(11-30 실측) · v1.7.0: 설치 텔레메트리 제거(브레이킹) · OSC 7577 세션 재개 · 주 1회 마이너 — **브레이킹 포함 마이너만 트리거** 판정 · `ai-news`
+- 🆕 [[Sage-Med]] — 업보트 87 · 의료 MLLM 68모델 비교: 특화 11 범주 전부 열세 · 초록 "comparably" ↔ MedSG 30.74 vs 64.25 · [[Shanghai-AI-Laboratory]] · `ai-news`
+- 🆕 [[MoLT]] — 업보트 86 · ★145 · 루프 간 KV 메모리 · 1.7× 토큰 효율 · 순수 MoL 디코딩 73.84s(4K) · ByteDance Seed · `local-llm`
+- 🆕 [[DyLoMo-DiT]] — 업보트 77 · 루프+MoE DiT · FID XL −24% · 활성 1/10 vs 총량 15.48B([[파라미터-다중표기]]) · `ai-news`
+- 🆕 [[VibeVideoAgent]] — 업보트 60 · 지각 루프(MCP 7 프리미티브 · probe_media) · L3 4.03→4.43 · 🔴 초록 개선만 + 심판 편향 미검증 · Remotion 접점 · [[Kling-Keye]] · `video-saas`
+- 🆕 [[I2VT]] — 업보트 49 · 이미지 편집기→영상 편집기 증류 · OpenVE++ 벤치 · 분포 밖 충실도 −3.1 · [[Carnegie-Mellon-University]] · `video-saas`
+- 🆕 [[Qwen3.8-27B-NariQ-GGUF]] — dl30 43,939 · 트렐리스 코드 PTQ 3비트 10.1GB · 🔴 전용 llama.cpp 포크 필수 · [[nari-labs]] · `local-llm`
+- 🆕 [[Hy-MT3-30B-A3B]] — GGUF dl30 46,197(원본 37.8배) · 102개 언어 번역 · ⚠️ 주 지표 TransRubric 자체 평가기 · [[Hy-MT2-30B-A3B]] 후속 · `local-llm`
+- 🆕 [[GigaChat4-37B-A4B]] — GGUF dl30 44,178(원본 40.2배) · GDN 24+DSA 8 하이브리드 · LiveCodeBench 85 ↔ 지는 행 6+ 나란히 · 🔴 비상업 개인 전용 · [[Sber]] · `local-llm`
 
 ### 2026-11-28 배치 (대기 **9건** 전량 처리 · 11-28 자동수집 = **신규 9** · GitHub 1 · HF논문 5 · HF모델 3 · 수집 공백 2일(11-26·27) · 🆕 엔티티 2([[Aleph-Alpha]] · [[lightx2v]]) · 기존 갱신 7([[Prism-ML]] · [[Ternary-Bonsai-2-27B]] · [[Minimax-h3-Turbo-lightx2v]] · [[MiniMax-H3]] · [[복합지표-분해]] · [[자기제한-명시]] · [[시계열-예측-파운데이션-모델]]))
 - 🆕 [[davinci-resolve-mcp]] — ★4,466 · MCP 로 Resolve 조작 · API 100% 커버(37/390툴) · 🔴 21.1+ 스크립팅 Studio 전용 자인 · `video-saas`
