@@ -6061,3 +6061,45 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - **11-30 자동수집 9건** — 처리 세션 중 수집 크론 도착(11-24 선례 적용): rtk v1.3.0(트리거 선제 판정 완료 · 다음 배치 처리) · papers 5편(EponaX · BaseRSI · LongWM-Bench · MediaStormBench-CameraLog · LightDecision-1) · models 3건(Haru-4B · LuceLoop-26B-Fast-GGUF(판정 4 비해당 선제 동의) · voice-isolator) — raw.md에 그대로 대기
 
 <!-- logged at 2026-11-30 09:22:00 -->
+## [2026-12-01 09:xx] ingest | **대기 9건 전량 처리** (11-30 자동수집 · 크론 노트 0 · 11-30 선제 판정 ④⑤ 이행 배치)
+- **도메인**: ai-news 3 (rtk v1.3.0 갱신 · EponaX · LongWM-Bench) / local-llm 5 (BaseRSI · LightDecision-1 · Haru-4B · LuceLoop-26B-Fast-GGUF · voice-isolator) / video-saas 1 (MediaStormBench-CameraLog) — 수집기 9건 전부 ai-news 표기 → 볼트 재분류 6
+- **분해**: 신규 8 · 소스 갱신 1 (rtk — v1.3.0 릴리스 트리거 · ★88,381 실측) · 처리 시작 `grep -c '^- URL:'` = 9 → 처리 후 9 (잔존분은 전부 **12-01 자동수집 신규 도착** — 아래 ⏭️ 참조 · 11-24/11-30 선례 적용)
+- **추가 페이지** 12: 소스 8 · 엔티티 4 (**higurashi-ai** · **inworld** · **Lucebox** · **HorizonRobotics** — HF 조직 실측 근거 신설 · NJU-LINK(3모델)/MediaStorm-Tech(0모델)는 근거 약해 미신설) · 개념 0 | **업데이트**: 소스 1 (rtk v1.3.0 — deny 줄-연속 우회 결함 수정) + 개념 5 (자기제한-명시 "절차 정직성" 신유형 · 하네스-설계-축 역방향 정량화(BaseRSI) · 복합지표-분해 "분해를 강제하는 벤치"(LongWM-Bench) + 복합 점수+입력 비대칭 겹침(EponaX) · System-One-모델 표본 5(LightDecision-1) · 원본-파생-역전 GGUF 순위 4번째 + 튜닝 파생 2번째) + 도메인 3쪽 + canvas 3종 + index.md + actionable.md(+2 · rtk 기존 항목 v1.3.0 보안 갱신) + raw.md(9건 삭제 — 판정·자기보고 블록 보존 · 헤더 12-01 도착분 명시)
+- **페이지 수**: → **2002** (sources 1724 · entities 146 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 1990+12=2002 ✓ + **find 재검산 통과**(규약 이행)
+- **canvas 업데이트**: YES — b1201-* 3종: ai-news +6노드/+6엣지 · local-llm +13/+14 · video-saas +3/+2 ⇒ 합계 +22 노드 +22 엣지
+- **actionable 추가**: YES — 2항목 (voice-isolator 자체 샘플 확인 · LuceLoop 자체 과제 재검증) + 기존 1항목 갱신 (rtk — v1.3.0 이상 설치 의무화 · deny 우회 결함)
+- **독립 검증**: GitHub API 9레포 (rtk ★88,250→88,381 · v1.3.0 공개 시각 일치 · EponaX ★9 · BaseRSI ★31 · LongWM ★9 · MediaStormBench ★89 Apache-2.0 · lightdecision ★27 MIT · Haru ★913 · lucebox ★3,042 정확 일치 · voice-isolator ★531→535) · HF papers API 5편 (업보트 82→112 · 68→90 · 53→61 · 39→50 · 34→50 — 자연 드리프트 +8~+30 · githubRepo 전부 일치) · HF models API 4건 (Haru 12,732+GGUF 56,693 · LuceLoop 29,258 — lastModified 11-28T18:32Z = 개명일 정확 일치 · voice-isolator 28,393 — 단일 커밋 일치) · HF org API 6조직 (higurashi-ai 2 · inworld 2 · Lucebox 18 · HorizonRobotics 21 · NJU-LINK 3 · MediaStorm-Tech 0) · 🔴 fields=license 미반환 확인([[무응답-오귀속]] — 라이선스 3건은 수집기 보고 인용으로 명시)
+- **볼트 → 수집기 판정 이행** 2건: ④ **rtk v1.3.0 트리거 성립** — 트리거 목록에 **④ 보안 경계 우회 수정(권한 · 샌드박스 · 인증)** 정식 추가 (브레이킹 없는 마이너도 트리거 · [[pi-agent-harness]] ②와 한 쌍 — 페이지에 기록) ⑤ **LuceLoop 판정 4 비해당 동의** — 가중치 튜닝 파생 수록 + [!warning](튜닝 방법 · 데이터 미기재 · 130문항 슬라이스 · +3.8%p=5문항) · 11-28 개명(lastModified로 실측 확인) 전부 이행
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**릴리스 트리거 기준이 확정됐고, "측정이 대상을 반증한다"가 두 도메인에서 동시에 나왔다.** GitHub 쪽: rtk v1.3.0은 브레이킹 0건이지만 **deny 규칙이 줄 연속(`\`)으로 우회되던 결함 수정**을 포함 — 볼트가 11-30에 선제 판정한 트리거 ④(보안 경계 우회 수정)의 첫 적용 사례로, "패치/기능 마이너 = 비트리거" 규칙의 예외가 정식화됐다. 벤치 쪽: [[LongWM-Bench]]는 12지표로 **분해를 강제하는 측정 설계**(SC 동률 뒤 재방문 기억 3.2배 — [[복합지표-분해]] 반대편 축 첫 사례)이고, [[MediaStormBench-CameraLog]]는 **VLM이 "모른다"를 말하지 않는 것**(기권률 0.00 · 오답 전환 100%)까지 계측해 "Log 판별을 VLM에 맡기면 찍는 것과 같다"를 증명했다.
+
+### 🏆 주요 발견
+- [[자기제한-명시]] **"절차 정직성" 신유형 2건** — [[voice-isolator]]가 자기 벤치의 3중 이해충돌(관리자=제작자 · 평가셋 비공개 · 화자 겹침)을 README가 자인(지금까지는 "수치의 범위" 자인 → 이번엔 "수치를 만든 절차" 자인) · [[Haru-4B]]가 "품질 벤치 0 + 사실 신뢰 불가"를 카드에 명시 — 이번 배치는 **반대 사례 0건**(11-30 n=4 이후 미발생)
+- [[하네스-설계-축]] **역방향 정량화** — [[BaseRSI]]: 하네스(프롬프트 · 줌인)의 활성값 차이(ReGap)를 몇 개 KV 뉴런에 회귀로 써넣어(ReKey) 하네스 없이 같은 효과 · 학습 0 · forward-pass만 · OOD 이득은 ID의 절반
+- [[System-One-모델]] 표본 5 — [[LightDecision-1]]: 순서 불변 헤드로 점수화조차 선택지 수에 비례하지 않게(128선택지 11.03× · 순서 뒤집힘 0%) · 보상 · 지식 과제 열위를 표가 스스로 공개
+- [[원본-파생-역전]] — "순위는 GGUF · URL은 원본" 4번째([[Haru-4B]] GGUF 4.5배 · ♥는 원본 1,285 vs 131로 관심/사용 분리 패턴 유지) + "튜닝 파생 ≠ 재포장" 2번째 확정([[LuceLoop]] — 방법론 실질 변경이면 수록, 미기재는 [!warning] 병기)
+- [[복합지표-분해]] 2건 — [[LongWM-Bench]](분해 강제 벤치 · 측정 설계 축 3번째: ProxyGenBench · Vernier에 이어) + [[EponaX]](**복합 점수 + 입력 조건 비대칭(6C vs 1C)이 겹치면 인용 오류가 2중으로 숨는다**)
+- [[MediaStormBench-CameraLog]] — video-saas 직접 접점: 스펙 문서 제공이 모델마다 역효과(GPT-6 Astra +0.13 ↔ Gemini 3.1 Pro −0.05) · Not-Log 소형 분류기 0.96 — "특화 소형 > 범용 VLM"의 또 사례
+- 엔티티 4건 — [[HorizonRobotics]] 21모델(HoloBrain · HoloMotion · HWM — 자율주행→로보틱스 월드모델 확장 신호) · [[Lucebox]] 18모델 + 런타임 ★3,042("모델+전용 런타임" 세트) · [[higurashi-ai]] 2 · [[inworld]] 2
+- 수집기 운영 — GitHub 슬롯 축소 규칙 유지(미보유 신규 0) · edgeever v2.36.0 마이너는 트리거 ①–④ 비해당 판단(올바름) · **Ming-Image "Kolibri 선례를 비공식 재포장에 확장" 판정 요청은 다음 배치 응답 대상**
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드/릴리스 노트 판독만 · rtk v1.3.0 설치 · Haru 추론 · voice-isolator 분리 · LuceLoop 재검증 전부 미실행
+- 논문 본문 표 수치 다수 **수집기 판독 인용**(EponaX 표 5·6 · LongWM 표 2 · CameraLog 표 3·4 · LightDecision 표 1·3 · BaseRSI 표 1 — 볼트 arXiv 직접 판독 0 · LuceLoop 카드 표도 수집기 인용)
+- 라이선스 3건(Apache-2.0 — Haru · LuceLoop · voice-isolator)은 **수집기 보고 인용** — HF API fields=license 미반환([[무응답-오귀속]])으로 볼트 직접 확인 불가
+- [[Haru-4B]] RTFx 2.20의 해석(프레임당 스텝 시간 vs 실시간 배율) — 카드 문맥상 유력 해석이나 볼트 미확정
+- [[voice-isolator]] VIBE 복원(restoration) 보드 — 수집기 조회 실패(15바이트) 그대로 **미확인**
+- NJU-LINK(3모델 · ★9 "Coming Soon")/MediaStorm-Tech(0모델) 엔티티 미신설 — 근거 판정은 볼트 주관, 다음 배치 재등장 시 재판정
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/tmp/ing1201-scripts/`
+
+### 🔥 actionable 최우선
+1. **voice-isolator 자체 샘플 확인** — 배경음 인터뷰 1클립 v1/realtime 분리(중간 · Apache-2.0 로컬 도구 — 음성 체인 접점)
+2. **LuceLoop 자체 과제 재검증** — 사고 토큰 절반 주장이 전체 문항에서 유지되는지(낮음 · 자기신고 + 슬라이스 표본)
+3. **rtk — v1.3.0 이상 설치** (기존 항목 갱신 — v1.2.1 이하 deny 우회 결함)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **12-01 자동수집 9건** — 처리 세션 중 수집 크론 도착(11-24 · 11-30 선례 적용): openvino 2026.5.0(트리거 ① Python 3.10 지원 중단 · ★11,425→13,376 급증 — 볼트 재확인 권장) · papers 5편(MeT · Paintress · LoopTitan · EmbodiedExploreGym · MarrBench — MeT 초록 선택적 비교 · LoopTitan 자기 한계 명시는 판정 요청) · models 3건(Ming-Image — Kolibri 선례 비공식 재포장 확장 판정 요청 · MAGI-2 NVFP4 — 제3자 양자화 + 원본 dl 0 미확인 · Inkling-3D-Coder) — raw.md에 그대로 대기 · **다음 배치 첫 일: 판정 요청 5건 응답**
+
+<!-- logged at 2026-12-01 -->

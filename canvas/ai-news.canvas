@@ -9608,6 +9608,66 @@
       "width": 400,
       "height": 200,
       "color": "3"
+    },
+    {
+      "id": "b1201-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-11-30 배치(12-01 처리) 릴리스 트리거 기준 확정 + 측정이 대상을 반증",
+      "x": 60,
+      "y": 69040,
+      "width": 400,
+      "height": 80,
+      "color": "5"
+    },
+    {
+      "id": "b1201-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/EponaX.md",
+      "x": 60,
+      "y": 69160,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/LongWM-Bench.md",
+      "x": 60,
+      "y": 69420,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/rtk.md",
+      "x": 60,
+      "y": 69680,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-ai-news-x1",
+      "type": "file",
+      "file": "wiki/concepts/복합지표-분해.md",
+      "x": 560,
+      "y": 69160,
+      "width": 400,
+      "height": 200,
+      "color": "3"
+    },
+    {
+      "id": "b1201-ai-news-e1",
+      "type": "file",
+      "file": "wiki/entities/HorizonRobotics.md",
+      "x": 1060,
+      "y": 69160,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -17608,6 +17668,36 @@
       "id": "b1129-ai-news-e2",
       "fromNode": "b1129-ai-news-3",
       "toNode": "b1129-ai-news-x2"
+    },
+    {
+      "id": "b1201-ai-news-h1",
+      "fromNode": "b1201-ai-news-hdr",
+      "toNode": "b1201-ai-news-1"
+    },
+    {
+      "id": "b1201-ai-news-h2",
+      "fromNode": "b1201-ai-news-hdr",
+      "toNode": "b1201-ai-news-2"
+    },
+    {
+      "id": "b1201-ai-news-h3",
+      "fromNode": "b1201-ai-news-hdr",
+      "toNode": "b1201-ai-news-3"
+    },
+    {
+      "id": "b1201-ai-news-e1",
+      "fromNode": "b1201-ai-news-1",
+      "toNode": "b1201-ai-news-x1"
+    },
+    {
+      "id": "b1201-ai-news-e2",
+      "fromNode": "b1201-ai-news-2",
+      "toNode": "b1201-ai-news-x1"
+    },
+    {
+      "id": "b1201-ai-news-e3",
+      "fromNode": "b1201-ai-news-1",
+      "toNode": "b1201-ai-news-e1"
     }
   ]
 }

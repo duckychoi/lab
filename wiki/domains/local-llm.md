@@ -4,7 +4,7 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-11-25
+updated: 2026-12-01
 sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md]
 ---
 
@@ -956,3 +956,11 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 - 🆕 [[Qwen3.8-27B-NariQ-GGUF]] (dl30 43,939 · ♥324 · [[nari-labs]] 🆕) — QTIP 기반 트렐리스 코드 PTQ · 27B를 3비트 10.1GB · **전용 llama.cpp 포크 필수**(SM120 최적화 · M3 Pro 3.8 tok/s) · 느린 디코드(88.9 vs 94.7)를 같은 표에([[자기제한-명시]]) · [[원본-파생-역전]] 판정 4 "신규 기법 예외" 첫 사례.
 - 🆕 [[Hy-MT3-30B-A3B]] (GGUF dl30 46,197 = 원본 37.8배 · [[Tencent]]) — 102개 언어 번역 MoE · 오역 −43%(MT2 대비) · ⚠️ **주 지표 TransRubric은 자체 평가기**([[측정도구-먼저-반증]] 이중성) · 사고 모드에는 전패 명시 · 컨텍스트 8,192.
 - 🆕 [[GigaChat4-37B-A4B]] (GGUF dl30 44,178 = 원본 40.2배 · [[Sber]] 🆕) — **GDN 24 + DSA 8(3:1) 하이브리드 MoE**([[Stable-GDN-2]] 실용 사례) · 1M 컨텍스트 · LiveCodeBench 85.00 ↔ Terminal-Bench 39.33<49.40 등 지는 행 6+ 나란히 · 🔴 **비상업 개인 전용 라이선스([[라이선스-지역-제외]] 사용 주체 변형 — 수집기 보고 · 볼트 미검증)**.
+
+## 2026-12-01 배치 (11-30 자동수집 9 중 local-llm 5 — 볼트 재분류)
+🎯 **축**: **"학습·구조 없이 가볍게"가 네 방향에서 동시에** — 하네스를 가중치에([[BaseRSI]] · 학습 0 편집) · 선택지 결정을 1회 순전파로([[LightDecision-1]]) · 사고 토큰을 튜닝으로 반으로([[LuceLoop-26B-Fast-GGUF]]) · 음성 처리를 64M으로([[voice-isolator]]). 반면 [[Haru-4B]]는 구조 혁신인데 품질 벤치 0 — **가벼움의 증명책이 갈린다**(수치 있음 ↔ 미기재).
+- 🆕 [[BaseRSI]] (업보트 68→90 · 2위 · ★31) — 하네스(프롬프트 · 줌인)의 활성값 차이(ReGap)를 몇 개 KV 뉴런에 회귀로 써넣어(ReKey) 하네스 없이 같은 효과 · **학습 0 · forward-pass만 · 편집 누적** · Qwen3.8-27B ID +11.7 / OOD +6.1(절반) · 10 벤치 전부 시각 추론([[하네스-설계-축]] 역방향 정량 사례).
+- 🆕 [[LightDecision-1]] (업보트 34→50 · 5위 · MIT ★27) — **순서 불변 헤드**로 선택지별 확률 1회 순전파 · 128선택지 11.03× · P95 0.76 s · 순서 뒤집힘 0%(경쟁 0.69–15.28%) · 게임/에이전트 이기고 VLRewardBench · MMMU-Pro는 진다([[System-One-모델]] 표본 5).
+- 🆕 [[Haru-4B]] (원본 dl 12,732 · GGUF 56,693 = 4.5배 · [[higurashi-ai]] 🆕) — 133 ms 프레임 풀듀플렉스(9개 언어 한국어 포함) · 연속 잠재 + MeanFlow 1스텝 · M5 Q8_0 스텝 60 ms · 🔴 **품질 벤치 0** + Q4_K 텍스트 붕괴 · 카드 자인 "연구용 · 사실 신뢰 불가"([[자기제한-명시]]) · [[원본-파생-역전]] "순위는 GGUF · URL은 원본" 4번째.
+- 🆕 [[LuceLoop-26B-Fast-GGUF]] (dl 29,258 · ♥86 · [[Lucebox]] 🆕) — Inkling-2-Mini **가중치 튜닝** 간결 추론 파생(판정 4 비해당 2번째) · 합계 109→114/130(+3.8%p=5문항) · 토큰 −50.2% · 벽시계 2.01× · 🔴 **튜닝 방법 · 데이터 미기재 + 앞쪽 40–50문항 슬라이스** [!warning](판정 5 이행) · 런타임 lucebox ★3,042.
+- 🆕 [[voice-isolator]] (dl 28,393 · ♥1,126 · [[inworld]] 🆕) — 48 kHz 음성 분리 64M/58M(룩어헤드 20 ms · 지연 63 ms) · 듀얼패스 7블록(어텐션 4 · Mamba 3) · **자기 VIBE 벤치의 3중 이해충돌을 README가 자인**([[자기제한-명시]] "절차 정직성" 신유형) · realtime 0.718 vs ClearerVoice 0.695는 자기 규칙상 동률 · Apache-2.0 — 쇼츠·인터뷰 음성 정리 즉용 후보.

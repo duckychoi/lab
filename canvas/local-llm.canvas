@@ -2129,6 +2129,136 @@
       "width": 400,
       "height": 200,
       "color": "6"
+    },
+    {
+      "id": "b1201-local-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-11-30 배치(12-01 처리) 학습·구조 없이 가볍게 — 가중치 굽기 · 1회 순전파 · 토큰 반토막 · 64M",
+      "x": 60,
+      "y": 26090,
+      "width": 400,
+      "height": 80,
+      "color": "5"
+    },
+    {
+      "id": "b1201-local-1",
+      "type": "file",
+      "file": "wiki/sources/BaseRSI.md",
+      "x": 60,
+      "y": 26210,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-local-2",
+      "type": "file",
+      "file": "wiki/sources/LightDecision-1.md",
+      "x": 60,
+      "y": 26470,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-local-3",
+      "type": "file",
+      "file": "wiki/sources/Haru-4B.md",
+      "x": 60,
+      "y": 26730,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-local-4",
+      "type": "file",
+      "file": "wiki/sources/LuceLoop-26B-Fast-GGUF.md",
+      "x": 60,
+      "y": 26990,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-local-5",
+      "type": "file",
+      "file": "wiki/sources/voice-isolator.md",
+      "x": 60,
+      "y": 27250,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1201-local-x1",
+      "type": "file",
+      "file": "wiki/concepts/하네스-설계-축.md",
+      "x": 560,
+      "y": 26210,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1201-local-x2",
+      "type": "file",
+      "file": "wiki/concepts/System-One-모델.md",
+      "x": 560,
+      "y": 26470,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1201-local-x3",
+      "type": "file",
+      "file": "wiki/concepts/자기제한-명시.md",
+      "x": 560,
+      "y": 26730,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1201-local-x4",
+      "type": "file",
+      "file": "wiki/concepts/원본-파생-역전.md",
+      "x": 560,
+      "y": 26990,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1201-local-e1",
+      "type": "file",
+      "file": "wiki/entities/higurashi-ai.md",
+      "x": 1060,
+      "y": 26210,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1201-local-e2",
+      "type": "file",
+      "file": "wiki/entities/inworld.md",
+      "x": 1060,
+      "y": 26470,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1201-local-e3",
+      "type": "file",
+      "file": "wiki/entities/Lucebox.md",
+      "x": 1060,
+      "y": 26730,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -3516,6 +3646,76 @@
       "id": "b1129-local-e4",
       "fromNode": "b1129-local-1",
       "toNode": "b1129-local-x3"
+    },
+    {
+      "id": "b1201-local-h1",
+      "fromNode": "b1201-local-hdr",
+      "toNode": "b1201-local-1"
+    },
+    {
+      "id": "b1201-local-h2",
+      "fromNode": "b1201-local-hdr",
+      "toNode": "b1201-local-2"
+    },
+    {
+      "id": "b1201-local-h3",
+      "fromNode": "b1201-local-hdr",
+      "toNode": "b1201-local-3"
+    },
+    {
+      "id": "b1201-local-h4",
+      "fromNode": "b1201-local-hdr",
+      "toNode": "b1201-local-4"
+    },
+    {
+      "id": "b1201-local-h5",
+      "fromNode": "b1201-local-hdr",
+      "toNode": "b1201-local-5"
+    },
+    {
+      "id": "b1201-local-e1",
+      "fromNode": "b1201-local-1",
+      "toNode": "b1201-local-x1"
+    },
+    {
+      "id": "b1201-local-e2",
+      "fromNode": "b1201-local-2",
+      "toNode": "b1201-local-x2"
+    },
+    {
+      "id": "b1201-local-e3",
+      "fromNode": "b1201-local-3",
+      "toNode": "b1201-local-x3"
+    },
+    {
+      "id": "b1201-local-e4",
+      "fromNode": "b1201-local-3",
+      "toNode": "b1201-local-x4"
+    },
+    {
+      "id": "b1201-local-e5",
+      "fromNode": "b1201-local-4",
+      "toNode": "b1201-local-x4"
+    },
+    {
+      "id": "b1201-local-e6",
+      "fromNode": "b1201-local-5",
+      "toNode": "b1201-local-x3"
+    },
+    {
+      "id": "b1201-local-e7",
+      "fromNode": "b1201-local-3",
+      "toNode": "b1201-local-e1"
+    },
+    {
+      "id": "b1201-local-e8",
+      "fromNode": "b1201-local-5",
+      "toNode": "b1201-local-e2"
+    },
+    {
+      "id": "b1201-local-e9",
+      "fromNode": "b1201-local-4",
+      "toNode": "b1201-local-e3"
     }
   ]
 }

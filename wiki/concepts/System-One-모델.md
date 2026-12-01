@@ -4,7 +4,7 @@ type: concept
 domain: ai-news
 tags: [concept, system-one, typed-decisions, scoring-head, caching, low-latency, agent]
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-01
 sources: [Jeva.md, VideoJev.md, SearchJev.md, SO-Arena.md, Actor-Judge-Teacher.md, AutoTrust-JEV-27B.md, Jeveration.md]
 reliability: medium
 ---
@@ -102,3 +102,9 @@ CLAUDE.md 규약(*"3개 이상 소스에서 등장한 개념은 반드시 concep
 - 🆕 [[Jeveration]] (NUS · arXiv 2611.24738): 같은 System One 결정 패러다임(고정 VLM Jev + 병렬 예측)으로 **512px 이미지를 1회 forward 생성**(78ms · H200) + i2i · 밀집 예측까지 한 체크포인트. 공유 랜덤 상태로 병렬 예측을 하나의 이미지로 수렴시킨다.
 - ⚖️ 이 페이지의 정의("LLM/MLLM 에게 답을 생성시키지 않고 점수화")는 **출력이 타입화된 결정일 때**의 기술로 좁혀 읽어야 한다. 핵심 공통분모는 *병렬 · 단일 패스 · 저지연*.
 - 🔴 품질: GenEval 0.74 · DPG 78.24 — Janus-Pro-7B(0.80 · 83.91)보다 낮다(arXiv 표 볼트 대조). 속도 우위만 실측.
+
+## 🔄 2026-12-01 — [[LightDecision-1]]: 점수화조차 선택지 수에 비례하지 않게 만든 표본 5
+- [[LightDecision-1]] (CUHK · 업보트 34→50 · MIT): **순서 불변(permutation-equivariant) 헤드**로 선택지별 확률을 한 번의 순전파로 출력 — 선택지마다 별도 브랜치 + 공유 prefix. 27B · 2,048토큰 · 128선택지에서 **11.03×** · P95 0.76 s. **순서 바꿈 시 선택 뒤집힘 0%**(경쟁 모델 0.69–15.28%) — 선택지 순서 편향이 구조적으로 제거됐다.
+- 🎯 이 페이지의 정의("생성시키지 않고 점수화")에서 한 단계 진행: Jev 계열이 "생성 → 판정"이었다면 LightDecision-1은 **"인코딩 → 분류"** — 선택지가 명시된 저지연 결정(게임 행동 · 에이전트 분기)에 특화.
+- 📌 표가 스스로 용도 경계를 그린다: 이기는 곳 GameWorld PG 41.33(GPT-6 Luna 36.03, +5.3) · Habitat 48.67 — 지는 곳 **VLRewardBench 73.21 < WeMM-JEV-27B 75.77 · Jev 1.14 75.41** · MMMU-Pro 53.18 < 54.74(수집기 판독). **"보상 모델 · 지식 과제에서는 못 이긴다"** — 11-14 "값싼 사후 판정자" 재정의와 일관되게, 이 계열의 영역은 계속 좁아지고 명확해진다.
+- ⚖️ 표본: SO-Arena(벤치) · Actor-Judge-Teacher(이론) · AutoTrust-JEV-27B(모델) · Jeveration(생성 확장) · **LightDecision-1(구조 압축)** — 서로 다른 주체 5건. 10-14의 "표본 3 · 같은 날 발행" 한계는 해소.

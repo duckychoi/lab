@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-11-25
+updated: 2026-12-01
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md]
 ---
 
@@ -707,3 +707,7 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 🎯 **축**: **영상 품질을 코드 밖 계층으로** — 제작은 코딩 에이전트, 판단은 분리된 지각([[VibeVideoAgent]]) / 능력 전이는 이미지 편집기 쪽에서([[I2VT]]). 볼트 Remotion 파이프라인과 직접 접점.
 - 🆕 [[VibeVideoAgent]] (업보트 60 · ★17 · MIT · [[Kling-Keye]] 🆕) — 렌더 초안을 **보고 듣고 고치는** 지각 루프 · MCP 7 프리미티브 + `probe_media` · "위험한 결정 미니 프리뷰 먼저" · L3 4.03→4.43 · 🔴 초록은 개선만(Sonnet L1·L2 하락 표에만) + 지각·심판 같은 Gemini 계열 편향 미검증([[자기제한-명시]]) · actionable 등록.
 - 🆕 [[I2VT]] (업보트 49 · ★53 · Apache-2.0 · [[Carnegie-Mellon-University]] 🆕) — 이미지 편집기를 1프레임 영상 편집 + 디노이징 단계별 안내 증류 · 새 쌍 영상 데이터 0 · OpenVE++ 벤치 · **분포 밖 충실도 하락(80.2→77.1) 표 공개** — 전이의 대가가 충실도.
+
+## 2026-12-01 배치 (11-30 자동수집 9 중 video-saas 1 — 볼트 재분류)
+🎯 **축**: **자동화가 조용히 실패하는 지점의 측정** — [[MediaStormBench-CameraLog]]가 "VLM이 찍는다"를 프로브로 계측했다. 11-30 [[VibeVideoAgent]](QA 루프)와 짝이 된다: 루프가 렌더를 고치는 쪽 vs 루프에 넣기 전의 **입력 판정 한계**를 보이는 쪽.
+- 🆕 [[MediaStormBench-CameraLog]] (업보트 39→50 · 4위 · ★89 Apache-2.0) — 실촬영 Log 클립 330개로 13종 Log 커브 식별 벤치 · **프레임만 최고 0.20 = "항상 D-Log" 찍기 0.16과 근접**(무작위 0.06) · Opus 5.5 0.13 · Qwen3.8-Max 0.06 · **기권률 0.00 · 오답 전환 100%** — 사전지식(장면 · 브랜드)으로 찍음 · 스펙 문서 제공이 모델마다 역효과(GPT-6 Astra +0.13 ↔ Gemini 3.1 Pro −0.05) · Not-Log 소형 분류기 0.96. 🎯 **영상 SaaS 파이프라인 규칙: Log 커브 판별은 VLM 금지 — 메타데이터 보존이 유일한 해법**([[측정도구-먼저-반증]] 인접 · [[video-saas]] 볼트 체인 색 공간 가정 점검 actionable).

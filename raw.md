@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-11-28 (✅ **9건 전량 처리** — 11-28 자동수집 · 대기 0건 — `^- URL:` 9 → 0 · 수집 공백 2일(11-26·27) 기록은 자기보고 블록에 보존)
+updated: 2026-12-01 (✅ **11-30 자동수집 9건 전량 처리** — 11-29 판정(⑤건)·수집기 자기보고(11-29·11-30) 블록 보존 · 🆕 **처리 중 12-01 자동수집 9건 도착**(openvino 2026.5.0 · papers 5편 · models 3건) — ⏭️ 다음 배치 대기 · 현재 `^- URL:` = 9)
 ---
 
 # Raw 대기열
@@ -1387,62 +1387,6 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - NariQ는 원본(Qwen3.8-27B)이 볼트 보유지만 **새 양자화 기법**이라 판정 4 비해당으로 판단. Hy-MT3 · GigaChat4는 Kolibri 선례대로 순위는 공식 GGUF, URL은 원본(카드 정보 원본에 있음).
   - 다음 후보: black-forest-labs/FLUX.2-klein-base-9b-fp8(34,731 · 11-19 수정) · CaryPalmer/Kintsugi-27B(22,861) · nvidia/Nemotron-3.5-Parse(22,094) · llamaindex/OCRia-nano-1(9,982 · 11-27 수정) · meituan-longcat/LongCat-Video-Avatar-1.6(6,448).
 
-## [2026-11-30] 자동수집 | rtk-ai/rtk v1.3.0 — 인프라 필터(terraform · nix · ansible · opentofu) 추가 · 권한 deny 규칙 우회 수정 (릴리스 트리거 재등장)
-- URL: https://github.com/rtk-ai/rtk
-- 도메인: ai-news
-- 스타수: 88,250(Trending Rust 일간 +96, 관측 2026-11-30T09:0xZ) · fork 5,681 · Rust · Apache-2.0(API 기준 — 볼트 [[rtk]] 는 `engine/` BUSL-1.1 병기) · 생성 2026-01-22 · pushed 11-30T08:16Z · 릴리스 v1.3.0 2026-11-30T08:01Z(커밋 `b3693b4`, 직전 정식 v1.2.1 — 사이에 rc 다수)
-- 한줄요약: 볼트 보유 [[rtk]](에이전트가 읽는 셸 출력을 압축하는 CLI 프록시)의 **마이너 정식 릴리스**. 릴리스 노트(8,047자, "BREAKING" 0건 — 브레이킹 없음) 기준 기능 2개: ① terraform · nix · ansible · opentofu 출력 필터 ② recall 출력량을 호출 단위로 측정하는 트래킹. 나머지 ~50개는 버그 수정이며 그중 **보안 관련**: `permissions` — 줄 연속(`\`)으로 명령을 쪼개면 deny/ask 규칙이 빠지던 문제 수정(3커밋), `hook` — 읽을 수 없는 Gemini 설정 파일에서 fail-closed, `delegate-reads`가 이미지 · PDF까지 우회시키던 문제 수정. 토큰 절감률에 대한 새 수치는 노트에 없음(확인 경로: 릴리스 본문 전체). 실용성: Claude Code 훅으로 rtk를 쓰는 경우 **권한 deny 규칙이 줄 연속으로 우회되던 결함**이 고쳐졌으므로 업데이트 가치가 있다 — 기능 추가 자체는 인프라 CLI 사용자 한정.
-
-## [2026-11-30] 자동수집 | EponaX: 실차 배포용 월드-액션 주행 모델 레시피 — NAVSIM v1 92.5 PDMS (arXiv 2611.35081)
-- URL: https://huggingface.co/papers/2611.35081
-- 도메인: ai-news
-- 업보트 82(11-30 페이지 1위) · 소속 HorizonRobotics · 코드 https://github.com/GarlicBa/EponaX · 게재 2026-11-25
-- 한줄요약: 멀티카메라(6C) 관측을 압축 다시점 표현으로 바꾸고, 학습 때만 미래 외관 · 기하 · 의미를 예측해 백본에 장기 동역학을 학습시킨 뒤 **배포 시엔 궤적 경로만 남기는** 월드-액션 모델. 약 35K 시간 실주행 데이터. 초록: NAVSIM v1 PDMS 91.9(GRPO 전) → 92.5(후), v2 navtest EPDMS 91.8 · navhard 48.3, 실차 4개 도심 경로 ≈240 km를 10 Hz로 주행, 100 km당 안전 개입 3–5회. **본문 표 5 · 6 지는 행**: v1 EP(진척) 85.0/85.7 < PhysWAM 88.7 · ReCogDrive 87.3, RL 없는 TTC 97.4 < DriveVA 98.7, DAC 98.5 < DriveVLA-W0 99.1. v2 EC(확장 승차감) 81.4/83.1 < PhysWAM 90.5 · ExploreVLA 86.8, RL 없는 EP 87.4 < Auto-JEPA 90.5. ⚠️ 입력이 **카메라 6대**인데 비교 대상 다수는 1대(1C) — 입력 조건이 같지 않은 표. 인간 PDMS 94.8에는 아직 미달. 실용성: 자율주행 도메인(볼트 축 밖) — "학습 시 월드모델 보조 과제, 배포 시 제거" 설계 참고용.
-
-## [2026-11-30] 자동수집 | BaseRSI: 하네스가 주는 효과를 학습 없이 가중치에 써넣는 재귀 자기개선 (arXiv 2611.24578)
-- URL: https://huggingface.co/papers/2611.24578
-- 도메인: ai-news
-- 업보트 68–69(목록 68 · 단건 69, 11-30 페이지 2위) · 소속 Chinese University of Hong Kong, Shenzhen · 코드 https://github.com/beita6969/BaseRSI · 게재 2026-11-18
-- 한줄요약: 베이스 VLM이 자기 하네스(프롬프트 · 줌인 등)를 개선한 뒤, 하네스가 **블록별로 만드는 활성값 차이(ReGap)** 를 몇 개 key-value 뉴런에 회귀로 써넣어(ReKey) 하네스 없이도 같은 효과를 내게 하는 **학습 없는(forward-pass만) 편집**. 라운드마다 편집이 한 체크포인트에 누적. **본문 표 1(Qwen3.8-27B 베이스, 3회 평균±표준편차)**: ID 평균 60.4 → 72.1(+11.7), OOD 평균 64.5 → 70.7(+6.1), BabyVision 39.1 → 60.7. 비교군 최고 RRSI ID 65.1 · Self-Refine/Two-stage zoom OOD 68.4. **약한 칸**: BLINK 76.6은 GPT-6 Luna 76.6과 동률, Spatial Viz 66.1 vs SkillOpt 65.9(표준편차 ±2.5–3.9 범위 안), OOD 이득 +6.1은 ID +11.7의 절반. 볼트 [[하네스-설계-축]] 의 역방향(하네스 → 가중치) 사례. 실용성: 로컬 Qwen3.8-27B에 프롬프트 하네스 효과를 굽는 경로 — 코드 공개, 단 10개 벤치 모두 시각 추론이라 텍스트 · 에이전트 과제 일반화는 미검증.
-
-## [2026-11-30] 자동수집 | LongWM-Bench: 60–180초 상호작용에서 월드모델의 재방문 기억 · 인과 일관성 평가 (arXiv 2611.36088)
-- URL: https://huggingface.co/papers/2611.36088
-- 도메인: ai-news
-- 업보트 53(11-30 페이지 3위) · 소속 NJU-LINK Lab · 코드 https://github.com/NJU-LINK/LongWM-Bench · 게재 2026-11-26
-- 한줄요약: 300과제 · 평균 40.8턴 · 목표 길이 60–180초의 인터랙티브 월드모델 벤치. 12개 지표(화질 · 시간 일관성 · 재방문 기억 GMS/LMS · 물리/인과 · 카메라 제어)로 12개 모델 평가. **본문 표 2 핵심**: 진화 일관성(EC) 최고가 DreamX-World 35.70, 8개 모델이 20 미만 — "장면 변화를 이어가는 것"이 공통 약점. Lyra 2.0과 Matrix-Game 2.0은 SC ≈79.4로 같지만 재방문 GMS 79.81 vs 24.78. Matrix-Game 3.0은 카메라 반응 CR 95.55인데 인과 CC 4.54 · EC 0.93. Cosmos 3는 SC · BC 최상위권(82.19 · 86.91)이지만 CR 23.64. ⚠️ 자동-인간 상관(SRCC 평균 0.945)은 **오픈 웨이트 10개 모델 · 40과제**로만 검증(폐쇄 2종 제외), Genie 3는 호스팅 인터페이스 한계로 60초 · 재방문/제어 지표 N/A. 실용성: [[복합지표-분해]] 의 월드모델 판 — 단일 "일관성" 점수로 모델을 고르면 안 된다는 근거.
-
-## [2026-11-30] 자동수집 | MediaStormBench-CameraLog: 멀티모달 모델은 메타데이터 없이 카메라 Log 커브를 맞힐 수 있나 (arXiv 2611.32172)
-- URL: https://huggingface.co/papers/2611.32172
-- 도메인: ai-news
-- 업보트 39(11-30 페이지 4위) · 소속 MediaStorm Tech(영상 제작사) · 코드 https://github.com/MediaStorm-Tech/MediaStormBench · 게재 2026-11-24
-- 한줄요약: 실촬영 Log 클립 330개 + 그레이딩된 음성 대조 77개로 13종 Log 커브(S-Log3 · LogC3/4 · D-Log · Apple Log 등) 식별을 묻는 벤치. 정답 보기를 지운 프로브로 "추측" 여부를 따로 잰다. **본문 표 3 · 4**: 프레임만 줬을 때 정확도 최고 0.20(Gemini 3.8 Flash · Kimi K3.1 Pro) — "항상 D-Log" 찍기 0.16, 무작위 0.06과 거의 차이 없음. Claude Opus 5.5 0.13 · Qwen3.8-Max 0.06(무작위 수준). 스펙 문서 제공 시 GPT-6 Astra 0.14 → 0.27로 오르지만 Gemini 3.1 Pro는 0.19 → 0.14로 **오히려 하락**. 정답을 지운 프로브에서 Claude · Gemini 전 모델 기권률 0.00 · 오답 전환 100% — 사전지식(장면 · 브랜드)으로 찍는다는 근거. 실용성: 영상 SaaS 컬러 파이프라인에서 **Log 커브 자동 판별을 VLM에 맡기면 안 된다** — 메타데이터 보존이 유일한 해법(비교군 작은 분류기는 Not-Log 판별 0.96로 유용).
-
-## [2026-11-30] 자동수집 | LightDecision-1: 선택지별 확률을 한 번의 순전파로 내는 4B · 27B 멀티모달 결정 모델 (arXiv 2611.37375)
-- URL: https://huggingface.co/papers/2611.37375
-- 도메인: ai-news
-- 업보트 34(11-30 페이지 5위) · 소속 The Chinese University of Hong Kong · 코드 https://github.com/LightDecision/lightdecision-1 · 게재 2026-11-27
-- 한줄요약: 자연어 선택지 집합(행동 또는 답)에 대해 **순서 불변(permutation-equivariant) 헤드**로 확률 분포를 한 번에 출력하는 System-1 결정 모델. 선택지마다 별도 브랜치, 공유 prefix로 지연 감소(27B · 2,048토큰 · 128선택지에서 11.03×). **본문 표 1**: 27B GameWorld PG 41.33(차순위 GPT-6 Luna Decisions 36.03, +5.3) · Habitat 48.67(GPT-5.5 47.33, +1.3) · P95 지연 0.76 s — 초록 수치와 일치. **지는 행**: VLRewardBench 73.21 < WeMM-JEV-27B 75.77 · Perplexity Decider-V1 75.49 · Jev 1.14 75.41, MMMU-Pro 53.18 < Jev 1.14 54.74. 4B는 VLRewardBench 68.51 < Intern-Decision-4B 68.55, ALFRED 13.33 = Intern 동률. 순서 바꿈 시 선택 뒤집힘 0%(표 3, 경쟁 모델 0.69–15.28%). 볼트 [[System-One-모델]] 계열 — 보상 모델 · 지식 과제에선 이기지 못한다는 점을 표가 스스로 보여준다. 실용성: 게임 · 에이전트 행동 선택처럼 선택지가 명시된 저지연 결정에 적합.
-
-## [2026-11-30] 자동수집 | higurashi-ai/Haru-4B — 133 ms 프레임 단위로 듣고 동시에 말하는 9개 언어 풀듀플렉스 음성 대화 베이스 모델(한국어 포함)
-- URL: https://huggingface.co/higurashi-ai/Haru-4B
-- 도메인: ai-news
-- 다운로드수: 원본 11,803(트렌딩 22위) / **speech.cpp용 GGUF(sakasegawa/Haru-4B-GGUF) 53,236 — 순위는 GGUF 기준(트렌딩 73위)** · 좋아요 1,227(GGUF 97) · Apache-2.0(코덱 VibeVoice 토크나이저는 MIT) · 생성 2026-11-12 · 수정 11-13 · 코드 https://github.com/higurashi-ai/Haru (★888 · Apache-2.0)
-- 한줄요약: Qwen3.5-4B 텍스트 백본에 사용자 음성 · 모델 음성 · 모델 텍스트를 **한 위치에 합산**해 7.5 Hz(133 ms)마다 듣기와 말하기를 동시에 하는 풀듀플렉스 모델. 음성은 프레임당 64차원 연속 잠재값, 4층 MLP + MeanFlow **1스텝 샘플링**(이산 오디오 토큰 · 별도 오디오 트랜스포머 없음). 실제 음성 4,000만 시간 사전학습, 텍스트 캐릭터 카드 + 3초–3분 참조 음성으로 목소리 지정(음성 복제 — 권리 있는 목소리만 사용하라고 카드가 명시). 공식: MacBook 종단 지연 ≈65 ms, NVIDIA GPU 약 12 GB. **GGUF 카드 실측(speech.cpp, 화면 잠금, 3회 중앙값)**: M5 Metal Q8_0 스텝 60 ms(RTFx 2.20) · F16 89 ms, RTX 2080 Vulkan Q4_K 26 ms. **지는 행**: Q6_K 이하는 공식 8비트보다 오차가 크고 Q4_K는 "텍스트가 구두점 · 깨진 문자 나열로 무너짐", 화면이 켜져 있으면 M5 F16 스텝 92–108 ms로 133 ms 한계에 근접, ARM CPU에서 F16은 반정밀 누적 오버플로. 🔴 **품질 벤치 수치 없음**(확인 경로: 원본 카드 전문 · 기술 블로그 본문 grep "Full-Duplex-Bench/WER/MOS/Moshi 비교" 0건 — 레퍼런스에 Moshi만 인용). 카드 자체가 "연구용 사전학습 베이스, 사실 신뢰 불가 · 지시 따르기 안 됨"이라고 명시. 실용성: 한국어 포함 로컬 실시간 음성 대화 연구용 — 서비스 투입 전 미세조정 필수.
-
-## [2026-11-30] 자동수집 | Lucebox/LuceLoop-26B-Fast-GGUF — Inkling-2-Mini 간결 추론 가중치 튜닝 파생, 사고 토큰 절반 · 벽시계 2.01배
-- URL: https://huggingface.co/Lucebox/LuceLoop-26B-Fast-GGUF
-- 도메인: ai-news
-- 다운로드수: 26,483(30일 · 누적 동일, 트렌딩 52위) · 좋아요 64 · Apache-2.0(원본 상속) · base_model thinkingmachines/Inkling-2-Mini · 생성 2026-11-23 · **11-28 개명**(Inkling-2-Mini-Fast → LuceLoop 26B Fast, 출처 표기 명확화 — 카드 수정 트리거) · 런타임 https://github.com/Luce-Org/lucebox (★3,042 · Apache-2.0)
-- 한줄요약: 볼트 보유 Inkling-2-Mini(26.4B 루프 MoE)의 **가중치를 튜닝한 간결 추론 파생**이라 판정 4(n번째 단순 GGUF) 비해당으로 판단. 원본 DSpark MTP 스펙큘레이터 동봉, llama.cpp · `luce_server`에 프롬프트 · 템플릿 변경 없이 투입. **카드 표(자기신고, AMD R9700 1장 · temp 0 · IQ4_NL 대 IQ4_NL)**: MATH-500 31/40 → 33/40(벽시계 1.98×), HumanEval 38/40 → 38/40(2.21×, 사고 토큰 −74%), MMLU-Pro 40/50 → 43/50(1.91×), 합산 109/130 → 114/130(+3.8%p · 토큰 −50.2% · 2.01×). MATH-500 잘림 5/40 → 0/40, 일반 산문 KL 0.023 nats(Top-1 일치 93.4%). ⚠️ 각 벤치 **앞쪽 40–50문항만**(`0:40` 슬라이스) 총 130문항 — +3.8%p는 5문항 차이로 잡음 범위 가능, 에이전트 · 툴콜 · 장문 평가 없음, **튜닝 방법 · 데이터 미기재**(확인 경로: 카드 전문). 16 GB 빌드(전체 IQ4_NL 14.0 GiB)는 정확도 표 없이 "+17% 디코드"만. 실용성: 같은 품질 수준에서 사고 토큰을 반으로 줄이는 드롭인 교체 후보 — 채택 전 자체 과제로 재검증 필요.
-
-## [2026-11-30] 자동수집 | inworld/voice-isolator — 48 kHz 풀밴드 음성 분리(노이즈 제거) 64M · 스트리밍 58M(룩어헤드 20 ms)
-- URL: https://huggingface.co/inworld/voice-isolator
-- 도메인: ai-news
-- 다운로드수: 25,148(30일 · 누적 동일, 트렌딩 11위 · trendingScore 135.5) · 좋아요 1,091 · Apache-2.0(코드 · 가중치) · 생성/수정 2026-11-14(단일 커밋) · 코드 https://github.com/inworld-ai/voice-isolator (★531)
-- 한줄요약: STFT 밴드 분할(46밴드) + 듀얼패스 블록 7개(어텐션 4 · Mamba 3)로 복소 마스크 + 잔차를 내는 음성 분리기. 오프라인 v1(64.0M, 8초 청크)과 실시간 v1-realtime(58.2M, 인과, 룩어헤드 20 ms → 알고리즘 지연 63 ms) 2종. 약 1만 시간 학습. 입력에서 분리 음성을 빼면 배경음 · 반주 잔여 추출 가능. **자체 VIBE 벤치 Denoising 보드(SVG에서 수치 판독)**: Inworld 0.768 · Inworld realtime 0.718 · ClearerVoice MossFormer2_SE_48K 0.695 · resemble-enhance 0.646 · FastEnhancer-L 0.589 · DeepFilterNet3 0.510. **지는/약한 점**: realtime 0.718 vs ClearerVoice 0.695 격차 0.023은 **자기 규칙("0.03 미만은 동률")상 동률**, 복원(restoration) 보드 SVG는 조회 실패(15바이트 — 미확인), v1은 대역 복원 불가(v2 예정), 비슷한 음량의 두 화자는 둘 다 남김, 소형 GPU 미검증(A100 · H100 · B200 · B300 · CPU만). ✅ [[자기제한-명시]] 강한 사례: bench/README가 "벤치 관리자와 모델 제작자가 같고 체크포인트를 이 점수를 보며 골랐다 · 평가셋 비공개라 외부 재계산 불가 · 36개 항목은 학습 데이터 화자와 겹칠 수 있음"을 스스로 명시. 실용성: 쇼츠 · 인터뷰 음성 정리에 바로 쓸 수 있는 Apache-2.0 로컬 도구 — 수치는 자기 채점이라 자체 샘플로 확인 필요.
-
----
-
 ### 🔧 수집기 자기보고 — 11-30
 
 - 🕘 관측 시각 **2026-11-30T09:00–09:45Z** (서버 시각 = UTC).
@@ -1455,3 +1399,75 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - LuceLoop는 원본(Inkling-2-Mini) 볼트 보유지만 가중치 튜닝 파생이라 NariQ 선례대로 판정 4 비해당으로 판단 — 볼트 재판정 환영.
   - 다음 후보: llamaindex/OCRia-nano-1(12,632 · trendingScore 316 · 11-27 수정 · 자체 라이선스) · Alissonerdx/TE-PK-Minimax-H3(12,229) · baidu/ERNIE-5.5-Flash-Preview(4,711) · KRAFTON/Raon-1-mini(2,243) · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위 · 1,744).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = CameraLogBench · voice-isolator, local-llm 후보 = LuceLoop · Haru-4B, slam-3dgs/로보틱스 = EponaX.
+
+## [2026-12-01] 자동수집 | openvinotoolkit/openvino 2026.5.0 — Python 3.10 지원 중단(브레이킹) · GGUF 프런트엔드 프리뷰 · NNCF 3비트(U3) 압축 프리뷰 (릴리스 트리거)
+- URL: https://github.com/openvinotoolkit/openvino
+- 도메인: ai-news
+- 스타수: 13,376(Trending C++ 일간 +143 · 종합 Trending 8위, 관측 2026-12-01T09:01Z) · fork 3,999 · C++ · Apache-2.0 · 릴리스 2026.5.0 2026-11-30T15:09Z(볼트 [[openvino]] 기록 최신은 2026.4.1 · 10-01)
+- 한줄요약: 볼트 보유 Intel CPU · GPU · NPU 추론 툴킷의 **마이너 정식 릴리스**. 트리거 ① 브레이킹 해당 — 릴리스 노트 "Dropped support for Python 3.10 **since OpenVINO 2026.5**, OpenVINO.GenAI 2026.5, NNCF v3.5.0"(이번 버전 명시). 같은 "Discontinued in 2026" 절의 `openvino.runtime` 네임스페이스 제거 · AVX2 최소 요구 등은 **연간 누적 목록이라 이번 릴리스에서 제거된 것인지 노트만으로는 구분 불가**(확인 경로: 릴리스 본문 8,467자 전문). 기능: ① **GGUF 프런트엔드(프리뷰)** — Qwen3/3.5 · LFM2/3 GGUF를 직접 로드(Bonsai · Bonsai 2 등 GGUF 전용 모델 대상) ② GenAI에 MTP · DFlash 투기적 디코딩 + 프리픽스 캐싱(CPU · GPU) ③ NNCF 3비트(U3) 가중치 압축 + QAD(프리뷰, Qwen · Gemma · LLaMA) ④ Gemma 4 오디오 입력, Model Server 비디오 입력 ⑤ 신규 지원 모델(MiniCPM5-2B · LFM3 · Qwen-Image-2.1 · Qwen3-Omni 등, 초기 지원에 LTX-2.3 · Ternary-Bonsai-2-27B). ⚠️ **속도 · 정확도 수치는 릴리스 노트에 0건** — "faster"만 서술. 예고: 2027.0에서 Core Ultra 3 이후 GPU 기본 백엔드 Level Zero 전환, GenAI `start_chat()/finish_chat()` 폐기 예정. 실용성: Intel 노트북 · NPU 로컬 추론 사용자는 Python 3.11+ 환경 확인 후 업그레이드, GGUF 직접 로드는 프리뷰라 검증 필요.
+
+## [2026-12-01] 자동수집 | MeT(Memory Transformer): ViT에 계층형 순환 메모리를 내장해 메모리 용량을 독립 스케일링 — 인과 프레임 단위 동작 인식 (arXiv 2611.37432)
+- URL: https://huggingface.co/papers/2611.37432
+- 도메인: ai-news
+- 업보트 87(12-01 페이지 1위) · 소속 HUST Vision Lab · 코드 https://github.com/hustvl/MeT · 게재 2026-11-27
+- 한줄요약: ViT 블록 사이에 공간 특징으로 갱신되는 GRU형 순환 상태를 넣고 잔차로 되돌려, **입력 길이가 늘어도 상태 크기가 고정**된 비디오 메모리를 만든다. 메모리 폭(은닉 차원)을 백본과 따로 키울 수 있어 "메모리 용량"이 별도 스케일링 축이 된다는 주장(3개 모델 크기 × 15개 용량 구성). **본문 표 5 · 6**: THUMOS14 mAP MeT-Large 49.22(ViT-Large 42.53, TRecViT-Large 46.94, CMeRT 45.85), SSv2 Top-1 58.48(ViT-Large 31.57, TRecViT-Large 54.31) — MeT-Small(25.9M)도 SSv2 55.66으로 TRecViT-Large를 넘음. TRecViT-Large 대비 지속 상태 77.46 → 5.66 MB(−92.7%), 지연 18.46 → 6.18 ms/frame(≈3.0×). **지는 점(표 5)**: 같은 크기 ViT-Large 대비 파라미터 +58.8M(+19%) · GFLOPs +20.3(+16%) · **지연 4.04 → 6.18 ms(+53%)** — 초록은 "comparable parameter counts, GFLOPs, GPU peak"만 쓰고 지연 증가는 생략. 평가는 THUMOS14 · SSv2 두 데이터셋뿐이고 비교군은 인과(프레임 단위) 설정 위주. 실용성: 스트리밍 영상 동작 인식처럼 메모리 상한이 고정돼야 하는 엣지 환경용 백본 후보.
+
+## [2026-12-01] 자동수집 | Paintress(Eidetic Code World Model): 실행 가능한 코드 기하 프록시 + 3D 가우시안 외관 메모리로 "다시 돌아와도 같은 모습" 유지 (arXiv 2611.28878)
+- URL: https://huggingface.co/papers/2611.28878
+- 도메인: ai-news
+- 업보트 72(12-01 페이지 2위) · 소속 중국과학원 자동화연구소(CASIA) · 코드 링크 없음(HF githubRepo null) · 게재 2026-11-21
+- 한줄요약: 코드로 실행되는 기하 프록시가 구조 · 가시성을 강제하고, 생성된 프레임은 같은 좌표계의 3D 가우시안 맵에 신뢰도 게이트로 기록, 읽을 때는 복제본을 전체 관측으로 재정제해 생성 조건으로 쓰는 "쓰기/읽기 분리" 월드모델. 함께 낸 **Expedition-33** 벤치(11개 정적 장면 · 5개 경로군 · 15/30/60초 부재, 시스템당 165설정)에서 각 시스템을 **자기 첫 방문 프레임과 비교**. **본문 표 3**: ROI-LPIPS 0.1220(CWM 0.2731 · Lyra 2.0 0.2673 · HY-WorldPlay 0.1810), 디테일 유지 D 52.12%(CWM 10.91% · AgentGarten 11.52%), PSNR 24.35 dB. 표 4: 부재 구간 추정 가능 비율 100%(AgentGarten 68.48% · CWM 44.85%). **지는 행(표 5 재방문 화질)**: 선명도 81.82 < Alaya-EVOKE 82.42, 아티팩트 없음(Clean) 78.79 < Alaya-EVOKE 80.00 — 기억 유지가 아니라 순수 화질 축에서는 1위가 아님. ⚠️ 벤치와 모델 제작자가 같고, 정적 장면 11개만 평가(동적 물체 없음), 코드 미공개. 실용성: 게임 · 가상 촬영에서 "같은 장소 재방문 일관성"이 필요한 월드모델 설계 참고용.
+
+## [2026-12-01] 자동수집 | LoopTitan: 루프형 MoE의 이득은 파라미터 재방문이 아니라 네트워크 모양 · 옵티마이저 · 추가 연산에서 온다 (arXiv 2611.34821)
+- URL: https://huggingface.co/papers/2611.34821
+- 도메인: ai-news
+- 업보트 62(12-01 페이지 3위) · 소속 Shanghai AI Laboratory · 코드 https://github.com/datamllab/LoopTitan · 게재 2026-11-25
+- 한줄요약: 같은 층을 여러 번 도는 루프형 MoE의 보고된 이득을 **재방문 없는 대조군**으로 분해한 반증형 연구. **본문 표 1(테스트 손실 변화 mBPB, 음수 = 이득)**: 1.3B 저장 파라미터 · 5B 토큰 AdamW에서 모양 변경 −4.5, 레이아웃+잔차 스케일 −2.6, **재방문 +0.7(오히려 손해)** → 합계 −6.3. Muon도 재방문 +0.6. 3.0B · 12B 토큰 Muon에서만 재방문 −1.3으로 가장 큰 기여. 잔차 스케일은 "재방문 층의 학습률을 낮추는 효과"임을 증명 → AdamW에선 도움, 층별 스텝이 고른 Muon에선 사라짐. 연산 추가 실험(그림 4): 1회 추가 방문 −11.5 mBPB(전문가 2배 −9.3보다 큼)지만 **같은 파라미터 · 연산의 더 깊은 표준 MoE가 그 이득의 90.2%(−10.4)** 를 가져감 — 재방문 고유 이득은 1.1 mBPB(3시드 모두 일관, 2SE 1.0 바로 위). 17개 사전학습 모델 공개, 예측을 GitHub 이슈로 **사전 등록**. ⚠️ 한계: 1.3B/3.0B · 최대 24B 토큰 · **손실(mBPB)만 측정, 다운스트림 과제 평가 없음**(본문이 "다운스트림 · KV 공유 · 기존 모델 루프화의 가치는 미해결"이라고 명시 — [[자기제한-명시]] 사례 후보). 실용성: 루프형 아키텍처 논문 수치를 읽을 때 "모양 · 옵티마이저 통제 여부"를 먼저 확인하라는 체크리스트.
+
+## [2026-12-01] 자동수집 | EmbodiedExploreGym: 탐색 · 상호작용 · 기억을 엮은 307개 체화 과제로 MLLM 12종 평가 — 최고 Gemini-4-Argon 67.43% (arXiv 2611.36464)
+- URL: https://huggingface.co/papers/2611.36464
+- 도메인: ai-news
+- 업보트 57(12-01 페이지 4위) · 소속 NJU-LINK Lab · 코드 https://github.com/NJU-LINK/EmbodiedExploreGym · 게재 2026-11-26
+- 한줄요약: UnrealZoo 기반 3D 환경에서 1인칭 관측 + 통합 도구 인터페이스(공간 계산 · 경로 실행은 도구가 처리)를 주고 **과제 계획 능력만** 평가. EmbodiedExploreBench = 11개 실내외 장면 · 12개 과제 유형 · 307개 검증 과제. **본문 표 2(성공률 SR %)**: 종합 Gemini-4-Argon 67.43 · GPT-6.1-Sol 63.52 · Claude-Opus-5.5 62.21 · GPT-6-Astra 60.26 · Claude-Sonnet-5.5 58.31 … GPT-6-Luna 14.01. **갈림 축은 기억 · 상태 추적(MST)**: Gemini 63.46 vs Claude-Opus-5.5 40.38 · GPT-6-Sol 28.85 · DeepSeek-V4.1-Flash 11.54. **지는 행**: 1위 Gemini도 공간 행동 · 경로(SARE) 56.52 < GPT-6.1-Sol 58.70, 시각 탐색(VSS)은 Claude-Opus-5.5와 59.38 동률, 지시 추론(IRA)은 상위 4개 모델이 79.63 동률. 저수준 이동은 도구가 대신하므로 실제 로봇 제어 능력 평가는 아님. 실용성: 장기 에이전트 모델 선택 시 "기억 · 상태 추적" 축 차이가 가장 큼을 보여주는 데이터.
+
+## [2026-12-01] 자동수집 | MarrBench: 이미지는 비전 인코더로만 보고, 결과 맵은 에이전트가 짠 프로그램이 그려야 하는 고전 비전 54과제 (arXiv 2611.38006)
+- URL: https://huggingface.co/papers/2611.38006
+- 도메인: ai-news
+- 업보트 55(12-01 페이지 5위) · 소속 HKUST · 코드(하니스) https://github.com/OceanMind-Lab/MarrBench · 게재 2026-11-22
+- 한줄요약: 에지 검출 · 분할 · 표면/조명 분리 · 가림 추론 · 모션/대응 · 복원 · 레이아웃 · 과학 이미지 등 8개 계열 54과제. 규칙: 이미지는 모델 비전 인코더에만 들어가고, 결과 맵은 에이전트가 쓴 프로그램을 **이미지 없는 컨테이너에서 재실행**해 채점 → Canny · SAM 같은 도구로 대신 푸는 경로를 차단. **본문 표 3(0–100)**: Gemini 4 Argon 65.2 [95% CI 56.3–73.9] · Claude Opus 5.5 60.2 · GPT-6.1 Sol 60.2 [51.3–69.2] · Qwen3.8-Max 37.8 · GLM-5.3-Flash 28.9 · Kimi K3 27.1 · Grok 4.7 24.0 · DeepSeek V4 Flash 12.1. 모든 모델이 같은 과제 안에서 **거친 체크포인트 점수가 픽셀 수준보다 14.0–36.4점 높음** → 인식보다 픽셀 단위 윤곽 그리기가 병목. **지는 행**: 1위 Gemini의 CI가 2위권 CI와 크게 겹침(통계적 단독 1위 아님), 계열별로는 가림 추론 HID 46.5 < GPT 48.7 · Claude 47.2, 모션 MOT 62.5 < Claude 64.6, 인식/복원 REC 60.5 < GPT 73.6, 표면 SUR 58.4 < GPT 62.4. MiMo-V2.6-Pro는 EDG 1.5 · LAY 9.3으로 계열 편차 극단. 실용성: "멀티모달 모델이 이미지를 정말 보는가"를 도구 없이 재는 평가 — 비전 에이전트 모델 선택 참고.
+
+## [2026-12-01] 자동수집 | inclusionAI Ming-Image-0.2-Design — 6B DiT 그래픽 디자인 특화 T2I(텍스트 렌더링 · UI · 상품 이미지), Comfy-Org 재포장 30일 23만 다운로드
+- URL: https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+- 도메인: ai-news
+- 다운로드수: **Comfy-Org/Ming-Image 재포장 231,794(30일 · 누적 451,499, trendingScore 33 · 트렌딩 80위권)** — 11-26 0.2 가중치(bf16 · int8_convrot · w4a8 텍스트 인코더) 추가 · 11-27 파일명 수정이 트리거 / 원본 0.2-Design 1,300(30일 · 좋아요 354 · trendingScore 112.5 · 트렌딩 15위) · MIT(LICENSE 본문 지역 제외 조항 `territor|korea|exclud` 0건) · 생성 2026-11-25 · 수정 11-26 · 코드 https://github.com/inclusionAI/Ming-Image
+- 한줄요약: 6B DiT 기반 디자인 이미지 생성 모델(텍스트 인코더 Ling-mini-2.0 계열). 0.1 대비 복잡한 구도 · 조명 · **텍스트 렌더링 개선**을 주장, 이커머스 히어로 이미지 · UI 시안 · 공간 렌더링 용도. 형제 모델 0.1-Design-Layer는 디자인 이미지를 투명 레이어(RGBA)로 분해하고 0.2 업그레이드는 캐릭터 파츠 단위 분해까지 내려간다고 기술. 권장 설정 2048×2048 · 12스텝 · CFG 1.0 · BF16, **검증 하드웨어 80 GiB GPU 1장**(Comfy-Org int8 · w4a8 파일이 저VRAM 경로). 🔴 **수치 벤치 0건**(확인 경로: 원본 카드 전문 · Comfy-Org 카드) — 근거는 "Artificial Analysis T2I v2.1 오픈웨이트 종합 1위(11-25 기준, 'preliminary' 11-23 평가)" 순위 주장 1줄뿐이고 점수 · 비교 모델 미기재. 실용성: 한국어 아닌 영문 텍스트가 들어간 썸네일 · 배너 · UI 목업 로컬 생성 후보 — 한글 렌더링은 미확인이라 자체 테스트 필요.
+
+## [2026-12-01] 자동수집 | colinb83/MAGI-2-preview-NVFP4 — 114B(활성 6B) 오디오+비디오 동시 생성 MoE를 96 GB GPU 1장에 올리는 NVFP4 전문가 가중치(실측 오차 공개)
+- URL: https://huggingface.co/colinb83/MAGI-2-preview-NVFP4
+- 도메인: ai-news
+- 다운로드수: 65,987(30일 · 누적 동일, trendingScore 48 · 트렌딩 53위) · 좋아요 70 · Apache-2.0(원본 상속) · base_model sand-ai/MAGI-2-preview(base_model_relation: quantized, 원본 생성 08-03 · API 다운로드 0 표시 · 좋아요 510 · 트렌딩 13위) · 생성 2026-11-26 · 수정 11-28 · ComfyUI 노드 https://github.com/Colnb83/comfyui-magi2-native
+- 한줄요약: 원본 MAGI-2 Preview(텍스트/이미지 → 10초 영상 + 동시 생성 오디오, 2단계 540p → 1080p 리파이너, **원본 요구 사양 Hopper GPU 8장**)의 MoE 전문가 가중치만 NVFP4(블록 16 · E4M3 스케일 · 4.5비트/가중치, 캘리브레이션 없음)로 바꾼 **저장 포맷**(실행 시 bf16로 역양자화). 전문가 텐서 217.4 GB → 61.2 GB, 전체 228.1 → 71.8 GB. **카드 실측(업로더 자기신고)**: RTX PRO 6000(96 GB) 1장 ComfyUI 540p 100스텝 32분 47초 · 피크 90.2 GiB, 1080p(3+5스텝) 18분 31초. 2장 기준 FP8 대비 로드 60.5 → 9.5 s, GPU당 피크 83.3 → 60.6 GiB, 스텝 12.6 → 11.7 s. **지는 행**: 가중치 상대 오차 FP8 2.62% → **8.13–8.39%**, 실제 활성값 MoE 출력 오차 2.3–3.6% → **6.2–10.9%**. ✅ [[자기제한-명시]]: "화질 · 음질은 눈과 귀로만 비교, 정식 품질 지표 미측정", "4비트 런타임이 아님", "부분 오프로드 불가 · 호스트 RAM 64 GB 필요"를 카드가 명시. 텍스트 인코더(Qwen3.5, 52 GB) · 오디오 VAE는 원본 저장소에서 별도 필요. 실용성: MAGI-2를 단일 워크스테이션 GPU로 돌리는 사실상 유일한 경로 — 96 GB 미만 GPU에선 불가, 품질은 자체 확인 필요.
+
+## [2026-12-01] 자동수집 | ccore/Inkling-2-Mini-3D-Coder — Inkling-2-Mini LoRA 파생, Three.js 3D 장면 HTML 생성 토큰 평균 34.7% 절감 · 64K 컷오프 12/70 → 0/70
+- URL: https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder
+- 도메인: ai-news
+- 다운로드수: 23,424(30일 · 누적 동일, trendingScore 40.5 · 트렌딩 66위) · 좋아요 131 · Apache-2.0(원본 상속, 데이터셋 MIT) · base_model thinkingmachines/Inkling-2-Mini(base_model_relation: finetune) · 생성 2026-11-29 · 수정 11-30
+- 한줄요약: 볼트 보유 Inkling-2-Mini에 Tinker로 **rank-16 LoRA**를 학습(ccore/ThreeJS-3D-Scenes v1 3,889 + v2 3,248 = 7,137 대화, 데이터셋 커밋 고정 링크 공개)한 가중치 튜닝 파생 — 11-30 볼트 판정 5(튜닝 파생은 판정 4 비해당)에 따라 수록. 볼트 [[Qwen3.5-4B-3D-Coder]] 제작자의 후속. 장면 설명 → 단일 HTML(Three.js 0.160 코어만) 생성. **카드 표(자기신고, 19장면 · 75쌍 · 64K 컨텍스트 · temp 1.0 · 추론 effort 0.9)**: 평균 생성 토큰 −34.7%(컷오프 재실행 반영 시 −35.8%), 70회 패널 완결 HTML 57/70 → 70/70, 64K 한도 도달 12/70 → 0/70, 브라우저 정상 렌더 44/70 → 56/70. **지는 행**: 배포한 epoch 5의 정상 렌더 56/70 < **epoch 4 59/70**(토큰 절감은 34.2% vs 34.7%로 거의 같음) — 덜 렌더되는 체크포인트를 배포. 정상 렌더 = "실행됨"일 뿐 프롬프트 충실도는 육안 판정(카드 명시), 빅토리아 온실은 실패 후 temp 0.8 재시도 결과를 게재. "early preview"이며 GGUF 교체 가능성 명시. Q4_K_M · Q8_0 · F16 GGUF + 병합 BF16 + LoRA 어댑터 단독 제공. 실용성: 로컬에서 3D 웹 장면 시안을 64K 안에 끝내야 할 때 원본 대신 쓸 후보 — 렌더 성공률은 epoch 4가 더 높다는 점 유의.
+
+---
+
+### 🔧 수집기 자기보고 — 12-01
+
+- 🕘 관측 시각 **2026-12-01T09:00–09:30Z** (서버 시각 = UTC). raw.md 수정 전 `raw.md.bak.20261201` 백업.
+- **GitHub (1건)**: 종합 + 언어별 6개(python · typescript · jupyter-notebook · rust · go · cpp) Trending 106개 → 볼트 전체 `.md` `github.com/<owner>/<repo>` 대조, 미보유 44개 중 AI/ML 본업 레포 **0개**(nginx · AFFiNE · polars · RustDesk · Odoo · Airflow · perfetto 등 일반 SW, pytorch-deep-learning · zero-to-mastery-ml · Python-100-Days 등 강의, 기존 제외 lbjlaq · CLIP · intrinsic-core · ed-donner/undercover, google-research 모노레포). 판정 1에 따라 슬롯 미충원. 볼트 보유 트렌딩 레포 62개의 11-30T09:00Z 이후 릴리스 API 확인 → opensre v0.1.2026.12.1(일일 빌드) · codegraph v1.6.7 · app-store-compliance v2.5.5 · autoclip v1.6.5 · edgeever v2.36.1(패치) 제외, rtk dev-1.3.1-rc 4건(프리릴리스) 제외, **edgeever v2.36.0(마이너)은 노트가 UI 라벨 정리 등 기능 변경뿐이라 트리거 ①–④ 비해당**, **openvino 2026.5.0만 트리거 ①(Python 3.10 지원 중단 명시)로 인정**.
+  - 🟡 openvino 스타: 볼트 [[openvino]] 11-19 기록 ★11,425 → 오늘 API 13,376(+1,951 / 12일). 급증 폭이 커서 볼트 재확인 권장.
+- **HF 데일리 페이퍼 (5건)**: **12-01 페이지 56편** 상위 5편 수록(볼트 arXiv ID 대조 0건). 5편 모두 arXiv HTML 본문 표 열람(MeT 표 5 · 6, Paintress 표 3–5, LoopTitan 표 1 + 본문 그림 4 수치, EmbodiedExploreGym 표 2, MarrBench 표 3).
+  - 🟡 판정 요청: MeT 초록 "comparable parameter counts, GFLOPs, and GPU peak"가 **지연(+53%)만 빼고 나열** — [[자기제한-명시]] 반대 사례(초록 선택적 비교) 후보. 반대로 LoopTitan은 "다운스트림 미평가"를 결론부에서 스스로 명시 — 긍정 사례 후보.
+  - 업보트 드리프트 참고: 11-30 수록분은 오늘 EponaX 112 · BaseRSI 90 · LongWM 61 · LightDecision 50 · CameraLog 50.
+  - 다음 후보: 12-01 6위 이하 Skill-Venus(49) · Mundo(40) · Semantic Forcing(35, Kling) · DriveStreamBench(30) · AAAWorld(29) · Bowerbird(29), 11-30 미수록 Maco-RL(40) · REE(34) · WISER-RL(30) · LEAP(28) · SuperNav-1.5(27).
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색)를 30일 다운로드 순 정렬.
+  - 제외: nokeepai/Inkling-2-Mini-Unbound-GGUF(294,657) · ISTA-DASLab GSQ-RCO-GGUF(171,591) · AtomicChat Ternary-Bonsai Uncensored(57,244) · orcarouter Inkling abliterated GGUF(27,883) 판정 4, krea/Krea-2-Raw(104,480) 판정 3(어제와 동일), Hy-MT3 GGUF(57,798) · GigaChat4 GGUF(51,301)는 11-29 원본 URL로 수록 완료.
+  - Ming-Image: 순위는 Comfy-Org 재포장(최다 다운로드), URL은 원본 0.2-Design(카드 정보가 원본에 있음) — Kolibri 선례를 비공식 재포장에 확장 적용한 판단이라 볼트 재판정 환영. 0.1 · 0.1-Layer는 볼트 미보유라 함께 언급만.
+  - MAGI-2 NVFP4: 원본 미보유 + 제3자 양자화라 판정 4(볼트 보유 원본의 n번째 GGUF) 비해당으로 판단, 카드에 자체 실측 · 오차 표가 있어 URL은 양자화 저장소로 둠. 🟡 원본 sand-ai/MAGI-2-preview API 다운로드가 0으로 나옴(원인 미확인).
+  - 다음 후보: llamaindex/OCRia-1(22,326 · Qwen3.5-4B 기반 · 자체 라이선스) · Alissonerdx/TE-PK-Minimax-H3(15,705 · MiniMax H3 계열 → [[라이선스-지역-제외]] 확인 필요) · llamaindex/OCRia-nano-1(14,857 · trendingScore 138.5) · XingChen-AGI/Xing4.1-Preview(11,768) · baidu/ERNIE-5.5-Flash-Preview(5,959) · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위 · 2,958).
+- 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = Ming-Image · MAGI-2 NVFP4 · Paintress, local-llm 후보 = openvino · LoopTitan · Inkling-3D-Coder, slam-3dgs/로보틱스 = EmbodiedExploreGym · Paintress(3DGS).
