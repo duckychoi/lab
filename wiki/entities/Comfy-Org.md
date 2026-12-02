@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [entity, huggingface, comfyui, repackage, distribution, runtime]
 created: 2026-09-17
-updated: 2026-11-16
-sources: [Comfy-Org-YuE2.md, Comfy-Org-MOSS-Image.md]
+updated: 2026-12-02
+sources: [Comfy-Org-YuE2.md, Comfy-Org-MOSS-Image.md, Ming-Image-0.2-Design.md]
 reliability: medium
 ---
 
@@ -80,3 +80,8 @@ ComfyUI 생태계의 공식 조직. **모델을 만들지 않고 런타임에 �
 
 ## 🔄 2026-11-16
 - 🆕 [[Comfy-Org-RelayVSR]] — kopper/RelayVSR(4×) + lightx2v/RelayVSR_X2(2×) int8 재포장 · DL 182,094 · Apache-2.0(원본 LICENSE 지역 조항 없음 확인). 🔴 카드에 성능 수치 0 · 속도 표(45.44 FPS)는 lightx2v 카드의 **원본 가중치 · LightX2V 런타임** 기준 → 재포장본 미측정. 원본 kopper 다운로드 0(API 30일 창) vs 재포장 18만 → [[원본-파생-역전]].
+
+## 🔄 2026-12-02 — [[Ming-Image-0.2-Design]]: 재패키징 사례 7번째 · 관측 최대 배수
+- 원본 [[inclusionAI]]/Ming-Image-0.2-Design dl30 **1,623** vs Comfy-Org 재포장 **249,259** ⇒ 원값 **≈154배**(♥는 원본 354 우위) — Qwen 78.17배 · MOSS 116.7배 · Fibo 60.2배를 넘는 **관측 최대 배수** → [[원본-파생-역전]].
+- 📌 재패키징 누적 7사례: Qwen-Image-2.1 · flux-3-image-klein-comfy · MOSS-Image · Fibo-2.0 · MiniMax-H3-Image · RelayVSR · Ming-Image → [[계수기-배수]].
+- 🔴 이번엔 원본 자체가 관측돼 배수가 계산 가능했다 — [[sand-ai]] MAGI-2 케이스(원본 dl=0 표시)는 원본-파생 비교조차 불가한 케이스.

@@ -1549,6 +1549,96 @@
       "width": 400,
       "height": 200,
       "color": "6"
+    },
+    {
+      "id": "b1202-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-01·12-02 배치(12-02 처리) 가중치 밖의 계층(재포장·양자화·인코더·렌더링)이 경로를 결정",
+      "x": 60,
+      "y": 21260,
+      "width": 400,
+      "height": 80,
+      "color": "5"
+    },
+    {
+      "id": "b1202-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/Ming-Image-0.2-Design.md",
+      "x": 60,
+      "y": 21380,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-video-saas-2",
+      "type": "file",
+      "file": "wiki/sources/MAGI-2-preview-NVFP4.md",
+      "x": 60,
+      "y": 21620,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-video-saas-3",
+      "type": "file",
+      "file": "wiki/sources/Generative-Renderers.md",
+      "x": 60,
+      "y": 21860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-video-saas-4",
+      "type": "file",
+      "file": "wiki/sources/TE-PK-Minimax-H3.md",
+      "x": 60,
+      "y": 22100,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-video-saas-5",
+      "type": "file",
+      "file": "wiki/concepts/원본-파생-역전.md",
+      "x": 560,
+      "y": 21380,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1202-video-saas-6",
+      "type": "file",
+      "file": "wiki/entities/inclusionAI.md",
+      "x": 1060,
+      "y": 21380,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1202-video-saas-7",
+      "type": "file",
+      "file": "wiki/entities/colinb83.md",
+      "x": 1060,
+      "y": 21620,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1202-video-saas-8",
+      "type": "file",
+      "file": "wiki/entities/sand-ai.md",
+      "x": 1060,
+      "y": 21860,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -2524,6 +2614,46 @@
       "id": "b1201-video-e1",
       "fromNode": "b1201-video-1",
       "toNode": "b1201-video-x1"
+    },
+    {
+      "id": "b1202-video-saas-h1",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-1"
+    },
+    {
+      "id": "b1202-video-saas-h2",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-2"
+    },
+    {
+      "id": "b1202-video-saas-h3",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-3"
+    },
+    {
+      "id": "b1202-video-saas-h4",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-4"
+    },
+    {
+      "id": "b1202-video-saas-h5",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-5"
+    },
+    {
+      "id": "b1202-video-saas-h6",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-6"
+    },
+    {
+      "id": "b1202-video-saas-h7",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-7"
+    },
+    {
+      "id": "b1202-video-saas-h8",
+      "fromNode": "b1202-video-saas-hdr",
+      "toNode": "b1202-video-saas-8"
     }
   ]
 }

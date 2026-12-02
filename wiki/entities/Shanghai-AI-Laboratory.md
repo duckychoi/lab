@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, china, research-lab, medical-ai, internlm]
 created: 2026-11-30
-updated: 2026-11-30
-sources: [Sage-Med.md]
+updated: 2026-12-02
+sources: [Sage-Med.md, LoopTitan.md, Sage-Interaction.md]
 reliability: medium
 ---
 
@@ -26,3 +26,9 @@ reliability: medium
 ## 원본
 - 조직: Shanghai AI Laboratory — 논문 소속 기재(수집기 11-29 판독) · 볼트 원문 직접 대조 0
 - 신뢰도: ⭐⭐ (저자 108명 · 업보트 87 / 조직 정보는 소속 기재 경유)
+
+## 🔄 2026-12-02 — 조직명 명시 3일 연속 (11-30 → 12-01 → 12-02)
+> [!insight] 첫 명시적 수록(11-30 Sage-Med) 후 3일 연속 아웃풋 관측
+> - [[LoopTitan]](12-01 · 업보트 102 · datamllab/LoopTitan ★195): 재방문 고유 **1.1 mBPB** · 90.2% 대체 · **예측 사전등록** — [[자기제한-명시]] 신유형 ②사전 구속(기존 ①절차 공정성 다음).
+> - [[Sage-Interaction]](12-02 · 업보트 51 · InternLM/Sage-Interaction ★93): MiniCPM-o 4.5 초기화 후학습 · 초록 "leading" ↔ 본문 "four of seven" 비대칭 — [[자기제한-명시]] 반대 사례.
+> 🎯 3일 연속은 우연 표본일 수 있으나, 조직의 아웃풋 밀도가 볼트에서 관측 가능한 수준으로 올라온 신호로 기록한다. [[자기제한-명시]] 양·반대가 모두 이 조직에서 나오는 점도 주목.

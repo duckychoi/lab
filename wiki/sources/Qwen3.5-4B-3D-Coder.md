@@ -4,7 +4,7 @@ type: source
 domain: local-llm
 tags: [local-llm, hf-model, qwen3.5, fine-tune, threejs, 3d, code-generation, gguf, synthetic-data]
 created: 2026-11-07
-updated: 2026-11-08
+updated: 2026-12-02
 sources: [https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder]
 reliability: low
 ---
@@ -38,3 +38,7 @@ reliability: low
 
 ## 🔄 2026-11-08
 - 후속 [[Qwen3.5-4B-GLB-3D-Coder]] — 장면 → **GLB 에셋 내보내기** 특화 · 데이터 `ThreeJS-3D-GLB-Assets` 3,918예(40도메인) · 평가는 DeepSeek V4.1 Flash 1017 과의 좌우 비교 이미지뿐.
+
+## 🔄 2026-12-02
+- 후속 2건째 [[Inkling-2-Mini-3D-Coder]](11-30 배치 · 판정 5 수록) — **base 를 thinkingmachines/Inkling-2-Mini 로 교체**한 rank-16 LoRA. 같은 데이터 레시피(ThreeJS 계열)를 다른 base 에 재적용 — **"합성 데이터 → 소형 특화" 레시피의 base 이식성** 관측. 볼트에 "동일 제공자의 base 교체" 선행 기록은 없다(볼트 전수 grep, 12-02 확인).
+- [[ccore]] 엔티티 신설 — 3연작(본 페이지 → GLB-3D-Coder → Inkling-2-Mini-3D-Coder)이 한 제공자 궤적으로 묶임. base 로 [[Thinking-Machines-Lab]] 모델을 채용.

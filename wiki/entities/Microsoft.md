@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, bigtech, education, open-source]
 created: 2026-07-02
-updated: 2026-09-19
-sources: [AI-For-Beginners.md, SkillOpt.md, agent-lightning.md]
+updated: 2026-12-02
+sources: [AI-For-Beginners.md, SkillOpt.md, agent-lightning.md, Freehand.md, EnvOpt.md, EvalOpt.md]
 reliability: high
 ---
 
@@ -54,3 +54,12 @@ reliability: high
 - [[VibeVoice-ASR-Streaming-7B]]
 - [[단위-불일치]]
 - [[X-AuT]]
+
+---
+
+## 🔄 2026-12-02 — 같은 그룹 3편 동시 게재: 하네스 · 환경 · 평가기
+> [!insight] MS Research 가 "모델 다음 층" 3개를 한 배치에 냈다
+> - [[Freehand]](업보트 84 · ★14) — 퍼블릭 하네스 비교: 1자(퍼스트파티) 하네스가 서드파티 대비 **평균 +5.1pp(95% CI +3.3~+7.0) · 비용 −49.2%**(표 9), 설정별 최강 기준선 대비 +2.7pp. 저등급 모델에서는 서드파티 우위 복원(표 7 역전 3쌍) → [[하네스-설계-축]] 2축 지형(과제 종류 × 모델 등급).
+> - [[EnvOpt]](업보트 59 · ★10) — 에이전트 환경 자동 구축: Qwen3-4B **22.08 → 38.30(+16.22)** · Codex-Vanilla는 오히려 하락.
+> - [[EvalOpt]](업보트 46 · ★11) — 평가기 프로그램 진화: **69.6%** · 19개 도메인 전부 최고(Seed 61.5 · GEPA 64.1).
+> 🎯 하네스→환경→평가기 = 에이전트 스택의 3층을 하나의 조직이 층별로 각각 논문화했다. ⚠️ 동일 그룹 3편 편중은 수집기 편향 가능성 — 이월 시 그룹 다변화 필요.

@@ -640,3 +640,8 @@ _소스 ingest 시 자동 누적_
 - 🆕 [[3AGameFactory-Motion]] (업보트 41→59 · ★1,352) — 에이전트가 파라메트릭 모션 프로그램 작성 + 결정적 실행기 · 리깅 충실도 66.29 → 100% · 영상 경로(Seedance) 비용 6배 · 부정확 정량 입증.
 - 🆕 [[carla]] (★14,708) — **1.0 정식판**(UE 5.8 · 2026-11-17) · Agentic CARLA: Skills 64개 + Unreal MCP 서버(Claude Code 접속) · 권장 RTX 3070+/16GB.
 - 🆕 [[sam-3d-body-dinov3]] (trendingScore 119 · 18위) — 단일 이미지 전신 3D 메시 · MHR 리그(골격/표면 분리) · 🔴 벤치 0 · SAM License 상업 조건 미확인 · 수동 게이트.
+
+## 2026-12-02 배치 (12-01·12-02 자동수집 17건 중 slam-3dgs 2 — 볼트 재분류 11건: ai-news 6 · local-llm 5 · video-saas 4)
+🎯 **축**: **월드모델의 기억과 체화 탐색** — 실행 코드 기하 프록시 + 3D 가우시안 외관 메모리([[Paintress]]) · 체화 탐색 307과제에서 갈림 축은 기억·상태추적([[EmbodiedExploreGym]]).
+- 🆕 [[Paintress]] (업보트 60 · 코드 ★1 · 소속 CASIA) — 실행 코드 기하 프록시 + 3D 가우시안 외관 메모리 월드모델(arXiv 2611.28878) · 🔴 수집기 72 → 볼트 실측 60(1일 −12 · 취소로도 설명 어려운 폭 — 관측 기록, 결론 보류) · 🔴 자기 벤치 자기 1위 구조(Expedition-33) · 정적 장면 11개만 평가 · 코드 ★1 = 외부 재현 0.
+- 🆕 [[EmbodiedExploreGym]] (업보트 84 · ★15 · [[NJU-LINK]]) — 체화 탐색 307과제로 MLLM 12종 평가 · **갈림 축은 MST(기억·상태추적)**: Gemini 63.46 vs Claude-Opus-5.5 40.38 · GPT-6-Sol 28.85 · DeepSeek-V4.1-Flash 11.54(종합 점수가 비슷해도 1.5~5배 격차) · 지는 행 — SARE Gemini 56.52 < GPT-6.1-Sol 58.70 — [[복합지표-분해]] **모델 간 축 갈림** 사례.

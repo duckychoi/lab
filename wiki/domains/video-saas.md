@@ -711,3 +711,10 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 ## 2026-12-01 배치 (11-30 자동수집 9 중 video-saas 1 — 볼트 재분류)
 🎯 **축**: **자동화가 조용히 실패하는 지점의 측정** — [[MediaStormBench-CameraLog]]가 "VLM이 찍는다"를 프로브로 계측했다. 11-30 [[VibeVideoAgent]](QA 루프)와 짝이 된다: 루프가 렌더를 고치는 쪽 vs 루프에 넣기 전의 **입력 판정 한계**를 보이는 쪽.
 - 🆕 [[MediaStormBench-CameraLog]] (업보트 39→50 · 4위 · ★89 Apache-2.0) — 실촬영 Log 클립 330개로 13종 Log 커브 식별 벤치 · **프레임만 최고 0.20 = "항상 D-Log" 찍기 0.16과 근접**(무작위 0.06) · Opus 5.5 0.13 · Qwen3.8-Max 0.06 · **기권률 0.00 · 오답 전환 100%** — 사전지식(장면 · 브랜드)으로 찍음 · 스펙 문서 제공이 모델마다 역효과(GPT-6 Astra +0.13 ↔ Gemini 3.1 Pro −0.05) · Not-Log 소형 분류기 0.96. 🎯 **영상 SaaS 파이프라인 규칙: Log 커브 판별은 VLM 금지 — 메타데이터 보존이 유일한 해법**([[측정도구-먼저-반증]] 인접 · [[video-saas]] 볼트 체인 색 공간 가정 점검 actionable).
+
+## 2026-12-02 배치 (12-01·12-02 자동수집 17건 중 video-saas 4 — 볼트 재분류 11건: ai-news 6 · local-llm 5 · slam-3dgs 2)
+🎯 **축**: **가중치 밖의 계층이 실사용 경로를 결정한다** — 재포장이 원본의 154배([[Ming-Image-0.2-Design]]) · 제3자 양자화가 96GB 1장 경로([[MAGI-2-preview-NVFP4]]) · 인코더를 소형 모델로 대체([[TE-PK-Minimax-H3]]) · 생성을 "명세 충실 렌더링"으로 재정의([[Generative-Renderers]]).
+- 🆕 [[Ming-Image-0.2-Design]] (원본 dl30 1,623 vs 재포장 249,259 = **≈154배** · ♥ 원본 354 우위 · 트렌딩 15위 · [[inclusionAI]]) — 6B DiT 그래픽 디자인 T2I · MIT(LICENSE 지역 제외 grep 0건) · [[원본-파생-역전]] 관측 최대 배수 · "순위는 재포장 · URL은 원본" 5번째 적용.
+- 🆕 [[MAGI-2-preview-NVFP4]] (dl30 96,204 · ♥70 · 제공자 [[colinb83]] · 원본 [[sand-ai]]) — 114B(활성 6B) AV 생성 MoE NVFP4 양자화 217.4→61.2GB · RTX PRO 6000 96GB 1장 · **오차 자기신고**(가중치 8.13–8.39% · MoE 출력 6.2–10.9%) · 품질 미측정 명시 — 판정 5 3번째 사례 · 🔴 원본 [[MAGI-2-preview]] API dl=0 12-01·12-02 양일 재확인(♥510 · 트렌딩 13위와 모순 — [[계수기-배수]] 이상 후보 · 결론 보류).
+- 🆕 [[Generative-Renderers]] (업보트 94 · 큐레이션 저장소 ★62 · 저자 42명 · [[CUHK]]) — "Video Models as Generative Renderers"(arXiv 2612.02428): 비디오 생성의 **'내용 발명' → '명세 충실 렌더링'** 이동을 정리한 서베이.
+- 🆕 [[TE-PK-Minimax-H3]] (dl30 17,961 · ♥218 · 트렌딩 56위 · [[Alissonerdx]]) — MiniMax-H3의 Qwen3-VL-32B 텍스트 인코더를 소형 모델로 대체하는 Plato's Key 투영 어댑터(pk_ridge/pk_lora) · v3 릿지 Qwen R² 0.984–0.992(임베딩 근사도 · 품질 지표 없음) · 🔴 카드 apache-2.0 ↔ GitHub GPL-3.0 불일치 · 🔴 **[[라이선스-지역-제외]] 11번째 — LICENSE 복사 없는 의존성 기반 승계 신유형** → 국내 보류.

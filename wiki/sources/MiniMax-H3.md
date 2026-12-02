@@ -4,7 +4,7 @@ type: source
 domain: ai-news
 tags: [ai-news, hf-model, video-generation, image-to-video, omni-modal, audio-video, comfyui, minimax, video-saas, partial-open-source]
 created: 2026-08-06
-updated: 2026-11-28
+updated: 2026-12-02
 sources: [MiniMax-H3-Physical-Reasoning.md, ProxyGenBench.md, Minimax-H3-Turbo-Fusion.md]
 reliability: medium
 ---
@@ -171,3 +171,6 @@ reliability: medium
 
 ## 🔄 2026-11-16 — 파생 1건 추가: [[MiniMax-H3-Character-Swap-LoRA]] (LICENSE 바이트 동일)
 - akatz-ai 캐릭터 교체 LoRA(dl 139,046 · Ref2VA + Turbo 8-step LoRA 조합)의 `LICENSE` 가 이 레포와 **cmp 동일**. 한국 제외 승계 → [[라이선스-지역-제외]] 파생 5번째. 같은 배치 [[Comfy-Org-RelayVSR]] 는 H3 생성 영상의 2× 후처리 후보(Apache-2.0).
+
+## 🔄 2026-12-02 — 파생 1건 추가: [[TE-PK-Minimax-H3]] (🔴 LICENSE 복사 없는 승계 신유형)
+- Alissonerdx Plato's Key 투영 어댑터(dl 17,961 · ♥218 · 트렌딩 56위): H3의 Qwen3-VL-32B 텍스트 인코더를 소형 모델로 대체. **LICENSE 문서 복사가 없는데도**(HF 저장소 LICENSE 404 · base_model 미기재) H3 인코더를 **기능적으로 의존** → 지역 제외가 실질 승계. [[라이선스-지역-제외]] **11번째 · 의존성 기반 승계** — 이전 파생 5건은 전부 LICENSE 바이트 복사였으나, 이번엔 문서가 없어도 제약이 따라온다는 유형 확장.

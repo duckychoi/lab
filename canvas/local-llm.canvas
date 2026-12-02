@@ -2259,6 +2259,76 @@
       "width": 400,
       "height": 200,
       "color": "5"
+    },
+    {
+      "id": "b1202-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-01·12-02 배치(12-02 처리) 지는 행까지 공개하는 증명책 + 이득 분해 + base 이식성",
+      "x": 60,
+      "y": 27570,
+      "width": 400,
+      "height": 80,
+      "color": "5"
+    },
+    {
+      "id": "b1202-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/LoopTitan.md",
+      "x": 60,
+      "y": 27690,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-local-llm-2",
+      "type": "file",
+      "file": "wiki/sources/Inkling-2-Mini-3D-Coder.md",
+      "x": 60,
+      "y": 27930,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-local-llm-3",
+      "type": "file",
+      "file": "wiki/sources/kordoc.md",
+      "x": 60,
+      "y": 28170,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-local-llm-4",
+      "type": "file",
+      "file": "wiki/sources/OCRia-1.md",
+      "x": 60,
+      "y": 28410,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-local-llm-5",
+      "type": "file",
+      "file": "wiki/entities/ccore.md",
+      "x": 1060,
+      "y": 27690,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1202-local-llm-6",
+      "type": "file",
+      "file": "wiki/entities/llamaindex.md",
+      "x": 1060,
+      "y": 27930,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -3716,6 +3786,36 @@
       "id": "b1201-local-e9",
       "fromNode": "b1201-local-4",
       "toNode": "b1201-local-e3"
+    },
+    {
+      "id": "b1202-local-llm-h1",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-1"
+    },
+    {
+      "id": "b1202-local-llm-h2",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-2"
+    },
+    {
+      "id": "b1202-local-llm-h3",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-3"
+    },
+    {
+      "id": "b1202-local-llm-h4",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-4"
+    },
+    {
+      "id": "b1202-local-llm-h5",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-5"
+    },
+    {
+      "id": "b1202-local-llm-h6",
+      "fromNode": "b1202-local-llm-hdr",
+      "toNode": "b1202-local-llm-6"
     }
   ]
 }

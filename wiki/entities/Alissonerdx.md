@@ -4,8 +4,8 @@ type: entity
 domain: video-saas
 tags: [entity, huggingface, lora, face-swap, qwen-image, flux, ltx-2]
 created: 2026-10-11
-updated: 2026-10-11
-sources: [BFS-Best-Face-Swap.md]
+updated: 2026-12-02
+sources: [BFS-Best-Face-Swap.md, TE-PK-Minimax-H3.md]
 reliability: low
 ---
 
@@ -40,3 +40,10 @@ reliability: low
 - 대표 산출물: [[BFS-Best-Face-Swap]] (https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap)
 - 확인: ✅ **볼트 HF API 실측**(dl30·dlAll·♥·trendingScore·pipeline_tag·lastModified) · 🔴 프로필·카드 본문 미열람
 - 신뢰도: ⭐⭐ (저장소 메타 볼트 실측 · **제공자 실체 미확인 · 정량 수치 0건**)
+
+## 🔄 2026-12-02 — 두 번째 축: [[TE-PK-Minimax-H3]] (얼굴교체 LoRA → 투영 어댑터)
+> [!insight] 같은 계정이 영역을 넓혔다 — 이번엔 인코더 대체 어댑터
+> [[TE-PK-Minimax-H3]](30일 dl **17,961** · ♥218 · 트렌딩 56위) — MiniMax-H3의 Qwen3-VL-32B 텍스트 인코더를 소형 모델로 대체하는 Plato's Key 투영 어댑터(pk_ridge/pk_lora · v3 릿지 Qwen R² 0.984–0.992 · Gemma 0.65–0.72). 수치는 전부 **임베딩 근사도**이고 품질 지표는 없다.
+> - 🔴 **라이선스 불일치 재발**: 카드 apache-2.0 ↔ GitHub LICENSE **GPL-3.0**(12-02 API spdx 재확인 · HF 저장소 LICENSE 404) — BFS 때와 같은 배포 정합성 문제 계열.
+> - 🔴 [[라이선스-지역-제외]] **11번째(의존성 기반 승계)**: LICENSE 문서 복사가 없어도 H3 인코더를 **기능적으로 의존**하면 지역 제외가 실질 승계 → 국내 보류.
+> - 커스텀 노드는 별도 계정 alisson-anjos/ComfyUI-H3-Text-Encoders(★59) — 모델 계정(Alissonerdx)과 노드 계정의 분업 구조.

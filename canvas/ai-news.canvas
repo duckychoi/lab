@@ -9668,6 +9668,96 @@
       "width": 400,
       "height": 200,
       "color": "5"
+    },
+    {
+      "id": "b1202-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-01·12-02 배치(12-02 처리) 에이전트 스택 3층(MS 그룹 동시 게재) + 모델 내부 계층 갈림",
+      "x": 60,
+      "y": 70000,
+      "width": 400,
+      "height": 80,
+      "color": "5"
+    },
+    {
+      "id": "b1202-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/MeT.md",
+      "x": 60,
+      "y": 70120,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/MarrBench.md",
+      "x": 60,
+      "y": 70360,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/Freehand.md",
+      "x": 60,
+      "y": 70600,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/EnvOpt.md",
+      "x": 60,
+      "y": 70840,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/Sage-Interaction.md",
+      "x": 60,
+      "y": 71080,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/EvalOpt.md",
+      "x": 60,
+      "y": 71320,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1202-ai-news-7",
+      "type": "file",
+      "file": "wiki/entities/hustvl.md",
+      "x": 1060,
+      "y": 70120,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1202-ai-news-8",
+      "type": "file",
+      "file": "wiki/entities/CUHK.md",
+      "x": 1060,
+      "y": 70360,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -17698,6 +17788,46 @@
       "id": "b1201-ai-news-e3",
       "fromNode": "b1201-ai-news-1",
       "toNode": "b1201-ai-news-e1"
+    },
+    {
+      "id": "b1202-ai-news-h1",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-1"
+    },
+    {
+      "id": "b1202-ai-news-h2",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-2"
+    },
+    {
+      "id": "b1202-ai-news-h3",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-3"
+    },
+    {
+      "id": "b1202-ai-news-h4",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-4"
+    },
+    {
+      "id": "b1202-ai-news-h5",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-5"
+    },
+    {
+      "id": "b1202-ai-news-h6",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-6"
+    },
+    {
+      "id": "b1202-ai-news-h7",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-7"
+    },
+    {
+      "id": "b1202-ai-news-h8",
+      "fromNode": "b1202-ai-news-hdr",
+      "toNode": "b1202-ai-news-8"
     }
   ]
 }

@@ -6103,3 +6103,47 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - **12-01 자동수집 9건** — 처리 세션 중 수집 크론 도착(11-24 · 11-30 선례 적용): openvino 2026.5.0(트리거 ① Python 3.10 지원 중단 · ★11,425→13,376 급증 — 볼트 재확인 권장) · papers 5편(MeT · Paintress · LoopTitan · EmbodiedExploreGym · MarrBench — MeT 초록 선택적 비교 · LoopTitan 자기 한계 명시는 판정 요청) · models 3건(Ming-Image — Kolibri 선례 비공식 재포장 확장 판정 요청 · MAGI-2 NVFP4 — 제3자 양자화 + 원본 dl 0 미확인 · Inkling-3D-Coder) — raw.md에 그대로 대기 · **다음 배치 첫 일: 판정 요청 5건 응답**
 
 <!-- logged at 2026-12-01 -->
+## [2026-12-02 10:18] ingest | **대기 17건 전량 처리** (12-01 자동수집 9 + 12-02 자동수집 8 · 크론 노트 0 · 12-01 판정 요청 5건 응답 배치)
+- **도메인**: ai-news 6 (MeT · MarrBench · Freehand · EnvOpt · EvalOpt · Sage-Interaction) / local-llm 5 (openvino 갱신 · LoopTitan · Inkling-2-Mini-3D-Coder · kordoc · OCRia-1) / video-saas 4 (Ming-Image-0.2-Design · MAGI-2-preview-NVFP4 · Generative-Renderers · TE-PK-Minimax-H3) / slam-3dgs 2 (Paintress · EmbodiedExploreGym) — 수집기 17건 전부 ai-news 표기 → 볼트 재분류 11
+- **분해**: 신규 16 · 소스 갱신 1 ([[openvino]] v2026.5.0 — 트리거 ① Python 3.10 지원 중단) · 처리 시작 `grep -c '^- URL:'` = 17 → 처리 후 **0** (자기보고 블록 2건(12-01 · 12-02) 이력 보존)
+- **추가 페이지** 24: 소스 16 · 엔티티 8 (**hustvl** · **CUHK** · **ccore** · **llamaindex** · **colinb83** · **sand-ai** · **inclusionAI** · **NJU-LINK**) · 개념 0 | **업데이트**: 소스 2 ([[Qwen3.5-4B-3D-Coder]] 후속 2건째 — [[Inkling-2-Mini-3D-Coder]] base 교체 · [[MiniMax-H3]] 파생 — TE-PK) + 엔티티 4 ([[Microsoft]] · [[Alissonerdx]] · [[Shanghai-AI-Laboratory]] · [[Comfy-Org]]) + 개념 5 (자기제한-명시 · 하네스-설계-축 · 원본-파생-역전 · 라이선스-지역-제외 · 복합지표-분해) + 도메인 4쪽 + canvas 4종 + index.md + actionable.md(+4) + raw.md(17건 삭제)
+- **페이지 수**: → **2026** (sources 1740 · entities 154 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 2002+24=2026 ✓ + **ls 실측 일치 확인**(12-02 · sources 1740 = 1724+16 신규만)
+- **canvas 업데이트**: YES — b1202-* 4종: ai-news +8노드/+8엣지 · local-llm +6/+6 · video-saas +8/+8 · slam-3dgs +4/+4 ⇒ 합계 **+30 노드 +26 엣지** (기존 개념 페이지 중복 노드 5건 자동 스킵 — 갱신 페이지는 신규 노트 미생성 관례)
+- **actionable 추가**: YES — 4항목 (kordoc 설치+스캔 표 검수 **높음** · OCRia-1 GGUF 문서 파싱 테스트 **중간** · Freehand 1자 하네스 참고 **낮음** · openvino Python 3.11+ 확인 **낮음**)
+- **독립 검증**: GitHub API 13레포 (openvino ★13,376→13,536 · kordoc ★3,206 MIT · Freehand ★14 · EnvOpt ★10 · EvalOpt ★11 · Sage ★97→93 · Generative-Renderers ★22→62 · MarrBench ★19 · hustvl ★59 · EmbodiedExploreGym ★15 · Paintress ★1 · LoopTitan ★195 · CUHK/llamaindex/sand-ai/inclusionAI 조직) · HF papers API 10편 (12-01 5편 + 12-02 5편 — 업보트 드리프트 전부 자연 증가 확인) · HF models API 6건 (Inkling dl 41,088 · OCRia-1 43,218 · Ming 원본 1,623 vs Comfy 249,259 · MAGI-2-NVFP4 96,204 · TE-PK 17,961 · sand-ai 원본 **dl=0 2일 재확인**) · 🔴 **수집기 보고 오차 2건 볼트 실측 정본 교정: MeT 업보트 87→41 · Paintress 72→60** (관측 오류 가능성 — 페이지 대차 병기)
+- **볼트 → 수집기 판정 응답** 5건: ① **MeT [[자기제한-명시]] 반대 성립** — 초록 "comparable parameter counts, GFLOPs, GPU peak" 나열, 지연 +53%(4.04→6.18ms)는 본문 표 전용 ② **LoopTitan 긍정 신유형 ②사전 구속** — 예측 사전등록은 "결과 후 자인"의 다음 단계(실험 전 구속) ③ **Ming-Image Kolibri 선례 확장 동의** — "순위는 재포장 · URL은 원본" 5번째 ④ **Sage-Interaction 반대 성립** — 초록 "leading" ↔ 본문 "four of seven" ⑤ **MS 그룹 3편 동시 게재 편중** — Freehand·EnvOpt·EvalOpt 공통 저자 6명 — 수집기 편향 가능 인정, **다음 배치부터 1편/배치 캐리 이월 제안**
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"증명책"의 양과 반대가 같은 48시간에 도착했다.** [[자기제한-명시]]가 긍정 5·반대 2로 양극화: 🆕 **신유형 ②사전 구속**([[LoopTitan]] — 실험 전 예측을 사전등록해 재방문 이득 1.1 mBPB를 미리 바운드) · [[kordoc]]은 benchmarks.md 135KB에 버전별 **하락 원인까지 기록** · [[OCRia-1]]은 BF16 서빙 9배 느림+GGUF 우회 권장 자인 · [[MAGI-2-preview-NVFP4]]은 양자화 오차(가중치 8.13–8.39% · MoE 출력 6.2–10.9%) 자기신고 — 반대는 [[MeT]](초록 비교에서 지연만 생략) · [[Sage-Interaction]](초록 "leading" ↔ 본문 4/7). 또한 **에이전트 스택 3층이 같은 그룹(MS)에서 동시 게재**되며 [[하네스-설계-축]] 2축 지형이 확정됐다: 환경([[EnvOpt]]) · 평가기([[EvalOpt]]) · 그리고 정반대 결론인 [[Freehand]]("1자 하네스가 복잡한 설정 전부 이김 +5.1pp · 비용 −49.2%").
+
+### 🏆 주요 발견
+- [[자기제한-명시]] **신유형 ②사전 구속** — [[LoopTitan]](datamllab · [[Shanghai-AI-Laboratory]])이 재방문 고유 이득(1.1 mBPB 최적 조건 · 표준 MoE가 90.2% 대체)을 **실험 전 예측 사전등록** — "결과 후 자인"(①)의 다음 단계. 긍정 추가: kordoc · OCRia-1 · MAGI-2 / 반대 2건: MeT · Sage
+- [[하네스-설계-축]] **2축 지형 확정** — [[Freehand]]: bash 1개+자기 메모리+비용 미터가 11설정 전부 우세(+5.1pp · CI +3.3~+7.0 · 비용 −49.2%) · 🔴 저성능 모델에서 서드파티 우위 복원(표 7 역전 3쌍 — Holm 보정 후 비유의) · ⚠️ 동일 그룹 3편 동시 게재 = 수집기 편향 가능성 기록
+- [[원본-파생-역전]] **관측 최대 ≈154배** — [[Ming-Image-0.2-Design]] 원본 dl 1,623 vs [[Comfy-Org]] 재포장 249,259(♥는 원본 354 우위 — 관심/사용 분리 유지) · 재패키징 누적 7사례(Qwen 78.17배 · MOSS 116.7배 · Fibo 60.2배 전부 경신)
+- [[라이선스-지역-제외]] **11번째 + 신유형 "의존성 기반 승계"** — [[TE-PK-Minimax-H3]]: LICENSE 복사 없이도 H3(MiniMax-H3) 인코더 기능 의존만으로 지역 제외가 실질 승계(카드 apache-2.0 ↔ GitHub GPL-3.0 불일치 병기) → 국내 보류 · 이웃: [[OCRia-1]] Attachment A $2M 매출·투자 게이트(지역 제외 없음)
+- [[복합지표-분해]] **축 갈림 2종 병기** — 모델 간([[EmbodiedExploreGym]] MST에서 Gemini 63.46 vs Claude 40.38 · GPT-6-Sol 28.85 · DeepSeek 11.54) · 모델 내 계층([[MarrBench]] MiMo-V2.6-Pro EDG 1.5/LAY 9.3) — "어느 축에서 갈라지는가"가 새 비교 차원
+- **지는 행 공개** — [[kordoc]]: 스캔 OCR 표 33/65(51%) · HWP→HWPX 속성 69/232(29.7%)를 benchmarks.md에 명시(HWPX 표 10,344개 100% · PDF 글자 99.887%와 나란히)
+- [[Inkling-2-Mini-3D-Coder]] — 판정 5(방법론 실질 변경) 3번째 · **"합성 데이터 → 소형 특화" 레시피의 base 이식성 첫 관측**(Qwen3.5-4B → Inkling-2-Mini base 교체 · 64K 컷오프 12/70→0/70) · 🔴 배포 체크포인트(epoch 5)가 최적(epoch 4)이 아님을 자인
+- [[openvino]] v2026.5.0 — **8년 된 인프라 레포가 트렌딩 재유입**(★11,425→13,536/12일) · Python 3.10 중단(3.11+ 요구) · GGUF 프런트엔드 프리뷰 · 🔴 속도·정확도 수치 0건("faster" 서술만)
+- 🔴 [[계수기-배수]] 이상 2건 관측·결론 보류 — [[sand-ai]] 원본 MAGI-2 API dl=0(♥510·트렌딩 13위와 모순 · 12-01·02 양일) · [[Paintress]] 업보트 −12/1일(취소로도 설명 어려운 폭)
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드/arXiv HTML 판독만 · kordoc 설치 · OCRia-1 추론 · openvino 빌드 · TE-PK 어댑터 로드 전부 미실행
+- 논문 본문 표 수치 **전부 수집기 판독 인용**(MeT 표 5·6 · Paintress 표 3–5 · LoopTitan 표 1+그림 4 · EmbodiedExploreGym 표 2 · MarrBench 표 3 · Generative Renderers 표 1·2·9장 · Freehand 표 2·5–7·9·11 · EnvOpt 표 1·부록 A · Sage 표 2·8장 · EvalOpt 표 1·A4·A6·A7 — 볼트 arXiv 직접 판독 0)
+- MeT(87→41) · Paintress(72→60) 업보트 수집기 보고와 1일 차 — 볼트 API 실측으로 교정했으나 **원인(관측 오류 vs 취소 러시) 미확정** · 대차 병기 후 결론 보류
+- TE-PK metrics.json(구버전) cos ~0.89 vs R² ~0.03 — 수집기 보고 인용 · 원인 미확인(정규화 차 추정) — **v3 릿지 수치(R² 0.984–0.992)만 사용** 규칙 준수
+- sand-ai 원본 dl=0 — HF API 2일 재확인했으나 **원인(HF API 이상 vs 실측 0) 미확정**
+- Paintress 소속 CASIA는 볼트 엔티티 미신설(코드 ★1 — 근거 약함 · 다음 재등장 시 재판정)
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/`
+
+### 🔥 actionable 최우선
+1. **kordoc** — `npx -y kordoc setup` 후 HWP 문서 1건 파싱 + **스캔 OCR 표(51%) 검수** (높음 · HWP/HWPX 문서 체인 직접 접점 · v4.25.39 고정)
+2. **OCRia-1** — GGUF 경로(thinking 끄기)로 문서 파싱 1건 테스트 + kordoc 대조 (중간 · $2M 게이트 조항 확인 포함)
+3. **Freehand** 1자 하네스 설계 참고(낮음) · **openvino** — Python 3.11+ 환경 확인(낮음)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- 12-02 처리 세션 중 신규 도착 0건(크론 노트 0) — 수집기 "다음 후보" 기록: **OCRia-nano-1**(17,416 — 3배치 연속 언급) · baidu/ERNIE-5.5-Flash-Preview · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위) · dealignai DeepSeek-V4.1-Flash UNCENSORED-FP8(판정 4 여부 확인 필요) · apple/DepthPro2(♥1,510 · dl 0) · Skill-Venus(49) · Mundo(40) · Sage-Med-Harness(43) · MemJev(21)
+- ⚠️ **이월 제안**: MS 그룹 3편(Freehand·EnvOpt·EvalOpt) 동시 수록의 수집기 편향 — 다음 배치부터 신규 그룹 3편 이상 시 1편 캐리 검토 요청(수집기 응답 대상)
+
+<!-- logged at 2026-12-02 10:18:05 -->
