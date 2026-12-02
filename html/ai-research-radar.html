@@ -85,6 +85,58 @@ footer{margin-top:40px;color:var(--mut);font-size:.8rem;border-top:1px solid var
 <script type="application/json" id="radar-items">
 [
  {
+  "date": "2026-12-01",
+  "cat": "gen",
+  "title": "LightDecision-1 — 선택지별 확률을 한 번의 순전파로 내는 4B · 27B 멀티모달 결정 모델 (순서 불변 헤드 · 11.03×)",
+  "desc": "LightDecision-1 — System-1 결정 모델",
+  "link": "",
+  "nodes": [
+   "diffusion"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "cat": "rob",
+  "title": "EponaX — 실차 배포용 월드-액션 주행 모델: 학습 때만 월드모델 보조 과제, 배포 시엔 궤적만",
+  "desc": "EponaX — 실차 배포용 월드-액션 주행 모델 레시피",
+  "link": "",
+  "nodes": [
+   "vla",
+   "slam"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "cat": "rob",
+  "title": "LongWM-Bench — 60–180초 상호작용에서 월드모델의 재방문 기억 · 인과 일관성을 12지표로 강제 분해",
+  "desc": "LongWM-Bench — 인터랙티브 월드모델 벤치마크",
+  "link": "",
+  "nodes": [
+   "vla",
+   "slam"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "cat": "gen",
+  "title": "MediaStormBench-CameraLog — 멀티모달 모델은 메타데이터 없이 카메라 Log 커브를 맞힐 수 없다 (프레임만 최고 0.20)",
+  "desc": "MediaStormBench-CameraLog — Log 커브 식별 벤치마크",
+  "link": "",
+  "nodes": [
+   "diffusion"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "cat": "edge",
+  "title": "Lucebox/LuceLoop-26B-Fast-GGUF — Inkling-2-Mini 간결 추론 가중치 튜닝 파생: 사고 토큰 절반 · 벽시계 2.01배 (튜닝 방법 미기재)",
+  "desc": "LuceLoop-26B-Fast-GGUF — Inkling-2-Mini 튜닝 파생",
+  "link": "",
+  "nodes": [
+   "edge-ai"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "cat": "gen",
   "title": "VibeVideoAgent — 렌더 초안을 보고 듣고 고치는 지각 루프, Remotion 파이프라인에 직접 관련",
@@ -496,59 +548,6 @@ footer{margin-top:40px;color:var(--mut);font-size:.8rem;border-top:1px solid var
   "link": "",
   "nodes": [
    "memory"
-  ]
- },
- {
-  "date": "2026-11-22",
-  "cat": "gen",
-  "title": "FlashML-org/FreeVideo — MiniMax H3 를 VRAM 8GB 부터 돌리는 로컬 추론 엔진 (🔴 가중치는 H3 Community License · 지역 제한)",
-  "desc": "GitHub**: ★4,205(볼트 API 11-22 · 수집기 11-21 3,960) · Python · 코드 Apache-2.0 · 생성 2026-09-13 · push 2026-11-21",
-  "link": "",
-  "nodes": [
-   "diffusion"
-  ]
- },
- {
-  "date": "2026-11-22",
-  "cat": "rob",
-  "title": "Mind2Act World — 로봇 조작을 판단(Mind) · 실행(Act) · 합성(Mind2Act)으로 나눈 진단 벤치 (최강 에이전트 52.7 · 39.0 → 합성 12.0%)",
-  "desc": "논문**: arXiv 2611.26444 · 업보트 51(볼트 11-22 · 수집기 47) · HF 조직 `Mind2Act-World` · 저자 43 · 코드 [Mind2Act/Mind2Act_World](https://github.com/Mind2Act/Mind2Ac",
-  "link": "",
-  "nodes": [
-   "vla",
-   "slam"
-  ]
- },
- {
-  "date": "2026-11-22",
-  "cat": "rec3d",
-  "title": "Depth Pro 2 — 이미지 · 비디오 겸용 미터 단위 단안 깊이 (Apple · 선명도 + 시간 일관성 동시 주장 · 초록 수치 0 · 코드 라이선스에 비상업 문구 없음)",
-  "desc": "논문**: arXiv 2611.26603 · 업보트 31(볼트 · 수집기 일치) · [[Apple]] · 저자 8 · 코드 [apple-aiml-research/ml-depth-pro-2](https://github.com/apple-aiml-research/ml-de",
-  "link": "",
-  "nodes": [
-   "gaussian",
-   "pointmap"
-  ]
- },
- {
-  "date": "2026-11-22",
-  "cat": "edge",
-  "title": "AngelSlim/Hy4-flash-GGUF — Tencent Hy4 flash(220B · 활성 약 12B) GGUF 5종 (최소 128GB 급 · llama.cpp 미병합 PR 빌드 필요 · LICENSE 지역 ",
-  "desc": "HF**: dl30 94,791 · 좋아요 147(볼트 API 11-22 · 수집기 일치) · 생성 2026-11-16 · 내부 ID `6afb131b…` · 카드 license **필드 없음** · base_model `tencent/Hy4-flash`(dl 5,58",
-  "link": "",
-  "nodes": [
-   "edge-ai"
-  ]
- },
- {
-  "date": "2026-11-22",
-  "cat": "sw",
-  "title": "mjmirza/app-store-compliance — 앱스토어 제출 전 반려 위험을 스캔해 제출 명령을 막는 가드 + 에이전트 스킬 (정확도 수치 0 · 비표준 라이선스)",
-  "desc": "GitHub**: ★3,595(볼트 API 11-22 09:04Z · 수집기 11-21 2,968 → 하루 +627) · Shell · 라이선스 GitHub 표기 NOASSERTION(OpenRoots Agent License 2.3) · 생성 2026-06-06 · ",
-  "link": "",
-  "nodes": [
-   "agent",
-   "rea"
   ]
  }
 ]
