@@ -1471,3 +1471,69 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - MAGI-2 NVFP4: 원본 미보유 + 제3자 양자화라 판정 4(볼트 보유 원본의 n번째 GGUF) 비해당으로 판단, 카드에 자체 실측 · 오차 표가 있어 URL은 양자화 저장소로 둠. 🟡 원본 sand-ai/MAGI-2-preview API 다운로드가 0으로 나옴(원인 미확인).
   - 다음 후보: llamaindex/OCRia-1(22,326 · Qwen3.5-4B 기반 · 자체 라이선스) · Alissonerdx/TE-PK-Minimax-H3(15,705 · MiniMax H3 계열 → [[라이선스-지역-제외]] 확인 필요) · llamaindex/OCRia-nano-1(14,857 · trendingScore 138.5) · XingChen-AGI/Xing4.1-Preview(11,768) · baidu/ERNIE-5.5-Flash-Preview(5,959) · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위 · 2,958).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = Ming-Image · MAGI-2 NVFP4 · Paintress, local-llm 후보 = openvino · LoopTitan · Inkling-3D-Coder, slam-3dgs/로보틱스 = EmbodiedExploreGym · Paintress(3DGS).
+
+## [2026-12-02] 자동수집 | chrisryugj/kordoc — HWP·HWPX·PDF·오피스·스캔을 Markdown으로, Markdown을 HWPX 공문서로 (라이브러리 · CLI · MCP 서버 22도구)
+- URL: https://github.com/chrisryugj/kordoc
+- 도메인: ai-news
+- 스타수: 3,206(Trending TypeScript 일간 +16 — 급상승 아님 · 스타 총량 기준 통과, 관측 2026-12-02T09:03Z) · fork 555 · TypeScript · MIT · 생성 2026-03-28 · 최신 v4.25.39(2026-12-02T00:50Z, 12-01 하루에만 3회 릴리스)
+- 한줄요약: 공무원 출신 개발자가 만든 한국 문서 파서. HWP 3.x/5.x · HWPX · HWPML · PDF · XLS(X) · DOCX · PPTX · 이미지(OCR 자동)를 Markdown + 구조화 블록으로 바꾸고, 역으로 Markdown에서 HWPX/HWP 공문서를 만든다(양식 채우기 `fill` · 신구대조 · 서식 보존 편집 · 개인정보 `redact` · `lint` 게이트). `npx -y kordoc setup`으로 Claude Code · Cursor · Codex에 MCP(22개 도구) 자동 등록, 공식 MCP 레지스트리 · Claude 플러그인 디렉터리 게시. **README 검증 표(자기측정)**: HWPX 2,424문서 표 10,344개 구조 일치 100% · PDF 글 744쌍 글자 재현율 99.887% · PDF 표 708쌍 구조 일치 98.24% · opendataloader-bench 200문서 종합 0.965(OCR 켬 0.967) · KoOCR-Bench v2.0c 공개 877쪽 0.906. **지는 행**: OCR 53문서 **표 구조 일치 33/65(51%)** · HWP→HWPX 변환 속성 완전 일치 **69/232** · HWPX 렌더 글 위치 95.9%. ✅ [[자기제한-명시]] 긍정 사례 후보: "표 구조 점수와 셀 내용 · 화면 재현은 별도 지표", "중첩표 100%는 101표에 한정"을 README가 스스로 적고, docs/benchmarks.md(135KB)가 버전마다 문서별 하락 건수 · 원인을 기록. 실용성: 한국 공공 · 기업 문서를 RAG/에이전트에 넣어야 할 때 사실상 첫 후보 — 단 스캔 표는 절반만 구조가 맞으므로 검수 필요. 릴리스 빈도가 매우 높아(일 1–3회) 버전 고정 권장.
+
+## [2026-12-02] 자동수집 | Video Models as Generative Renderers — 비디오 생성은 "내용 발명"에서 "주어진 명세의 충실한 렌더링"으로 이동 중 (서베이, arXiv 2612.02428)
+- URL: https://huggingface.co/papers/2612.02428
+- 도메인: ai-news
+- 업보트 89(12-02 페이지 1위) · 소속 CUHK 외(저자 42명) · 큐레이션 저장소 https://github.com/GenRender-Hub/Awesome-Generative-Renderers(★22) · 프로젝트 https://genrender-hub.github.io/ · 게재 2026-12-01
+- 한줄요약: 340편 이상을 종합하고 대표 시스템 72개를 비교한 서베이. 입력을 **명세 사다리**로 분류 — T0 텍스트 · T1 주체 레퍼런스 · T2 이미지/클립/오디오/타임드 텍스트 조합 · T3 외부에서 구성된 구조(3a 생성 전 고정 클립 / 3b 진화하는 상태에서 스트리밍). 주장: 무엇이 나오고 어떻게 전개되는지는 상류(프롬프트 · 레퍼런스 · 게임엔진 · 시뮬레이터 · 아티스트 프록시)에서 정해지고 비디오 모델은 나머지 디테일만 채우는 "생성형 렌더러"로 쓰이고 있다. **표 2가 근거로 든 수치**: 편집 가능한 Blender 장면을 먼저 만들고 리스타일하면 PhyGenBench 0.475 → 0.558, 프록시 조건 모델이 PROWBench 40장면 중 38장면에서 카메라 전용 월드모델보다 엔티티 배치가 정확(단 장기 롤아웃은 여전히 어려움을 표가 병기). 표 1은 숏폼 드라마(캐스트 외형 · 목소리 · 샷 스크립트를 스튜디오가 상류에서 확정 → T1/T2/T3a) 등 응용별 상류 명세를 정리. ✅ 9장에서 반대 입장("비디오 모델이 범용 시각 기반모델이 된다", Veo 3 사례)을 가장 강한 형태로 제시하고 **분리가 다시 end-to-end로 합쳐질 측정 가능한 조건 3개**를 정의 — 자기 프레임의 반증 조건을 명시. 실험 0건(서베이). 실용성: 레퍼런스 · 타임드 자막 · 오디오를 조합하는 숏폼 영상 파이프라인 설계를 T2/T3a 용어로 정리할 때 지도 역할.
+
+## [2026-12-02] 자동수집 | Freehand: 셸 · 자기 메모리 · 비용 미터만 주는 하네스가 Codex · Claude Code · Gemini CLI를 11개 설정 전부에서 이김 — 단 하위 모델에선 역전 (arXiv 2612.02442)
+- URL: https://huggingface.co/papers/2612.02442
+- 도메인: ai-news
+- 업보트 84(12-02 페이지 2위) · 소속 Microsoft Research · 코드 https://github.com/microsoft/FreeHand(★10) · 게재 2026-12-01
+- 한줄요약: 프롬프트 규칙 · 도구 세트 · 타임아웃 · 임계치 압축을 전부 없애고 **bash 1개 + 모델이 직접 편집하는 transcript.json 메모리 + 비용 미터**만 준 하네스(정적 프리픽스 ~0.35K 토큰, Codex ~15.1K · Claude Code ~8.5K). **본문 표 2(고추론)**: Terminal-Bench 4 GPT-6-astra 57.1(Codex 54.6, $3.12 vs $5.88) · Opus 5.5 61.9(Claude Code 54.9) · Gemini 4 Carbon 57.1(Gemini CLI 49.5), OSWorld 2.1 Astra 76.2(Codex 68.3). 표 9: 1자 하네스 대비 평균 **+5.1pp(95% CI +3.3~+7.0) · 비용 −49.2%**, 설정별 최강 기준선 대비로는 +2.7pp. **지는 행**: ① **표 7 하위 모델에선 1자 하네스가 이김** — GPT-6 Sol Codex 34.9 vs Freehand 29.2, Sonnet 5.5 Claude Code 41.6 vs 34.9, DeepSeek V4.1 Flash 28.9 vs 23.8 ② 표 11: 개별 설정 비교는 Holm 보정 후 대부분 비유의(TB4 Astra vs Codex +2.5pp, p_Holm 1.00) — 유의성은 설정 통합에서 나옴 ③ 표 6 절제: **자기 메모리 관리를 빼도 점수 거의 동일**(TB4 56.8 vs 57.1, ALE 67.7 vs 67.5) — 효과는 주로 비용/토큰 쪽 ④ TB-Science Astra는 Codex보다 느림(58.9 vs 35.3분). ✅ [[자기제한-명시]] 긍정: 초록이 "with lower-tier models the first-party harnesses win again"을 스스로 명시. 볼트 [[하네스-설계-축]] 직접 접점. 실용성: Opus · GPT-6급 모델을 쓰는 Claude Code 사용자에게 "규칙을 덜 주는 쪽"의 정량 근거 — Sonnet급 이하에선 기존 하네스 유지가 맞다는 반례도 같이 제공.
+
+## [2026-12-02] 자동수집 | EnvOpt: 행동 지도 → 목표 → 실행 가능한 환경을 추적 가능하게 엮은 폐루프 RL 환경 생성 — Qwen3-4B 평균 22.1 → 38.3 (arXiv 2611.41901)
+- URL: https://huggingface.co/papers/2611.41901
+- 도메인: ai-news
+- 업보트 59(12-02 페이지 3위) · 소속 Microsoft Research(Freehand · EvalOpt와 저자 6명 공유) · 코드 https://github.com/microsoft/EnvOpt(★4) · 게재 2026-11-30
+- 한줄요약: 도구 사용 에이전트의 데이터 중심 재귀적 자기개선(RSI)에서 "관찰된 행동 → 훈련 의도 → 실행 가능한 환경 → 학습 결과"의 연결이 끊기는 문제를 지적(부록 B: Codex 기본 에이전트가 파일 편집 실패를 놓치고, 피드백과 무관한 새 과제를 만들고, 거짓 주장에 만점 보상을 주는 사례). 추적 가능한 행동 지도 + 반복 환경 구축 + 목표 조건 컨텍스트 정제로 GRPO 학습 환경을 진화시킨다(데이터 에이전트 = Codex + GPT-6 Astra). **본문 표 1(비공개 테스트 분할, 3회 평균)**: Qwen3-4B 평균 22.08 → **38.30(+16.22)**, Qwen3-8B 28.63 → 36.03(+7.40), Qwen3-30B-A3B 32.18 → 38.54(+6.36); Codex-Vanilla는 4B −1.74 · 8B −7.03 · 30B −1.16으로 오히려 하락, AWM · EnvScaler(3K)도 평균 기준 6개 중 5개 하락(EnvScaler 30B만 +0.54). **지는 행**: 30B AppWorld **Fixed-Env 34.52 > EnvOpt 31.35**, 이득은 모델이 커질수록 축소(+16.2 → +7.4 → +6.4). 검증 분할(공개)과 테스트 분할(비공개)이 **같은 벤치 3종**에서 나뉘므로 "벤치 맞춤 최적화" 성격 — 미지 벤치 전이는 5.5절에서 별도 주장. 한계절은 "도구 사용 + 자동 검증 과제에 한정"만 명시. 실용성: 소형 오픈 모델을 특정 도구 벤치로 RL할 때 "환경 생성 에이전트를 그냥 돌리면 성능이 떨어진다"는 경고가 가장 쓸모 있는 결과.
+
+## [2026-12-02] 자동수집 | Sage-Interaction: 전이중 음성 · 비디오 대화 중 긴 작업을 백엔드에 위임하는 옴니 상호작용 모델 — FD-Bench V1.5 80.73 · 지연 1.29초 (arXiv 2612.02084)
+- URL: https://huggingface.co/papers/2612.02084
+- 도메인: ai-news
+- 업보트 51(12-02 페이지 4위) · 소속 Shanghai AI Laboratory(InternLM) · 코드 https://github.com/InternLM/Sage-Interaction(★93) · 게재 2026-12-01 · **MiniCPM-o 4.5에서 초기화**(아키텍처 변경 없는 후학습)
+- 한줄요약: 실시간 프런트엔드가 사용자와 계속 말하면서 `<|delegate|>` 토큰으로 긴 작업(여행 계획 · 과학 계산 · 타이머)을 백그라운드 모델에 넘기고, 결과를 대화 중에 끼워 넣는다. 역할극 멀티에이전트로 합성한 위임 데이터 17.6k + 환경 롤아웃 8.0k, 오디오는 조밀 · 비디오는 희소하다는 점을 반영한 비대칭 감독 목표. **본문 표 2**: FD-Bench V1.5 평균 **80.73**(Moss-Live 79.28 · Realtime-Venus-Omni 78.84 · GPT-Realtime-2.1 36.36), 턴테이킹 지연 1.29초; Daily Delegation F1 80.47 · TimeSpeak F1 85.96 · 발화 시작 지연 1.02초(GPT-Realtime-2.1 0.92초보다 느림). **지는 행**: 턴테이킹 TOR 84.87(폐쇄형 98–100) · 배경 음성 후 재개 61.00(Moss-Live 88.33) · Llama Questions 83.73(GPT-Realtime-2.1 91.00), **비디오 7개 중 3개에서 Realtime-Venus에 짐**(StreamingBench 69.1 vs 70.2 · Daily-Omni 80.1 vs 81.3 · WorldSense 52.9 vs 54.0). 🟡 [[자기제한-명시]] 반대 사례 후보: 초록 "leading open-source video models" ↔ 본문 결론 "leads … on four of seven"(초록 선택적 표현), 반면 한계절은 "지연이 1초 위에 묶여 있다"를 스스로 인정. 실용성: 음성 비서가 "기다려 주세요" 없이 백그라운드 작업을 돌리는 구조의 오픈 레퍼런스 — 가중치 공개 여부는 저장소에서 확인 필요(본 수집에서 미확인).
+
+## [2026-12-02] 자동수집 | EvalOpt: 사람 선호 쌍에서 평가기 프로그램을 진화 — 19개 도메인 결정적 쌍 정확도 69.6%(GEPA +5.5pp) (arXiv 2612.02431)
+- URL: https://huggingface.co/papers/2612.02431
+- 도메인: ai-news
+- 업보트 44(12-02 페이지 5위) · 소속 Microsoft Research · 코드 https://github.com/microsoft/EvalOpt(★10) · 게재 2026-12-01
+- 한줄요약: 기반 모델 가중치는 고정하고, 슬라이드 · 웹페이지 · 이미지 · 3D · 요약 · 번역 · 연구 아이디어 등 열린 출력의 **평가 프로그램 전체**(기준 · 도구 검사 · 라우팅)를 사람 선호 피드백으로 진화시킨다. 불일치 기반 선호 마이닝(GPT-5.5 · GPT-5.6 Sol · GPT-6 Astra · Sonnet 4.6 판정 불일치 지점을 골라 사람에게 질의) + 유망 방향을 끝까지 파고드는 깊이 우선 진화. 평가기 실행 GPT-5.6 Sol(저추론), 검색 예산 = Seed 평가 1만 회 비용. **표 1 · A6**: 전체 69.6%(Seed 61.5 · GEPA 64.1 · SkillOpt 63.9 · Meta-Harness 63.7), **19개 도메인 전부에서 최고**. 하류 효과: 블라인드 판정에서 EvalOpt 유도 출력 선호율 60.8%(비평 기반 정제) · 59.1%(보상 기반 학습). **지는 행 / 한계**: 절대 정확도는 여전히 낮은 도메인 — IG4 초해상도 **58.0%**(Seed 54.0), AR2 연구 생성 60.0%(테스트 30쌍), 결정적 쌍 기준이라 동률 쌍은 분모에서 빠짐. 테스트 그룹이 도메인당 30–200개로 작은 곳이 있음. 실용성: LLM-as-judge 프롬프트를 손으로 고치는 대신 사람 선호 100쌍 수준으로 평가 루브릭을 자동 개선하는 방법 — 영상 · 슬라이드 품질 자동 QA 루프 설계에 참고.
+
+## [2026-12-02] 자동수집 | llamaindex/OCRia-1 — Qwen3.5-4B 기반 문서 파싱 VLM, ParseBench 2 85.24(오픈 가중치 1위 · 전체 61개 중 7위)
+- URL: https://huggingface.co/llamaindex/OCRia-1
+- 도메인: ai-news
+- 다운로드수: 43,218(30일 · 누적 동일, trendingScore 32 · 트렌딩 79위) · 좋아요 291 · 라이선스 other(`ocria-1-license` — OpenRAIL-M 수정판) · base_model Qwen/Qwen3.5-4B · 생성 2026-11-13 · 수정 11-25 · GGUF 별도 저장소 llamaindex/OCRia-1-GGUF · 기술 보고서 arXiv 2611.00092
+- 한줄요약: 페이지 이미지 1장 → Markdown(표는 colspan/rowspan HTML, 차트는 데이터 포인트 표, 다이어그램은 Mermaid, 수식 LaTeX, 취소선 · 밑줄 · 체크박스 보존). 레이아웃 검출기 · OCR 엔진 · PDF 텍스트 레이어 없이 이미지만 읽음. 학습 100,979쪽(실제 82,943쪽 · 허용 라이선스 11개 출처). **카드 표**: ParseBench 2(4,317쪽) 85.24 — Infinity-Parser2-Pro 35B 78.50 · LightOnOCR-3-4B 78.39 · Chandra-OCR-2 77.54, 차트 77.63(dots.mocr 0.78). 독립 벤치 olmOCR-bench 표+수식 90.5 · PulseBench-Tab 84 · fr-bench-pdf2md 72.1(모두 1위). **지는 행**: 시각 그라운딩 85.96 < KDL-Frontier-Parser-nano-v2 **88.28**(PB2), 73.23 < 75.33(PB1). ✅ [[자기제한-명시]] 긍정: "ParseBench는 LlamaIndex가 관리"(자기 벤치) · rakedoc-nano 등 경쟁 행이 리더보드상 미검증 · 이미지 토큰 1,240 → 2,451로 늘리면 가중치 변경 없이 olmOCR +2.4점(렌더링 의존) · 이 저장소 BF16은 서빙 스택보다 약 9배 느림(stock vLLM 320–330 tok/s)을 카드가 명시. 🔴 **라이선스 Attachment A**: 직전 연도 매출 또는 누적 투자 **$2M 초과 조직은 개인 · 연구 목적 외 사용 불가**, 경쟁 서비스 제공 금지 — 지역 제외 조항은 없음(`grep territor|korea|exclud` 무해당). 추론 시 thinking 끄기 필수(켜면 출력 형식 깨짐). 실용성: 4B로 로컬 문서 파싱 최상위권 — 소규모 · 개인 프로젝트면 사용 가능, 기업 상용은 별도 라이선스.
+
+## [2026-12-02] 자동수집 | Alissonerdx/TE-PK-Minimax-H3 — MiniMax-H3의 32B 텍스트 인코더(Qwen3-VL-32B)를 Qwen3.5 · Gemma 4 · Inkling 소형 모델로 대체하는 "Plato's Key" 투영 어댑터 (ComfyUI)
+- URL: https://huggingface.co/Alissonerdx/TE-PK-Minimax-H3
+- 도메인: ai-news
+- 다운로드수: 17,961(30일 · 누적 동일, trendingScore 44.5 · 트렌딩 56위) · 좋아요 218 · 카드 표기 apache-2.0 · base_model 미기재 · 생성 2026-11-26 · 수정 11-29 · 커스텀 노드 https://github.com/alisson-anjos/ComfyUI-H3-Text-Encoders(★59)
+- 한줄요약: MiniMax-H3(T2VA · FL2VA · Ref2VA)가 쓰는 Qwen3-VL-32B 50층 임베딩 공간(5,120차원)으로 소형 LLM/VLM 은닉 상태를 사상하는 어댑터 모음 — 무학습 릿지 회귀(`pk_ridge`) + 투영 · rank-32 텍스트 인코더 LoRA(`pk_lora`, 권장) + 실험적 비전 경로(`pk_lora_vision`, W_vision + rank-16 비전 LoRA). Stanford Hazy Research "Plato's Key"에서 착안. DiT 변경 0, 단일 .safetensors. **카드/metrics 수치(자기신고)**: `pk_lora` 최대 cos 98.0% · 인용문 96.4%, v3 릿지 Qwen 계열 val R² 0.984–0.992 · **Gemma 4 계열 val cos 0.65–0.72 · R² 0.57–0.82**(토크나이저가 달라 선형 사상이 약함 — 그래서 LoRA 필요하다고 카드가 설명). **지는 행 / 한계**: 수치는 전부 **임베딩 공간 근사도**이고 실제 영상 · 음성 품질 지표는 없음, 비전 변형은 "아직 철저히 테스트되지 않았다"고 카드가 명시. 🔴 **라이선스 불일치**: 카드는 Apache 2.0이라며 GitHub LICENSE를 링크하지만 그 파일은 **GPL-3.0**(원문 1행 확인 · GitHub API spdx GPL-3.0 · HF 저장소엔 LICENSE 파일 없음 404). 🔴 [[라이선스-지역-제외]]: 어댑터는 **MiniMax-H3 본체 없이는 무용**이고 H3 LICENSE는 대한민국을 Excluded Territories로 지정(볼트 11-12 확인) — 서울 사용자는 H3 사용 전 MiniMax 사전 승인 필요. 실용성: H3를 쓸 권리가 있는 환경이라면 32B 인코더(VRAM 큼) 대신 9B/4B로 돌릴 수 있는 경로 — 국내에선 승인 전 보류.
+
+---
+
+### 🔧 수집기 자기보고 — 12-02
+
+- 🕘 관측 시각 **2026-12-02T09:01–09:30Z**(서버 시각 = UTC). raw.md 수정 전 `raw.md.bak.20261202` 백업. 12-01 자동수집 9건은 볼트 미처리 상태로 위에 그대로 대기 중(삭제 · 수정 0).
+- **GitHub (1건)**: 종합 + 언어별 6개(python · typescript · jupyter-notebook · rust · go · cpp) Trending 108개(중복 제거) → 볼트 전체 `.md`의 `github.com/<owner>/<repo>` 대조 → 미보유 46개. 이 중 AI 인접은 **kordoc 1개**(★3,206, 토픽 llm · mcp-server · rag) — 나머지는 dbx · pgrust · arcane · mailflare · SignuDoc · itsaplan · AnyPS5 · tsrs · mygo · olake-go 등 일반 SW, 강의(pytorch-deep-learning · Python-100-Days 등), 기존 제외(lbjlaq · CLIP · intrinsic-core · ed-donner/undercover · google-research 모노레포). 판정 1(슬롯 축소)에 따라 나머지 4슬롯 미충원.
+  - 볼트 보유 트렌딩 레포 62개 릴리스를 **releases.atom**으로 확인(API 한도 절약 — 미인증 60/h): 12-01T09:00Z 이후 edgeever v2.37.0(마이너 · 화이트보드 기능 추가 · 트리거 ①–④ 비해당) · spec-kit 1.4.6 · splash 1.7.5 · FreeVideo v0.6.20 · davinci-resolve-mcp v5.7.11–13 · app-store-compliance 2.5.6 · autoclip v1.6.6 · firecrawl v2.11.888–890 · opensre 일일 빌드(전부 패치/기능) → **트리거 성립 0건**. autoclip 노트의 "Security"는 macOS 설치 안내, "deprecated"는 기본 이미지 모델 교체(gpt-image-1 → 2.5-flare)라 비해당. torchtitan · mastra 항목은 ciflow/backup 태그라 릴리스 아님.
+- **HF 데일리 페이퍼 (5건)**: **12-02 페이지 57편** 상위 5편(업보트 89 · 84 · 59 · 51 · 44) 수록, 볼트 arXiv ID 대조 0건. 5편 모두 arXiv HTML 본문 표 열람(Generative Renderers 표 1 · 2 · 9장 · Freehand 표 2 · 5 · 6 · 7 · 9 · 11 · EnvOpt 표 1 · 부록 A · Sage-Interaction 표 2 + 본문 비디오 표 · 8장 한계 · EvalOpt 표 1 · A4 · A6 · A7).
+  - 🟡 **편중 기록**: 상위 5편 중 3편(Freehand · EnvOpt · EvalOpt)이 Microsoft Research 같은 그룹(공통 저자 6명: Yifan Yang · Muzhao Tian · Qi Dai · Bei Liu · Kai Qiu · Chong Luo). 업보트 순위를 그대로 따랐으나 다양성 측면에서 볼트 판단 환영.
+  - 🟡 판정 요청: ① Sage-Interaction 초록 "leading open-source video models" vs 본문 "four of seven" — [[자기제한-명시]] 반대 사례(초록 선택적 표현) 후보 ② Freehand는 초록에 하위 모델 역전을 명시 · kordoc · OCRia-1은 범위 한정/자기 벤치를 명시 — 긍정 사례 후보 3건.
+  - 다음 후보: Sage-Med-Harness(43) · VideoRSI(41) · CohereWorld(30, 코드 없음) · LeanWAM(23) · DominoPlanner(21) · MemJev(21).
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색)를 30일 다운로드 순 정렬.
+  - 제외: nokeepai/Inkling-2-Mini-Unbound-GGUF(328,146) · ISTA-DASLab GSQ-RCO-GGUF(201,798) · AtomicChat Ternary-Bonsai-2.5 Uncensored GGUF(77,037) · orcarouter Inkling abliterated GGUF(30,850) · Abiray Inkling Unbound v3.1 GGUF(16,013) 판정 4, Hy-MT3 GGUF(67,467) · GigaChat4 GGUF(57,984)는 11-29 원본 URL로 수록 완료(URL 대조에서는 미보유로 잡힘 — 이름 검색으로 걸러냄).
+  - OCRia-1 · TE-PK는 11-30/12-01 "다음 후보"였던 항목. TE-PK는 순위상 3위라 수록했지만 H3 지역 제외로 국내 사용 보류 — 수록 여부 자체에 대한 볼트 판정 환영(대안은 4위 llamaindex/OCRia-nano-1 17,416 · trendingScore 96.5).
+  - 🔴 TE-PK 라이선스 불일치(카드 Apache-2.0 ↔ 링크 대상 GPL-3.0)는 원문 직접 확인. metrics.json(구버전 키)은 cos ~0.89인데 R² ~0.03으로 v3 릿지(R² ~0.99)와 크게 달라 정규화 차이로 추정 — **원인 미확인**, 인용 시 v3 수치만 사용.
+  - 다음 후보: llamaindex/OCRia-nano-1(17,416) · dealignai DeepSeek-V4.1-Flash UNCENSORED-FP8(11,065 · 판정 4 여부 확인 필요) · baidu/ERNIE-5.5-Flash-Preview(7,295 · Apache-2.0) · ai-sage/GigaAM-v4(6,168 · ASR) · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위 · 4,002) · apple/DepthPro2(♥1,510 · API 다운로드 0).
+- 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = Generative Renderers · TE-PK, local-llm 후보 = OCRia-1 · kordoc, 하네스/에이전트 = Freehand · EnvOpt · EvalOpt.
