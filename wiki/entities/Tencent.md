@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, tencent, agent-infra, sandbox, hunyuan, browser-automation, entity]
 created: 2026-07-04
-updated: 2026-11-22
-sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md]
+updated: 2026-12-03
+sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md, DiffusionPOND.md]
 reliability: high
 ---
 
@@ -101,3 +101,6 @@ reliability: high
 - 🆕 [[WeVisForensics]] — AI 생성 영상 탐지 에이전트 · 평균 95.2%(+9.0%) · 벤치별 내역 미확인.
 - 🆕 [[WeMM-Video]] — 옴니모달 영상 이해 2B~35B-A3B · 120+ 벤치 주장인데 초록 점수 0 · Gemini-3.0-Flash 에는 "격차를 좁혔다".
 - 🆕 [[Hy4-flash-GGUF]] — Hy4 flash(220B · 활성 약 12B) GGUF 는 128GB 급. 📌 **Tencent Hy License 1.0 에는 지역 제외 조항이 없다**(볼트 LICENSE 245행 grep 0건) — 이전 Hunyuan 계열과 다른 점. 상업 조항은 연매출 US$50M · MAU 1억 초과 MaaS.
+
+## 🔄 2026-12-03
+- 🆕 **[[DiffusionPOND]]** (arXiv 2612.03900 · 업보트 42) — **Tencent Games Central Tech** 소속. few-step 확산 생성기 온라인 RL(교사·보상 그래디언트·우도 불필요) · Wan2.1-1.3B VBench 84.25 · GPU 764시간(경쟁법 3.5배 절감) · MiniMax-H3 33B 오디오+비디오까지 확장. 코드 ★16 · Python 2.47MB · Apache-2.0(논문 당일 생성). 게임 사업부가 생성 모델 튜닝 경로를 공개한 사례.

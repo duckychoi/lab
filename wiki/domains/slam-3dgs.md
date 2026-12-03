@@ -4,7 +4,7 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-11-25
+updated: 2026-12-03
 sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md]
 ---
 
@@ -645,3 +645,6 @@ _소스 ingest 시 자동 누적_
 🎯 **축**: **월드모델의 기억과 체화 탐색** — 실행 코드 기하 프록시 + 3D 가우시안 외관 메모리([[Paintress]]) · 체화 탐색 307과제에서 갈림 축은 기억·상태추적([[EmbodiedExploreGym]]).
 - 🆕 [[Paintress]] (업보트 60 · 코드 ★1 · 소속 CASIA) — 실행 코드 기하 프록시 + 3D 가우시안 외관 메모리 월드모델(arXiv 2611.28878) · 🔴 수집기 72 → 볼트 실측 60(1일 −12 · 취소로도 설명 어려운 폭 — 관측 기록, 결론 보류) · 🔴 자기 벤치 자기 1위 구조(Expedition-33) · 정적 장면 11개만 평가 · 코드 ★1 = 외부 재현 0.
 - 🆕 [[EmbodiedExploreGym]] (업보트 84 · ★15 · [[NJU-LINK]]) — 체화 탐색 307과제로 MLLM 12종 평가 · **갈림 축은 MST(기억·상태추적)**: Gemini 63.46 vs Claude-Opus-5.5 40.38 · GPT-6-Sol 28.85 · DeepSeek-V4.1-Flash 11.54(종합 점수가 비슷해도 1.5~5배 격차) · 지는 행 — SARE Gemini 56.52 < GPT-6.1-Sol 58.70 — [[복합지표-분해]] **모델 간 축 갈림** 사례.
+
+## 2026-12-03 배치 (12-03 자동수집 9 중 slam-3dgs 1 — 볼트 재분류 8건: ai-news 1 · local-llm 3 · video-saas 4)
+- 🆕 **[[Quartet4D]]** (업보트 49 · ★9 코드 0 · [[KAIST]]) — "좌표계를 질문에 맞춰라": 월드 좌표 궤적은 이득 제한적(SFT 44.6 → 48.5), **질문 정렬 상대 궤적은 59.6**(+11) — 같은 움직임을 관점만 바꿔 표현해도 이득이 3배 · Zero Geometry로 44.1 복귀(궤적 실사용 통제 증명) · DSI-G 51.9 > GPT-5.6-Sol 42.2 · 🔴 VLM4D는 프론티어 79.3에 13.4점 뒤짐 · 🔴 코드 0(논문 당일 레포 — [[선언된-구현체-공백]] 당일형) — SLAM 출력을 MLLM에 먹이기 전 "질문 정렬 좌표 변환" 계층이 끼는 구조의 첫 정량 근거.

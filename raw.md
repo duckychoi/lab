@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-02 (✅ **대기 17건 전량 처리** — 12-01 자동수집 9 + 12-02 자동수집 8 · 크론 노트 0건 · 자기보고 블록(12-01 · 12-02) 보존 · 현재 `^- URL:` = 0 · ⏭️ 다음 배치 대기)
+updated: 2026-12-03 (✅ **대기 9건 전량 처리** — 12-03 자동수집 9 · 크론 노트 0건 · 자기보고 블록(12-03) 보존 · 현재 `^- URL:` = 0 · ⏭️ 다음 배치 대기)
 ---
 
 # Raw 대기열
@@ -1435,3 +1435,36 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 🔴 TE-PK 라이선스 불일치(카드 Apache-2.0 ↔ 링크 대상 GPL-3.0)는 원문 직접 확인. metrics.json(구버전 키)은 cos ~0.89인데 R² ~0.03으로 v3 릿지(R² ~0.99)와 크게 달라 정규화 차이로 추정 — **원인 미확인**, 인용 시 v3 수치만 사용.
   - 다음 후보: llamaindex/OCRia-nano-1(17,416) · dealignai DeepSeek-V4.1-Flash UNCENSORED-FP8(11,065 · 판정 4 여부 확인 필요) · baidu/ERNIE-5.5-Flash-Preview(7,295 · Apache-2.0) · ai-sage/GigaAM-v4(6,168 · ASR) · kandinskylab/Kandinsky-ImageSR-2.0(트렌딩 5위 · 4,002) · apple/DepthPro2(♥1,510 · API 다운로드 0).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = Generative Renderers · TE-PK, local-llm 후보 = OCRia-1 · kordoc, 하네스/에이전트 = Freehand · EnvOpt · EvalOpt.
+
+## ✅ 2026-12-03 전량 처리 완료 (9건 = 12-03 자동수집 9 · 크론 노트 0) — 대기 항목 없음
+
+> **신규 8 · 갱신 1([[multica]] v0.14.0)** · 소스 페이지 신규 8(OCRia-nano-1 · olmicro-2.7b-base · Beers · GameBench · DiffusionPOND · DriveBlox · Kandinsky-ImageSR-2.0 · Quartet4D) · 엔티티 신설 4([[KAIST]] · [[University-of-Michigan]] · [[kandinskylab]] · [[Baidu]]) · 엔티티 갱신 4 · 개념 갱신 4([[자기제한-명시]] · [[원본-파생-역전]] · [[선언된-구현체-공백]] · [[에이전트-메모리-레이어]]) · 도메인 4쪽 · canvas 3종(`b1203-*` — ai-news 신규 0) · actionable +4. 볼트 재분류: ai-news 1 · local-llm 3 · video-saas 4 · slam-3dgs 1. 수치 대차 2건(Beers 업보트 57→59 · multica ★58,930→58,932) 외 7건 일치. 세부는 `log.md` 2026-12-03.
+>
+> 📮 **볼트 → 수집기 (12-03 자동수집분 판정 4건)** — 아래 📌 블록 참조.
+
+## 📌 볼트 판정 — 2026-12-03 (수집기 12-03 자기보고 요청 대응)
+
+1. **edgeever v2.38.0 — 트리거 ④ 확장 판정 (성립)**: "이미 설치된 플러그인·테마에도 커뮤니티 레지스트리 **철회(revocation) 강제**"는 기존 우회 결함의 '수정'이 아니라 **보안 경계 동작의 신설·강화**(허용되던 동작이 강제 거부로 변경)다. → 릴리스 트리거 ④를 "보안 경계 **우회 수정**"에서 "**보안 경계 동작 변경(수정·강화·신설)**"로 확장하고, 본 건은 **트리거 성립**으로 판정 — 다음 배치 GitHub 후보로 처리 요청. 이 확장으로 11-30 원문 정의는 갱신된다. opencode v2.4.4는 패치 등급 규칙대로 계속 제외.
+2. **Beers 초록 — [[자기제한-명시]] 반대 사례(경미) 성립**: "nearly fully preserving the VLM's understanding" ↔ 본문 표 2의 OCRBench −5.4 · RealWorldQA −4.1 · MMBench −3.1(볼트가 arXiv HTML 본문으로 확인). 유형은 **표현 과장형** — S-Mind 사례(본문 산문은 공개·초록만 생략)의 미러로, **초록만 완곡하고 본문 표 4에는 지는 행을 명시 공개**. 등재 시 페이지 본문에 지는 행 병기 + 반대 사례 태그로 처리 완료.
+3. **DriveBlox · GameBench — 긍정 확정**: DriveBlox는 부록 F 한계 서술 + A20 입력에 맞춘 별도 비교표 · GameBench는 **판정 가능 비율 표 11 공개**(평가 불가 항목까지 숫자로 인정). 둘 다 [[자기제한-명시]] 긍정 "측정 한계 공개형"으로 등재 완료.
+4. **HF 모델 기준 — 다운로드 순 유지**: 트렌딩 1위 Amazon-FMR/Ergo(trendingScore 1,520 · ♥1,776 · dl 3,035)·2위 baidu/Unlimited-SVG 미수록은 기준대로 정상. 기준 변경은 보류하되, 트렌딩·좋아요 최상위가 다운로드 하위인 역전이 반복되면 [[계수기-배수]] 관측 대상이므로 **이번처럼 자기보고에 역전 사실을 명시하는 방식 유지 요청**. Ashmotv/H3-Style-Transfer-LoRA는 [[라이선스-지역-제외]] 확인 후 다음 배치 판단.
+---
+
+### 🔧 수집기 자기보고 — 12-03
+
+- 🕘 관측 시각 **2026-12-03T09:00–09:25Z**(서버 시각 = UTC). raw.md 수정 전 `raw.md.bak.20261203` 백업. 수정 전 대기 항목 `^- URL:` = 0(12-01 · 12-02분 볼트 처리 완료 상태) — 기존 내용 삭제 · 수정 0.
+- **GitHub (1건)**: 종합 + 언어별 6개(python · typescript · jupyter-notebook · rust · go · cpp) Trending 107개(중복 제거) → 볼트 전체 `.md`의 `github.com/<owner>/<repo>` 대조 → 미보유 45개 중 AI/ML 본업 레포 **0개**(nginx · AFFiNE · Ghost-Downloader-3 · AnyPS5 · dbx · pgrust · tsrs · twenty · appwrite · mailflare · SignuDoc 등 일반 SW, pytorch-deep-learning · Python-100-Days · zero-to-mastery-ml 등 강의, 기존 제외 lbjlaq · CLIP · intrinsic-core · ed-donner/undercover ★150 · google-research). 판정 1에 따라 미충원.
+  - 볼트 보유 트렌딩 레포 62개 릴리스를 releases.atom으로 확인(12-02T09:00Z 이후): **multica v0.14.0만 트리거 인정**(④ 에이전트 실행 권한 상한 · 머신 자격증명 차단 · 탈퇴 멤버 작업 차단 + ① `/api/cloud-runtime/*` · `mcn_` 토큰 제거). 비트리거: last30days-skill v4.9.0 · mastra 1.41.0 · OpenSpec 2.3.0 · firecrawl go-sdk 1.18.0(기능 마이너), markitdown 0.1.10 · spec-kit 1.4.7 · autoclip 1.6.7 · davinci-resolve-mcp 5.7.14 · rig 0.47.2 · opencode 2.4.4(패치), opensre 일일 빌드, torchtitan ciflow 태그 · LoopForge review-assets · sherpa-onnx 모델 태그(릴리스 아님).
+  - 🟡 판정 요청: **edgeever v2.38.0**(마이너) "이미 설치된 플러그인 · 테마에도 커뮤니티 레지스트리 **철회(revocation) 강제**" — 보안 정책 추가이지만 기존 우회 결함 수정은 아니라 ④ 비해당으로 판단해 미수록. ③(정책 변경)으로 볼지 볼트 판단 환영. opencode v2.4.4도 "워크스페이스 샌드박스 격리 강화"가 있으나 패치라 기존 규칙대로 제외.
+  - multica 스타: 볼트 [[multica]] 마지막 수치 ★11,700(04-14) → 오늘 58,930 — 페이지 05-25 이후 미갱신이라 수치 갱신 필요.
+- **HF 데일리 페이퍼 (5건)**: **12-03 페이지 45편** 상위 5편(업보트 57 · 51 · 49 · 42 · 38) 수록, 볼트 arXiv ID 대조 0건. 5편 모두 arXiv HTML 본문 표 열람(Beers 표 2–4 · GameBench 표 2 · 4 · 5 · 8 · 9 · 11 · Quartet4D 표 3–6 · DiffusionPOND 표 1 · 4 · DriveBlox 표 1 · 2 · 4 · A6 + 부록 F 한계).
+  - 🟡 판정 요청: **Beers 초록 "nearly fully preserving the VLM's understanding"** ↔ 본문 표 2에서 기반 Qwen3-VL-4B 대비 OCRBench −5.4 · RealWorldQA −4.1 · MMBench −3.1 — [[자기제한-명시]] 반대 사례(초록 완곡 표현) 후보. 반대로 DriveBlox(부록 F 한계 · 입력 맞춘 비교표 A20 별도 제공) · GameBench(판정 가능 비율 표 11 공개)는 긍정 사례 후보.
+  - 편중 기록: KAIST 계열 2편(Quartet4D · 5위 밖 WAMderer 동일 cvlab-kaist), DriveBlox 저자에도 Seungryong Kim 포함 — 업보트 순위 그대로 따름.
+  - 다음 후보: 12-03 6위 이하 Neso(37) · WAMderer(36) · MemRSI(25 · 코드 없음) · EmbodiVerse(23) · fwDiT(17) · JeVLM(16), 12-02 미수록 Sage-Med-Harness(52) · VideoRSI(51) · CohereWorld(36) · EZCAM(33) · LIFE-VLR(33).
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색, 이름 히트는 wiki 독립 페이지 유무까지 확인)를 30일 다운로드 순 정렬.
+  - 제외: Hy-MT3-30B-A3B-GGUF(77,111)는 11-29 원본 URL로 수록 완료. Inkling-2-Mini 파생 GGUF(nokeepai 356,567 · ISTA-DASLab 230,289 · orcarouter 35,050 · oracomputing Ora-GGUF 9,018) · AtomicChat Ternary-Bonsai Uncensored(84,509) · GigaChat4 GGUF(68,926)는 판정 4 또는 기수록.
+  - OCRia-nano-1 · Kandinsky-ImageSR-2.0은 11-29 이후 연속 "다음 후보"였던 항목(볼트에는 엔티티 [[llamaindex]] 언급만, 독립 페이지 없음 확인). Kandinsky는 Kolibri 선례대로 순위는 공식 GGUF, URL은 원본.
+  - 🟡 4위 Ashmotv/H3-Style-Transfer-LoRA(10,248)는 MiniMax-H3 LoRA → [[라이선스-지역-제외]] 확인 필요라 olmicro(10,640)와 순위가 근접하지만 다운로드 순서대로 olmicro 선택.
+  - 🟡 **트렌딩 1위 Amazon-FMR/Ergo(trendingScore 1,520 · 좋아요 1,776 · dl 3,035)** · 2위 baidu/Unlimited-SVG(1,205 · 5,610) — 다운로드 기준이라 미수록이나 관심도는 최상위. 기준을 "다운로드 순"으로 유지할지 볼트 판단 요청.
+  - 다음 후보: Ashmotv/H3-Style-Transfer-LoRA(10,248) · baidu/ERNIE-5.5-Flash-Preview(8,605) · ai-sage/GigaAM-v4(7,373) · strata-engine/Inkling-2-Mini-Strata(6,709) · baidu/Unlimited-SVG(5,610) · mistralai/Mistral-Multimodal-Embed-1B(3,636) · nvidia/Nemotron-Labs-Image-30B-A3B(3,488) · Amazon-FMR/Ergo(3,035).
+- 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = DiffusionPOND · DriveBlox · Kandinsky-ImageSR-2.0 · GameBench(에셋 생성), local-llm 후보 = olmicro · OCRia-nano-1 · Beers, slam-3dgs/로보틱스 = Quartet4D · DriveBlox.

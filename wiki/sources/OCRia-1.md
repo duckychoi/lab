@@ -4,12 +4,14 @@ type: source
 domain: local-llm
 tags: [local-llm, ocr, document-parsing, vlm, rag, hf-model]
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 sources: [https://huggingface.co/llamaindex/OCRia-1]
 reliability: medium
 ---
 
 **다운로드**: 30일 **43,218**(볼트 12-02 실측 = 수집기 일치) · 좋아요 291 · 라이선스 other(`ocria-1-license` — OpenRAIL-M 수정판) · base_model Qwen/Qwen3.5-4B · 생성 2026-11-13 · 수정 11-25 · GGUF 별도 저장소 llamaindex/OCRia-1-GGUF · 기술 보고서 arXiv 2611.00092
+
+**파생 (12-03 추가)**: **[[OCRia-nano-1]]**(8.1M · CPU 전용 · dl30 20,043) — 본 모델에서 **증류한 1/500 크기** 파이프라인(교사 GPU 차트 77.4 ↔ 파생 차트 3.1). $2M 게이트·경쟁 서비스 조항도 승계. → 파생 축의 정확한 판독: "양자화 재포장"이 아니라 **교사-학생 증류**(판정 5 방법론 실질 변경 계열).
 
 ## 핵심 인사이트
 > [!insight] 레이아웃 검출기 · OCR 엔진 · PDF 텍스트 레이어 없이 "이미지만" 읽어 문서 파싱 4B 최상위권 — 단 기업 상용은 $2M 매출 게이트가 있다

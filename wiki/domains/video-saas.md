@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-01
+updated: 2026-12-03
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md]
 ---
 
@@ -718,3 +718,10 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 - 🆕 [[MAGI-2-preview-NVFP4]] (dl30 96,204 · ♥70 · 제공자 [[colinb83]] · 원본 [[sand-ai]]) — 114B(활성 6B) AV 생성 MoE NVFP4 양자화 217.4→61.2GB · RTX PRO 6000 96GB 1장 · **오차 자기신고**(가중치 8.13–8.39% · MoE 출력 6.2–10.9%) · 품질 미측정 명시 — 판정 5 3번째 사례 · 🔴 원본 [[MAGI-2-preview]] API dl=0 12-01·12-02 양일 재확인(♥510 · 트렌딩 13위와 모순 — [[계수기-배수]] 이상 후보 · 결론 보류).
 - 🆕 [[Generative-Renderers]] (업보트 94 · 큐레이션 저장소 ★62 · 저자 42명 · [[CUHK]]) — "Video Models as Generative Renderers"(arXiv 2612.02428): 비디오 생성의 **'내용 발명' → '명세 충실 렌더링'** 이동을 정리한 서베이.
 - 🆕 [[TE-PK-Minimax-H3]] (dl30 17,961 · ♥218 · 트렌딩 56위 · [[Alissonerdx]]) — MiniMax-H3의 Qwen3-VL-32B 텍스트 인코더를 소형 모델로 대체하는 Plato's Key 투영 어댑터(pk_ridge/pk_lora) · v3 릿지 Qwen R² 0.984–0.992(임베딩 근사도 · 품질 지표 없음) · 🔴 카드 apache-2.0 ↔ GitHub GPL-3.0 불일치 · 🔴 **[[라이선스-지역-제외]] 11번째 — LICENSE 복사 없는 의존성 기반 승계 신유형** → 국내 보류.
+
+## 2026-12-03 배치 (12-03 자동수집 9 중 video-saas 4 — 볼트 재분류 5건: ai-news 1 · local-llm 3 · slam-3dgs 1)
+🎯 **축**: **생성기를 감싸는 계층** — 튜닝 계층([[DiffusionPOND]] 분포 매칭 RL) · 제어 계층([[DriveBlox]] 코드형 세계) · 후처리 계층([[Kandinsky-ImageSR-2.0]] 초해상도) — 모델 밖 계층이 실사용 경로를 만드는 12-02 축의 연장.
+- 🆕 [[DiffusionPOND]] (업보트 42 · ★16 · [[Tencent]] Games) — few-step 확산 생성기를 **증류 후 재강화 없이** 직접 보상 정렬(양/음 롤아웃 분포 매칭 — 교사·보상 그래디언트·우도 불필요) · SD3.5-M-Turbo 7개 지표 중 6개 1위 · Wan2.1-1.3B VBench 84.25 · GPU 764시간(경쟁법 3.5배 절감) · 14B 확장 +20.1% · MiniMax-H3 33B 오디오+비디오 NFE 6("competitive" 한정) · 🔴 지는 행: GenEval 0.767 · Aesthetic 5.608.
+- 🆕 [[DriveBlox]] (업보트 38 · ★12 코드 0 · [[University of Michigan]]) — 기성 인식 모델 4종을 도구로 쓰는 코딩 에이전트가 단일 영상 → **블록 프로그램(코드형 세계)** → 정적 세계+자차 궤적까지 조건화하는 주행 영상 생성 · R@0.5 84.9 · 자차 ATE 4.50m · **인스턴스 단위 KV 캐시**(재등장 차량 정체성 보존 — VACE 이식 ReID 38.5→53.8%) · 반사실(스핀아웃) R@0.5 98.1 · 🔴 지는 행: FVD 236.7 · FID 25.43 · 헤딩 1.91° · 🔴 입력 불균형(첫 프레임) → 입력 맞춘 재비교표 A20 별도([[자기제한-명시]] 긍정) · 논문 CC BY-NC-ND.
+- 🆕 [[Kandinsky-ImageSR-2.0]] (원본 dl30 5,452 / 공식 GGUF 17,183 · ♥573 · 트렌딩 5위 · [[kandinskylab]]) — 4B DiT ×1/×2/×4 초해상도 · **×4 4.04s · 피크 9.35GiB**(H100 · 컴파일+FA3) · 8192² 19.56s · creativity 0–8 조절 · MIT · 🔴 **화질 벤치 0건**("×1 화질 개선" 근거 없음 — 자체 A/B 필요) · 공식 GGUF 3.15배 = 재포장 사례 최소 배수([[원본-파생-역전]] — 벤더가 직접 재포장 축을 닫는 형태).
+- 🆕 [[GameBench]] (업보트 51 · ★1,569 · [[Peking-University]]) — 게임 제작 전 공정(화이트박스 구축 → 에셋 생성 → 플레이테스트 개선) 단계별 벤치 · **Claude Code(Opus-5.5) 전 단계 1위**(참조 일관성 46.43 · Zcode/GLM-5.3 4.17) · 참조 이미지 일치가 병목(3D 장면 일치 World Labs 63.89 vs 코드 생성 13.89) · 판정 가능 비율 표 공개([[자기제한-명시]] 긍정) — 명세→생성물 정합성 축의 정량 근거.

@@ -4,7 +4,7 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-01
+updated: 2026-12-03
 sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md]
 ---
 
@@ -972,3 +972,9 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 - 🆕 [[Inkling-2-Mini-3D-Coder]] (dl30 41,088 · ♥131 · [[ccore]]) — Three.js 3D 장르 특화 base 교체 rank-16 LoRA(base = thinkingmachines/Inkling-2-Mini) · 토큰 −34.7% · **64K 컷오프 도달 12/70 → 0/70** · 🔴 배포 체크포인트(epoch 5 · 56/70)가 최적(epoch 4 · 59/70)이 아님을 스스로 공개 · 판정 5 — "합성 데이터 → 소형 특화" 레시피의 **base 이식성** 관측(볼트 선행 기록 없음).
 - 🆕 [[kordoc]] (★3,206 · MIT · TypeScript · v4.25.39) — HWP 3.x/5.x·HWPX·PDF·오피스·스캔 → Markdown + **역방향 HWPX 공문서 생성** · MCP 22도구 · 자기측정 검증 표: HWPX 표 10,344개 100% · PDF 글자 99.887% · PDF 표 98.24% · 🔴 **지는 행 — 스캔 OCR 표 33/65(51%) · HWP→HWPX 속성 69/232** · [[자기제한-명시]] 긍정(docs/benchmarks.md 135KB에 버전별 하락 원인 기록).
 - 🆕 [[OCRia-1]] (dl30 43,218 · ♥291 · [[llamaindex]]) — Qwen3.5-4B 기반 문서 파싱 VLM · ParseBench 2 85.24(**오픈 가중치 1위** · 전체 61개 중 7위) · olmOCR-bench 표+수식 90.5 · 이미지 토큰 1,240→2,451로 +2.4점 · 🔴 BF16 서빙이 stock vLLM 대비 약 9배 느림 — **GGUF 저장소 경로 권장** · 🔴 Attachment A **$2M 매출·투자 게이트**(지역 제외 없음 — [[라이선스-지역-제외]] 이웃 사례).
+
+## 2026-12-03 배치 (12-03 자동수집 9 중 local-llm 3 — 볼트 재분류 8건: ai-news 1 · video-saas 4 · slam-3dgs 1)
+🎯 **축**: **작아지는 세 방향** — 크기(4B→8.1M 증류 · 4.5B 통합) · 아키텍처(선형 어텐션 하이브리드) · 하드웨어(GPU→CPU/WASM).
+- 🆕 **[[OCRia-nano-1]]** (dl30 20,043 · ♥436 · [[llamaindex]]) — 4B [[OCRia-1]]를 **1/500(8.1M)으로 증류**한 CPU 문서 파서(줄검출 0.08M + 라우터 0.04M + CTC 인식기 4종(한국어 CJK 포함) + LayoutNet 4.27M) · ONNX로 CLI/Python/Node/**WASM 브라우저** · 모델 60–75MB · 16 vCPU 27.8쪽/초 · ParseBench-2 59.2(교사 87.0의 68% — 카드가 스스로 표기) · 🔴 차트 3.1(기능 포기) · 🔴 라이선스: $2M 게이트 + **LlamaParse/LlamaCloud 경쟁 파싱은 규모 무관 상용**(LICENSE 원문 확인 — "not open-source software" 자인).
+- 🆕 **[[olmicro-2.7b-base]]** (dl30 10,640 · ♥47 · [[Allen Institute for AI (AI2)|AI2]]) — Gated DeltaNet:어텐션 **4:1 하이브리드** · 위치 인코딩 없음 · 64K · 토큰/파라미터 2,000(친칠라 100배) · **데이터·코드·중간 체크포인트 638·옵티마이저 상태 전량 공개** · 클러스터 평균 56.6(더 작은 Qwen3 1.7B 58.2에 짐 — 논문 자인: 독해 강/수학·코드 약) — 실배포용이 아니라 **학습 동역학 연구 기반**.
+- 🆕 **[[Beers]]** (업보트 59 · ★21 · [[Baidu]]/ernie-research) — Qwen3-VL-4B 백본 재사용 + 0.5B 픽셀 헤드로 이해·생성·편집 통합(독립 확산 백본·VAE 없음) · 생성은 UMM 동급 최고(48.58) · 🔴 편집은 열위(ImgEdit 3.66 < UniSpace 4.28) · 🔴 초록 "nearly fully preserving" ↔ OCRBench −5.4([[자기제한-명시]] 반대 8번째).

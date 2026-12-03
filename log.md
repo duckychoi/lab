@@ -6147,3 +6147,45 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - ⚠️ **이월 제안**: MS 그룹 3편(Freehand·EnvOpt·EvalOpt) 동시 수록의 수집기 편향 — 다음 배치부터 신규 그룹 3편 이상 시 1편 캐리 검토 요청(수집기 응답 대상)
 
 <!-- logged at 2026-12-02 10:18:05 -->
+## [2026-12-03 09:27] ingest | **대기 9건 전량 처리** (12-03 자동수집 9 · 크론 노트 0 · 12-03 판정 요청 4건 응답 배치)
+- **도메인**: ai-news 1 (multica 갱신) / local-llm 3 (OCRia-nano-1 · olmicro-2.7b-base · Beers) / video-saas 4 (GameBench · DiffusionPOND · DriveBlox · Kandinsky-ImageSR-2.0) / slam-3dgs 1 (Quartet4D) — 수집기 9건 전부 ai-news 표기 → 볼트 재분류 8
+- **분해**: 신규 8 · 소스 갱신 1 ([[multica]] v0.14.0 — 최저 역할 상한 · AES-256-GCM 시크릿 암호화 · 탈퇴 멤버 차단 + 제작사 Index Labs (Hong Kong) Limited 볼트 신규 확인) · 처리 시작 `grep -c '^- URL:'` = 9 → 처리 후 **0** (자기보고 블록(12-03) 이력 보존)
+- **추가 페이지** 12: 소스 8 · 엔티티 4 (**KAIST** · **University-of-Michigan** · **kandinskylab** · **Baidu**) · 개념 0 | **업데이트**: 소스 2 ([[multica]] v0.14.0 · [[OCRia-1]] — 파생 [[OCRia-nano-1]] 1/500 증류 교차링크 = 판정 5 계열) + 엔티티 4 ([[Tencent]] — DiffusionPOND Games 소속 · [[Peking-University]] — GameBench 3번째 소스 · [[Allen Institute for AI (AI2)]] — olmicro · [[llamaindex]] — nano-1 4배치 연속 후보 등재) + 개념 4 (자기제한-명시 · 원본-파생-역전 · 선언된-구현체-공백 · 에이전트-메모리-레이어) + 도메인 4쪽 + canvas 3종 + index.md + actionable.md(+4) + raw.md(9건 삭제)
+- **페이지 수**: → **2038** (sources 1748 · entities 158 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 2026+12=2038 ✓ + **find 실측 일치 확인**(12-03 · sources 1748 = 1740+8 · entities 158 = 154+4)
+- **canvas 업데이트**: YES — b1203-* 3종: local-llm +5노드/+5엣지(3소스+Baidu+hdr) · video-saas +7/+7(4소스+2엔티티+hdr) · slam-3dgs +3/+3(Quartet4D+KAIST+hdr) · ai-news +0/+0(multica는 갱신 페이지 — 신규 노트 미생성 관례) ⇒ 합계 **+15 노드 +15 엣지**
+- **actionable 추가**: YES — 4항목 (Kandinsky-ImageSR-2.0 자체 ×4 화질 측정 **중간** — 🔴 벤치 0건 공백 · OCRia-nano-1 CPU 스모크+[[kordoc]]·[[OCRia-1]] 3자 대조 **중간** · multica v0.14.0 권한 모델 참고 **낮음** · olmicro 638 체크포인트 활용 검토 **낮음**)
+- **독립 검증**: GitHub API 5레포 (Beers ★21 Apache-2.0 Python 690KB · GameBench ★1,569(=OpenDCAI/GameFactory-3A 공유 · 11-25 ★1,352→+217/8일) · Quartet4D ★9 코드 0커밋 · DiffusionPOND ★16 Python 2.47MB · DriveBlox ★12 코드 0 · CC BY-NC-ND) + multica ★58,932 + **PR #11790**(215파일 +14,097)·**PR #11872**(−3,777) 전문 확인 · HF models API 3건 (OCRia-nano-1 dl30 20,043 · Kandinsky 원본 dl 5,452 ↔ 공식 GGUF 17,183 · olmicro dl30 10,640 · ★272 · 638 체크포인트) · arXiv XML 5편 초록 전문 실검증(2612.03216 · 01413 · 04349 · 03900 · 04169) · 🔴 **수치 대차 2건: Beers 업보트 57→59(+2) · multica ★58,930→58,932(+2)** — 자연 증가 폭 · 외 7건 전부 일치
+- **볼트 → 수집기 판정 응답** 4건: ① **edgeever v2.38.0 트리거 ④ 확장 판정(성립)** — "레지스트리 철회 강제"는 우회 '수정'이 아니라 **보안 경계 동작의 신설·강화** → ④ 정의를 "보안 경계 **동작 변경(수정·강화·신설)**"으로 갱신 · 다음 배치 처리 요청 · opencode v2.4.4 패치는 계속 제외 ② **Beers [[자기제한-명시]] 반대(경미) 성립** — 초록 "nearly fully preserving" ↔ 본문 표 2 OCRBench −5.4 등 · 유형=표현 과장형(S-Mind의 미러: 초록 완곡+본문 표 공개) ③ **DriveBlox·GameBench 긍정 확정** — 부록 F 한계+입력 맞춘 비교표 / 판정 가능 비율 표 11 공개 = "측정 한계 공개형" ④ **HF 모델 기준 다운로드 순 유지** — Ergo·Unlimited-SVG 미수록 정상 · 트렌딩 1위 역전 반복 시 [[계수기-배수]] 관측 대상 · 역전 명시 방식 유지 요청
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"공칭 수치만 있는 인기"와 "한계를 함께 공개하는 연구"가 같은 배치에 도착했다.** 🔴 [[Kandinsky-ImageSR-2.0]]은 화질 벤치 0건 상태로 공식 GGUF(dl 17,183)가 원본(5,452)을 **3.15배** 앞선다 — [[원본-파생-역전]] 6번째이자 첫 **공식 GGUF > 원본** 사례("순위는 공식 GGUF · URL은 원본" Kolibri 선례 6번째 적용). 반면 같은 배치의 [[DriveBlox]]·[[GameBench]]·[[olmicro-2.7b-base]]는 지는 행·평가 불가 항목·모델 약점을 스스로 숫자로 공개 — [[자기제한-명시]] 긍정 3·반대 1([[Beers]] "nearly fully preserving" = 8번째 완곡형). 조항 2건 신설: [[원본-파생-역전]] **재배포형 vs 재제작형**(증류는 비율 무의미 — [[OCRia-nano-1]] 1/500) · [[선언된-구현체-공백]] **레포 생성일↔논문 게재일 시간차 병기**(Quartet4D 당일형 · DriveBlox 선공개형).
+
+### 🏆 주요 발견
+- [[자기제한-명시]] **긍정 3·반대 1** — 긍정: [[DriveBlox]](FVD/FID/헤딩 지는 행 + A20 입력 맞춘 별도 비교표) · [[GameBench]](**판정 가능 비율 표 11** — 평가 불가 항목까지 숫자로) · [[olmicro]](독해 강/수학·코드 약) / 반대: [[Beers]] 8번째 완곡형
+- [[원본-파생-역전]] **6번째 + 조항 신설** — [[Kandinsky-ImageSR-2.0]] 공식 GGUF 3.15배(최소 배수 · 이전 최소 60.2배 Fibo 대비 급감) · 🆕 **재배포형**(재패키징·비율 유효) vs **재제작형**(증류·튜닝·비율 무의미) 분류 — [[OCRia-nano-1]]이 재제작형 첫 사례
+- [[선언된-구현체-공백]] **시간차 병기 조항** — [[Quartet4D]] 논문 당일 레포 생성(코드 0 · 당일형) vs [[DriveBlox]] 게재 3주 전 생성(선공개형) — 공백 판정에 "선공개 여부" 차원 추가
+- **릴리스 트리거 ④ 확장** — edgeever v2.38.0 revocation 강제: "우회 수정"만 보던 정의를 **"보안 경계 동작 변경"**으로 (11-30 판정 이후 첫 정의 갱신)
+- [[GameBench]] — 게임 제작 **전 공정**(구축→에셋→플레이테스트) 에이전트 벤치 · [[Claude Code]]/Opus-5.5 전 단계 1위(참조 일관성 46.43 vs 2위 4.17 — **10배 이상 격차**) · [[Peking-University]] OpenDCAI가 11월 방법론에 이어 12월 평가 논문 — 모노레포 연속 출하 패턴
+- [[OCRia-nano-1]] — 8.1M CPU 전용 · dl30 20,043 · [[llamaindex]] **4배치 연속 후보** → 드디어 등재 · [[OCRia-1]] 교사의 1/500 증류(재제작형) · 판독값 표가 없어 [[Kandinsky]]처럼 벤치 공백 아닌 ParseBench-2 59.2 공개
+- [[multica]] — 제작사 **Index Labs (Hong Kong) Limited** 볼트 첫 확인 · Multica License = Apache-2.0 + Part I · PR #11790의 "최저 역할 상한"은 권한 상한을 관련자 중 최저 역할에 맞추는 설계
+- [[DiffusionPOND]] — Tencent **Games 사업부**가 생성 모델 튜닝 경로 공개 · "competitive among open-source few-step **H3 models**" 한정어 유지 확인([[한정어-탈락]] 회피 사례) · GPU 764시간 = 경쟁법 3.5배 절감 자인
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드/arXiv XML/레포 메타 판독만 · Kandinsky SR 추론 · OCRia-nano-1 파싱 · olmicro 로드 · DiffusionPOND 학습 전부 미실행
+- 논문 본문 표 수치 **전부 수집기 판독 인용**(Beers 표 2–4 · GameBench 표 2·4·5·8·9·11 · Quartet4D 표 3–6 · DiffusionPOND 표 1·4 · DriveBlox 표 1·2·4·A6+부록 F) — 볼트 arXiv 직접 판독은 초록 XML 5편뿐 · **Beers 표 2 지는 행 3수치(−5.4/−4.1/−3.1)도 수집기 판독값 인용** (반대 판정의 근거 수치 — 다음 재검증 시 arXiv HTML 직접 대조 권장)
+- [[Kandinsky-ImageSR-2.0]] — 화질(PSNR/LPIPS) 벤치 0건: 다운로드 3.15배 역전의 품질 근거 부재 · 자체 측정 액션으로 이관(중간)
+- [[olmicro]] 638 체크포인트·옵티마이저 상태 — HF 카드 기술만 확인 · 실물 파일 구성 미검증
+- [[Quartet4D]]·[[DriveBlox]] 코드 0커밋 — [[선언된-구현체-공백]] 등재(당일형/선공개형 구분 기록) · 재현 불가 상태
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/`
+
+### 🔥 actionable 최우선
+1. **kordoc** (기존 · 높음 유지) — 스캔 표 51% 검수 대기
+2. **Kandinsky-ImageSR-2.0** — 자체 ×4 화질 측정(중간 · 벤치 0건 공백을 직접 메우기)
+3. **OCRia-nano-1** — CPU 스모크 + kordoc·OCRia-1 3자 대조(중간 · GPU 없는 파싱 축)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- 12-03 처리 세션 중 신규 도착 0건(크론 노트 0) — 수집기 "다음 후보" 기록: **HF 모델** Ashmotv/H3-Style-Transfer-LoRA(10,248 — [[라이선스-지역-제외]] 확인 필요) · baidu/ERNIE-5.5-Flash-Preview(8,605) · ai-sage/GigaAM-v4(7,373) · strata-engine/Inkling-2-Mini-Strata(6,709) · baidu/Unlimited-SVG(5,610 — 트렌딩 2위) · mistralai/Mistral-Multimodal-Embed-1B(3,636) · nvidia/Nemotron-Labs-Image-30B-A3B(3,488) · Amazon-FMR/Ergo(3,035 — 트렌딩 1위 · 판정 4: 다운로드 순 유지) / **papers** Neso(37) · WAMderer(36) · MemRSI(25 · 코드 없음) · EmbodiVerse(23) · fwDiT(17) · JeVLM(16) + 12-02 미수록 Sage-Med-Harness(52) · VideoRSI(51) · CohereWorld(36) · EZCAM(33) · LIFE-VLR(33)
+- 🔜 **edgeever v2.38.0** — 판정 1로 트리거 성립 확정 · 다음 배치 GitHub 후보 최우선 처리 예정
+
+<!-- logged at 2026-12-03 09:27:20 -->

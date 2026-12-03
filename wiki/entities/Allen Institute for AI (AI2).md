@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, research-lab, open-source, allenai]
 created: 2026-07-02
-updated: 2026-07-02
-sources: [olmocr.md]
+updated: 2026-12-03
+sources: [olmocr.md, olmicro-2.7b-base.md]
 reliability: high
 ---
 
@@ -16,6 +16,9 @@ reliability: high
 
 ## 관련 소스
 - [[olmocr]] — 문서→클린 텍스트/마크다운 OCR 툴킷 (Apache 2.0)
+
+## 🔄 2026-12-03
+- 🆕 **[[olmicro-2.7b-base]]** 등재 — Gated DeltaNet:어텐션 4:1 하이브리드 2.7B 베이스(275M–2.7B 5종 스위트) · Apache-2.0 · **데이터(Dolma 3)·코드·중간 체크포인트 638개·옵티마이저 상태 전량 공개** — "모델"이 아니라 "학습 동역학 연구 기반"을 공개하는 Ai2 노선의 연장. dl30 10,640 · GitHub ★272. 약점 자인(독해 강/수학·코드 약 — [[자기제한-명시]] 긍정).
 
 ## 관련 페이지
 - [[MinerU]]
