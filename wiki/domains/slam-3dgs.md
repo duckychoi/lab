@@ -4,8 +4,8 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-12-03
-sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md]
+updated: 2026-12-05
+sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md]
 ---
 
 # 로봇 SLAM / 3DGS / 카메라 누적 인사이트
@@ -648,3 +648,6 @@ _소스 ingest 시 자동 누적_
 
 ## 2026-12-03 배치 (12-03 자동수집 9 중 slam-3dgs 1 — 볼트 재분류 8건: ai-news 1 · local-llm 3 · video-saas 4)
 - 🆕 **[[Quartet4D]]** (업보트 49 · ★9 코드 0 · [[KAIST]]) — "좌표계를 질문에 맞춰라": 월드 좌표 궤적은 이득 제한적(SFT 44.6 → 48.5), **질문 정렬 상대 궤적은 59.6**(+11) — 같은 움직임을 관점만 바꿔 표현해도 이득이 3배 · Zero Geometry로 44.1 복귀(궤적 실사용 통제 증명) · DSI-G 51.9 > GPT-5.6-Sol 42.2 · 🔴 VLM4D는 프론티어 79.3에 13.4점 뒤짐 · 🔴 코드 0(논문 당일 레포 — [[선언된-구현체-공백]] 당일형) — SLAM 출력을 MLLM에 먹이기 전 "질문 정렬 좌표 변환" 계층이 끼는 구조의 첫 정량 근거.
+
+## 2026-12-04 배치 (12-04 자동수집 11 중 slam-3dgs 1 — 볼트 재분류 8건: ai-news 3 · video-saas 3 · local-llm 2 · 갱신 2)
+- 🆕 **[[Agentic-Geometric-Perception]]** (arXiv 2612.06322 · 업보트 40 · [[NVIDIA]]) — 코딩 에이전트가 3D 비전 모델 12종(VGGT-Ω · MoGe-3 · CoTracker3 · SAM 3 · FoundationStereo 등)을 **샘플별 프로그램으로 조합**해 12과제 풀이 · 16설정 중 15개 최강 기존법 상회 · DIODE 깊이 Oracle(90.9) 대비 76.6 간극. 🏆 유일 패배(HAMMER 깊이 68.6 < 71.4)를 표 1 **빨간색 명시**([[자기제한-명시]] 긍정) · 샘플당 최대 43분 — 오프라인 라벨링용 · 코드·모델 미공개.

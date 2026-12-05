@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [entity, github, harness, rsi, claim-audit, survey]
 created: 2026-10-16
-updated: 2026-10-16
-sources: [Self-Evolving-Agent-Harness.md]
+updated: 2026-12-05
+sources: [Self-Evolving-Agent-Harness.md, Recurloop.md]
 reliability: medium
 ---
 
@@ -30,3 +30,7 @@ reliability: medium
 
 ## 관련 페이지
 - [[Self-Evolving-Agent-Harness]] · [[하네스-설계-축]] · [[RSI-프레이밍]] · [[관심-검증-역상관]] · [[구조적-영값]] · [[비매칭-비교]] · [[요약자와-판정자-분리]] · [[오류본문-계량]]
+
+## 🔄 2026-12-05 — 🆕 [[Recurloop]] (arXiv 2612.03907 · 업보트 44) — 조직 2번째 소스, 축이 "감사"에서 "아키텍처"로
+- Recurloop Transformer(113M–1.3B · 코드·모델·데이터 공개 명시 ★3) — 층 반복+토큰 간 상태 전달 결합. 동일 FLOP 기준 우위(10과제 평균 55.65 > Qwen3.5-2B 53.60) · 🔴 학습 처리량 표준의 1/7(8.2k vs 57.2k tok/s).
+- 🎯 **10-16의 "감사·루브릭 배포 주체"에서 12-05의 "아키텍처 연구 조직"으로** — 같은 조직이 벤치 문화와 모델 연구를 둘 다 출하. 볼트 등록 기준(기관급)에 첫 재관측이 생긴 엔티티.

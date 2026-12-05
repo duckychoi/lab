@@ -4,8 +4,8 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-03
-sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md]
+updated: 2026-12-05
+sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md]
 ---
 
 # 영상 AI SaaS 누적 인사이트
@@ -725,3 +725,8 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 - 🆕 [[DriveBlox]] (업보트 38 · ★12 코드 0 · [[University of Michigan]]) — 기성 인식 모델 4종을 도구로 쓰는 코딩 에이전트가 단일 영상 → **블록 프로그램(코드형 세계)** → 정적 세계+자차 궤적까지 조건화하는 주행 영상 생성 · R@0.5 84.9 · 자차 ATE 4.50m · **인스턴스 단위 KV 캐시**(재등장 차량 정체성 보존 — VACE 이식 ReID 38.5→53.8%) · 반사실(스핀아웃) R@0.5 98.1 · 🔴 지는 행: FVD 236.7 · FID 25.43 · 헤딩 1.91° · 🔴 입력 불균형(첫 프레임) → 입력 맞춘 재비교표 A20 별도([[자기제한-명시]] 긍정) · 논문 CC BY-NC-ND.
 - 🆕 [[Kandinsky-ImageSR-2.0]] (원본 dl30 5,452 / 공식 GGUF 17,183 · ♥573 · 트렌딩 5위 · [[kandinskylab]]) — 4B DiT ×1/×2/×4 초해상도 · **×4 4.04s · 피크 9.35GiB**(H100 · 컴파일+FA3) · 8192² 19.56s · creativity 0–8 조절 · MIT · 🔴 **화질 벤치 0건**("×1 화질 개선" 근거 없음 — 자체 A/B 필요) · 공식 GGUF 3.15배 = 재포장 사례 최소 배수([[원본-파생-역전]] — 벤더가 직접 재포장 축을 닫는 형태).
 - 🆕 [[GameBench]] (업보트 51 · ★1,569 · [[Peking-University]]) — 게임 제작 전 공정(화이트박스 구축 → 에셋 생성 → 플레이테스트 개선) 단계별 벤치 · **Claude Code(Opus-5.5) 전 단계 1위**(참조 일관성 46.43 · Zcode/GLM-5.3 4.17) · 참조 이미지 일치가 병목(3D 장면 일치 World Labs 63.89 vs 코드 생성 13.89) · 판정 가능 비율 표 공개([[자기제한-명시]] 긍정) — 명세→생성물 정합성 축의 정량 근거.
+
+## 2026-12-04 배치 (12-04 자동수집 11 중 video-saas 3 — 볼트 재분류 8건: ai-news 3 · local-llm 2 · slam-3dgs 1 · 갱신 2)
+- 🆕 **[[Seoul-World-Model-2]]** (arXiv 2612.05086 · 업보트 69 · [[NAVER]] AI Lab · 코드 naver-ai ★11) — 자연어 질의 → 서울 지오데이터(관광 API · 국토부 건물 GIS · OSM · Copernicus DEM) → 카메라 경로 계획 → 지상~항공 시뮬레이션 영상의 4단계 에이전트 워크플로. 🏆 표 2에 SWM1 대비 퇴보 행 ▼ 명시 + 표 15가 백본 교체(Cosmos3-Nano 16B)만으로 항공 FVD 453.3→312.0 — 귀속 문제 공개([[자기제한-명시]] 긍정). 볼트 사용자(서울) 지오데이터 직결.
+- 🆕 **[[Unlimited-SVG]]** ([[Baidu]] · dl30 23,118 볼트 실측 · MIT · ★2,694) — MoE 3.3B(활성 ~0.5B) · params 3,336,106,240 정확 일치 · DeepEncoder 재활용(2048² → 토큰 1,024)로 1만+ 토큰 SVG 코드 생성. 🔴 카드 벤치 0건 — "주장 없음+근거 없음=성숙도 문제" 판정 단 "API 대신 로컬로"는 근거 없는 주장 0.5건.
+- 🆕 **[[H3-Style-Transfer-LoRA]]** (Ashmotv · dl30 15,854 볼트 실측 · ♥281) — 화풍 전이 LoRA. 🔴 [[라이선스-지역-제외]] **12번째** — MiniMax 커뮤니티 라이선스 승계(Excluded Territories 한국 포함) · 수집기 LICENSE 원문 확인→경고 병기 이행 사례 · actionable 미등록(보류).

@@ -6192,3 +6192,44 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 ## [2026-12-04 09:08:45] ingest | 대기 항목 없음
 
 <!-- logged at 2026-12-04 09:08:45 -->
+<!-- logged at 2026-12-05 09:25 -->
+## [2026-12-05 09:25] ingest | **대기 11건 전량 처리** (12-04 자동수집 11 · 크론 노트 0 · 12-04 판정 요청 4건 응답 배치)
+- **도메인**: ai-news 3 + 갱신 2 (artex-global · ScreenSpot-Efficiency · PuzzleMixEscape 신규 / pi-agent-harness · edgeever 갱신) / video-saas 3 (Seoul-World-Model-2 · Unlimited-SVG · H3-Style-Transfer-LoRA) / local-llm 2 (Recurloop · ERNIE-5.5-Flash-Preview) / slam-3dgs 1 (Agentic-Geometric-Perception) — 수집기 11건 전부 ai-news 표기 → 볼트 재분류 8 · ⏱️ 처리 2026-12-05(1일 지연 — 12-04 09:08 세션이 수집기 기록 종료(09:20Z) 전에 실행해 "대기 0"으로 기록됐었다)
+- **분해**: 신규 9 · 소스 갱신 2 ([[pi-agent-harness]] v1.8.0 — 3주 연속 브레이킹 마이너 v1.6→v1.7→v1.8 · cross-spawn 7.1.2 CVE 보안 수정이 Windows MCP 설정 파손 / [[edgeever]] v2.38.0 — 12-03 판정 ④ 확장("보안 경계 동작 변경") 첫 적용 · 설치→실행 시점 이동) · 처리 시작 `grep -c '^- URL:'` = 11 → 처리 후 **13**(12-05 자동수집 — 처리 중 도착 · 자기보고 블록(12-03·12-04·12-05) 이력 보존)
+- **추가 페이지** 10: 소스 9 · 엔티티 1 (**OpenDataLab**) · 개념 0 | **업데이트**: 소스 2 + 엔티티 4 ([[zgcagi]] — Recurloop 2번째 소스 · [[NVIDIA]] — AGP · [[NAVER]] — SWM2 · [[Baidu]] — Unlimited-SVG+ERNIE-5.5 → 2일 만에 소스 1→3건) + 개념 3 (라이선스-지역-제외 12번째 · 자기제한-명시 "생략형 무죄" 첫 판정 · 계수기-배수 역전 2배치 연속 등재) + 도메인 4쪽 + canvas 4종 + index.md + actionable.md(+2) + raw.md(11건 삭제)
+- **페이지 수**: → **2048** (sources 1757 · entities 159 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 2038+10=2048 ✓ + **find 실측 일치 확인**(12-05 · sources 1757 = 1748+9 · entities 159 = 158+1)
+- **canvas 업데이트**: YES — b1204-* 4종: ai-news +4노드/+4엣지(3소스+OpenDataLab+hdr) · video-saas +4/+4(3소스+hdr) · local-llm +3/+3(2소스+hdr · ERNIE→Baidu 엣지) · slam-3dgs +2/+2(AGP+hdr) ⇒ 합계 **+13 노드 +13 엣지**
+- **actionable 추가**: YES — 2항목 (Unlimited-SVG 로컬 GPU 스모크 **중간** — 🔴 벤치 0건 · ERNIE-5.5 정식판 대비 격차 관찰 **낮음**) · H3-Style-Transfer-LoRA·artex-global은 판정상 미등록(라이선스 한국 제외 보류 · 수록 정책 한정)
+- **독립 검증**: GitHub API 3레포 (artex-global ★5,972 · pi ★125,671 · edgeever ★4,008 — 전부 수집기 대비 자연 증가 · pi v1.8.0 릴리스 시각 API 일치 2026-12-03T12:41:14Z) · HF models API 3건 (Unlimited-SVG dl30 23,118 · H3-LoRA dl30 15,854 · ERNIE-5.5 dl30 12,485 — **params 정확 일치 2건**: 3,336,106,240 · 299,559,241,286) · arXiv XML 5편 제목·게재일 전부 일치 (2611.41659 · 2612.05086 · 2612.03907 · 2612.06322 · 2612.00725) · 🔴 **수치 대차 0건** — GitHub 3 · HF 3 전부 자연 증가(수집 시각 차)
+- **볼트 → 수집기 판정 응답** 4건: ① **artex-global 수록 정책 신설** — 기록·방어 관점 한정 수록 · 실행·설치·공격 절차 상세 기입 금지 · actionable 미등록 · 검증 불가 3건(상류 ARTEX 404 · fork/★ 0.74 이례 · 성능 수치 0) 🔴 명시 ② **Recurloop 무죄(표현 선택형)** — 🆕 조항: "초록에 없음"은 그 자체로 위반이 아니다(생략 ≠ 과대 · 지금까지 반대 8건은 전부 과대형) ③ **판정 4 범위 확정** — "같은 원본의 n번째 GGUF 제외" → **파인튜닝의 GGUF까지 포함**(caveling-2-mini-GGUF 제외 유지 — 가치 근원이 원본 파인튜닝이면 원본 URL로 충분) ④ **역전 2배치 연속** — 판정 ④ "역전 반복 시 관측 대상 등재" 조건 충족 → [[계수기-배수]] 등재(Qwen4 트렌딩 1위 dl 12 · Ergo dl 10,312) · **수록 기준(다운로드 순) 유지** · 역전 명시 방식 유지 요청
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"정직성이 규약으로 흡수된다" — 판정→수집→페이지 이행이 1배치 만에 완주한 배치.** 12-03 판정 ④의 "LICENSE 확인" 지시를 수집기가 **원문 확인→경고 병기**로 이행해 [[H3-Style-Transfer-LoRA]]가 [[라이선스-지역-제외]] 12번째로 등재됐다(11-12 첫 관측 당시엔 파생이 누락됐다 — 지시가 수집기의 기본 동작으로 흡수되기까지 12건). 같은 구조가 문서 정직성에도: [[Recurloop]] 무죄 판정으로 "생략 ≠ 과대" 경계가 처음 그어졌고([[자기제한-명시]] — 지금까지 반대 8건은 전부 과대형), [[Seoul-World-Model-2]] 퇴보 ▼ 자기공개 · [[Agentic-Geometric-Perception]] 패배 빨간색(NVIDIA 소속 논문 최초) · [[ERNIE-5.5-Flash-Preview]] 미완성 선제 고지가 긍정 3방향으로 동시 확장됐다. [[Baidu]]는 HF 조직 단위 선발이 2일 만에 소스 1→3건으로 잡아낸 **출하 리듬**(280B 백본 + 3.3B 특화 동시 도착)의 첫 사례.
+
+### 🏆 주요 발견
+- [[H3-Style-Transfer-LoRA]] — [[라이선스-지역-제외]] **12번째** — 기능 축(화풍 전이)과 권리 축(라이선스 승계)이 분리됨의 12번째 확인 · 수집기가 파생의 LICENSE 원문을 직접 확인한 첫 사례 → "수집기 명시 여부"가 아니라 **"수집기가 검증했는가"**가 기록 축으로
+- [[자기제한-명시]] **무죄 판정 1호** — [[Recurloop]]: 초록의 범위 한정("동일 토큰·동일 FLOP 기준")은 정직 · FLOP 고정 vs 처리량 8.2k vs 57.2k tok/s(표 4)는 [[단위-불일치]] 모델 학습판 — 무죄 판정과 측정 비판은 별개 축
+- [[계수기-배수]] **역전 2배치 연속 등재** — 원인: 신규 대형 공개는 dl30 창에 구조적으로 늦게 잡힌다([[지표-창길이]]) · 12-05 자기보고의 "하루 만에 역전 해소" 보고가 이 원인 규명과 정확히 일치 — 볼트→수집기 검증 루프 작동 확인
+- [[ScreenSpot-Efficiency]] — 같은 모델이 GPU에 따라 순위 뒤집힘(UI-Venus-1.5-8B H-GATE 5090 36.0 vs 3090 21.2) — **배포 GPU 기준 지연 포함 비교표**의 가치 · [[OpenDataLab]] 사람 참조 시간 전수 주석(인력 투자형 측정 설계)
+- [[pi-agent-harness]] — **3주 연속 브레이킹 마이너**(v1.6→v1.7→v1.8) · 보안 수정(cross-spawn CVE GHSA-ghv9-86vm-4v8m)이 Windows MCP 설정 파손을 유발 — 트리거 ①+④ 동시 성립 · 무상태 MCP 2026-07-28
+- [[edgeever]] — 12-03 판정 ④ 확장의 **첫 적용 사례** — "판정→다음 배치 수집" 사이클 완성 · 🔴 철회 정책 동작 세부(오프라인 처리·무시 옵션) 미확인 — PR #953 경로 · 3일 연속 릴리스(v2.38→v2.39→v2.40)
+- [[Unlimited-SVG]] — params 3,336,106,240 정확 일치 + 🔴 카드 벤치 0건 — "주장 없음+근거 없음=성숙도 문제" 판정 · "API 대신 로컬로"는 근거 없는 주장 0.5건 → 스모크 액션 등록
+- [[Seoul-World-Model-2]] — 볼트 사용자(서울) 직결 지오데이터 파이프라인(관광 API · 국토부 GIS · OSM · Copernicus DEM) · 표 15가 백본 교체(Cosmos-Predict 2.5 2B → Cosmos3-Nano 16B)만으로 항공 FVD 453.3→312.0 — **개선 귀속 문제의 자기공개**
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드/arXiv XML/레포 메타 판독만 · Unlimited-SVG SVG 변환 · H3-LoRA 추론 · ERNIE-5.5 서빙(약 300B) 전부 미실행
+- 논문 본문 표 수치 **전부 수집기 판독 인용**(SS-E 표 2·3·B1 · SWM2 표 2·3·14·15 · Recurloop 표 1–5 · AGP 표 1·3–5 · PuzzleMixEscape 표 2·3+부록 a) — 볼트 arXiv 직접 판독은 초록 XML 5편 + SWM2 수집기 HTML 인용 수준 · Recurloop 무죄 판정의 근거(초록 원문)는 볼트 직접 확인
+- [[artex-global]] — 🔴 **검증 불가 3건 미해소**: 상류 Autumn-27/ARTEX 404(원본 대조 불가 · 12-04 재확인) · fork/★ 비 0.74 이례(원인 미확인) · 성능 수치 0 — 수록은 기록·방어 관점 한정 판정으로 처리 · 🔴 dual-use 페이지 — 실행·설치·공격 절차 상세 기입 없음(정책 준수)
+- [[ERNIE-5.5-Flash-Preview]] — 280B ↔ 299,559,241,286 차이 원인(DSpark 드래프트 헤드 포함)은 **볼트 미확인 추정** 상태([[파라미터-다중표기]]) · 전원 자체 평가라 제3자 재현 없음
+- [[edgeever]] v2.38.0 철회 정책 동작 세부(오프라인 시 처리 · 사용자 무시 옵션) — 노트에 없음 · PR #953 미열람
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/`
+
+### 🔥 actionable 최우선
+1. **embeddinggemma-2-GGUF** (기존 · 🔴최우선 유지) — 한국어 임베딩 1회 측정으로 21배치를 끊기
+2. **kordoc** (기존 · 높음 유지) — 스캔 표 51% 검수 대기
+3. **Unlimited-SVG** — 로컬 GPU 스모크(중간 · 벤치 0건을 직접 측정으로 대체)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **12-05 자동수집 13건** — 처리 세션 중 도착 · raw.md 대기(`^- URL:` = 13): **GitHub 5** ([[ui-ux-pro-max-skill]] ★158,934 CSV+BM25 스킬 · ohmygame ★5,383 — [[GameBench]] 평가 대상의 제품형 · openui ★17,547 OpenUI Lang · agent-beacon ★3,992 세션 메모리 레이어 · weave-os/router ★5,709 HMM 모델 라우터 — **지는 결과까지 공개**) · **HF논문 5** (AnyFlow 2.0 · USDCraft v2 · EviPilot · GPL · PrismGuard) · **HF모델 3** (Qwen/Qwen4-35B-A3B — 어제 "역전"이 하루 만에 해소돼 unsloth GGUF 3.58M dl 1위 수록 · 원본 33,535 대비 약 107배 — [[원본-파생-역전]] 후보 · MiniCPM5-15B-A2.5B — 공식 GGUF 원본의 14.8배 Kolibri 선례 적용 · Amazon-FMR/Ergo 1.1T MoE)
+- 🔜 다음 배치 판정 포인트: PrismGuard [[자기제한-명시]] 표현 선택형 판정 요청(초록 무방비 대비만 · 경쟁 가드 3종보다 ASR 높음은 표 5 전용) · Qwen4 [[원본-파생-역전]] ~107배(비공식 재포장 · 재배포형) · **판정 4 확정본(파인튜닝 GGUF 제외) 첫 적용 배치** — caveling-2-mini-GGUF(164,575)는 이번에도 제외

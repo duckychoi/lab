@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [ai-news, nvidia, quantization, nvfp4, hardware, inference, harness, agent, entity]
 created: 2026-07-04
-updated: 2026-11-22
-sources: [Qwen3.6-27B-NVFP4.md, LocateAnything-3B.md, SoL-Pi.md, NVIDIA-Nemotron-3.5-Bolt-E4B-4GB.md, Posterior-Matching-Distillation.md]
+updated: 2026-12-05
+sources: [Qwen3.6-27B-NVFP4.md, LocateAnything-3B.md, SoL-Pi.md, NVIDIA-Nemotron-3.5-Bolt-E4B-4GB.md, Posterior-Matching-Distillation.md, Agentic-Geometric-Perception.md]
 reliability: high
 ---
 
@@ -101,3 +101,6 @@ reliability: high
 ## 🔄 2026-11-22
 - 🆕 [[NVIDIA-Nemotron-3.5-Bolt-E4B-4GB]] — Gemma-4-E4B 후학습 SLM 의 Q4_K_M(dl30 195,916). **Q4_K_M 열을 따로 내고 Qwen3.5-4B 에 지는 8행을 공개** — 역할 · 지시 준수 강, 장문맥 · 도구 호출 약. 하네스는 자체 NeMo Gym.
 - 🆕 [[Posterior-Matching-Distillation]] — HF 조직 `nvidia`(수집기 미기재, 볼트 확인) · 보조 score 네트워크 없는 확산 증류 · 4스텝 FID 최고 주장(값은 초록에 없음).
+
+## 🔄 2026-12-05
+- 🆕 [[Agentic-Geometric-Perception]] (arXiv 2612.06322 · 업보트 40 · 12-03 게재) — 코딩 에이전트가 3D 비전 모델 12종(VGGT-Ω · MoGe-3 · CoTracker3 · SAM 3 · FoundationStereo 등)을 **샘플별 프로그램으로 조합**해 12과제 풀이 · 16설정 중 15개 최강 기존법 상회. 🏆 유일 패배(HAMMER 깊이 68.6 < 71.4)를 표 1에 **빨간색으로 명시** — NVIDIA 소속 논문이 자기 패배를 색으로 표기한 첫 사례. ⚖️ **코드·모델 미공개** — 연구 출하 패턴이 기관별로 갈린다(공개: Nemotron 계열 / 비공개: 에이전트 계열). 샘플당 최대 43분 — 실시간 불가, 오프라인 라벨링용.

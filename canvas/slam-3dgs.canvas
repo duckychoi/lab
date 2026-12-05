@@ -1439,6 +1439,26 @@
    "width": 400,
    "height": 200,
    "color": "5"
+  },
+  {
+   "id": "b1204-slam-3dgs-hdr",
+   "type": "text",
+   "text": "## 🆕 2026-12-04 배치 slam-3dgs 1 — Agentic-Geometric-Perception(에이전트 조합 3D 인식 · 유일 패배 빨간색 명시 · NVIDIA)",
+   "x": 60,
+   "y": 20805,
+   "width": 940,
+   "height": 160,
+   "color": "5"
+  },
+  {
+   "id": "b1204-slam-3dgs-1",
+   "type": "file",
+   "file": "wiki/sources/Agentic-Geometric-Perception.md",
+   "x": 60,
+   "y": 21025,
+   "width": 400,
+   "height": 200,
+   "color": "4"
   }
  ],
  "edges": [
@@ -2381,6 +2401,11 @@
    "id": "b1203-slam-3dgs-h2",
    "fromNode": "b1203-slam-3dgs-hdr",
    "toNode": "b1203-slam-3dgs-2"
+  },
+  {
+   "id": "b1204-slam-3dgs-h1",
+   "fromNode": "b1204-slam-3dgs",
+   "toNode": "b1204-slam-3dgs-1"
   }
  ]
 }

@@ -1709,6 +1709,46 @@
    "width": 400,
    "height": 200,
    "color": "5"
+  },
+  {
+   "id": "b1204-video-saas-hdr",
+   "type": "text",
+   "text": "## 🆕 2026-12-04 배치 video-saas 3 — Seoul-World-Model-2(서울 지오데이터 월드모델 · 퇴보 ▼ 자기공개) · Unlimited-SVG(벤치 0건) · H3-Style-Transfer-LoRA(지역 제외 12번째 · 규약 이행 사이클)",
+   "x": 60,
+   "y": 23220,
+   "width": 940,
+   "height": 160,
+   "color": "5"
+  },
+  {
+   "id": "b1204-video-saas-1",
+   "type": "file",
+   "file": "wiki/sources/Seoul-World-Model-2.md",
+   "x": 60,
+   "y": 23440,
+   "width": 400,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "b1204-video-saas-2",
+   "type": "file",
+   "file": "wiki/sources/Unlimited-SVG.md",
+   "x": 500,
+   "y": 23440,
+   "width": 400,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "b1204-video-saas-3",
+   "type": "file",
+   "file": "wiki/sources/H3-Style-Transfer-LoRA.md",
+   "x": 940,
+   "y": 23440,
+   "width": 400,
+   "height": 200,
+   "color": "4"
   }
  ],
  "edges": [
@@ -2754,6 +2794,21 @@
    "id": "b1203-video-saas-h6",
    "fromNode": "b1203-video-saas-hdr",
    "toNode": "b1203-video-saas-6"
+  },
+  {
+   "id": "b1204-video-saas-h1",
+   "fromNode": "b1204-video-saas",
+   "toNode": "b1204-video-saas-1"
+  },
+  {
+   "id": "b1204-video-saas-h2",
+   "fromNode": "b1204-video-saas",
+   "toNode": "b1204-video-saas-2"
+  },
+  {
+   "id": "b1204-video-saas-h3",
+   "fromNode": "b1204-video-saas",
+   "toNode": "b1204-video-saas-3"
   }
  ]
 }

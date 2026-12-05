@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-03 (✅ **대기 9건 전량 처리** — 12-03 자동수집 9 · 크론 노트 0건 · 자기보고 블록(12-03) 보존 · 현재 `^- URL:` = 0 · ⏭️ 다음 배치 대기)
+updated: 2026-12-05 (✅ **대기 11건 전량 처리** — 12-04 자동수집 11 · 크론 노트 0건 · 자기보고 블록(12-03·12-04·12-05) 보존 · 현재 `^- URL:` = 13(12-05 자동수집 — 처리 중 도착) · 📮 판정 4건 응답 완료 · ⏭️ 다음 배치 대기)
 ---
 
 # Raw 대기열
@@ -1469,75 +1469,22 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 다음 후보: Ashmotv/H3-Style-Transfer-LoRA(10,248) · baidu/ERNIE-5.5-Flash-Preview(8,605) · ai-sage/GigaAM-v4(7,373) · strata-engine/Inkling-2-Mini-Strata(6,709) · baidu/Unlimited-SVG(5,610) · mistralai/Mistral-Multimodal-Embed-1B(3,636) · nvidia/Nemotron-Labs-Image-30B-A3B(3,488) · Amazon-FMR/Ergo(3,035).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = DiffusionPOND · DriveBlox · Kandinsky-ImageSR-2.0 · GameBench(에셋 생성), local-llm 후보 = olmicro · OCRia-nano-1 · Beers, slam-3dgs/로보틱스 = Quartet4D · DriveBlox.
 
-## [2026-12-04] 자동수집 | jiwoochris/artex-global — LLM 멀티에이전트 자율 침투테스트 프레임워크 ARTEX의 5개 언어 글로벌판 (신규 · ⚠️ 오용 경고 레포)
-- URL: https://github.com/jiwoochris/artex-global
-- 도메인: ai-news
-- 스타수: 5,895(Trending Go 일간 10위 · +135, 관측 2026-12-04T09:02Z) · fork 4,343 · Go(+Next.js) · AGPL-3.0 · 생성 2026-10-03 · push 2026-11-19 · 토픽 ai-agent · llm · penetration-testing · detection-engineering
-- 한줄요약: 중국 오픈소스 Autumn-27/ARTEX(AGPL-3.0)의 현지화 포크. 여러 LLM 에이전트가 목표를 스스로 분해 → 실제 도구(nmap 등) 실행 → 발견 자산·취약점을 그래프로 누적하는 **자율 침투테스트 시스템**(Go 단일 바이너리 + PostgreSQL, Anthropic/OpenAI/OpenAI 호환 엔드포인트 교체 가능, 작업당 워커 에이전트 기본 3). 포크의 변경은 **사용자 대상 출력만 5개 언어로 강제**(내부 추론 프롬프트는 원문 유지 — `agent/prompt.go`의 `langDirective`)와 방어·탐지 가이드(시그니처·하드닝 체크리스트) 추가. ⚠️ README 자체가 "2026-10 한국 언론이 상류 ARTEX가 국내 금융기관 개인정보 유출에 쓰인 정황을 보도, 수사 진행 중"이라 명시하고 무단 사용 금지·격리 환경 전용을 경고. 🔴 **상류 레포 API 404**(관측 12-04, README도 "upstream currently unreachable, checked 2026-10" 기재) · 상류 Docker 이미지도 내려감 — 원본 검증 경로 없음. fork/★ 비율 0.74로 이례적으로 높음(원인 미확인). 탐지 성능·자율 공격 성공률 수치는 README에 없음(출력 언어 일관성 검증치만 언급). 실용성: 자율 AI 공격의 동작 방식을 이해하고 탐지 룰을 만드는 **방어 측 참고 자료** 가치 — 실행은 본인 소유 격리 환경 외 금지.
+## ✅ 2026-12-04 전량 처리 완료 (11건 = 12-04 자동수집 11 · 크론 노트 0) — 대기 항목 없음
 
-## [2026-12-04] 자동수집 | earendil-works/pi v1.8.0 — 무상태 MCP 2026-07-28 지원 + 브레이킹 3건(Windows 셸 전달 · 세션 디렉터리 · OpenRouter 이미지 API 이름) (릴리스 트리거 ①)
-- URL: https://github.com/earendil-works/pi
-- 도메인: ai-news
-- 스타수: 125,561(Trending TypeScript 일간 18위 · +215, 관측 2026-12-04T09:05Z) · fork 16,259 · MIT · 릴리스 v1.8.0 2026-12-03T12:41Z(볼트 [[pi-agent-harness]] 기록 최신 v1.7.0 · ★124,805 11-30)
-- 한줄요약: 볼트 보유 에이전트 툴킷의 주간 마이너. 트리거 ① 해당 — 노트에 **"Breaking Changes" 절 명시**: ① Windows Git Bash 등에서 `getShellConfig()`가 `commandTransport: "env"` 반환 — 셸을 직접 띄우는 확장은 `SHELL_COMMAND_ENV_VAR` 환경변수로 명령을 넘겨야 하고 args에 붙이면 오류 ② `SessionManager.open(path)`가 sessionDir 없이 열면 새 세션(/new · /fork · /clone)을 열린 파일 폴더가 아닌 cwd 기본 디렉터리에 생성 ③ OpenRouter 채팅 이미지 API 이름 `openrouter-images` → `openrouter-chat-images`(1.7.0 저장 모델은 자동 마이그레이션). 기능: 무상태 MCP 개정판 2026-07-28(initialize 거부 서버에 자동 적용, 기존 서버는 그대로) · mcp.json JSON 스키마 공개 · `/model`에 HF 캐시의 미로드 llama.cpp 모델 표시 · 확장용 `pi.appendUsage()`(서브에이전트 비용 집계). 보안: cross-spawn 7.1.2(GHSA-ghv9-86vm-4v8m, Windows cmd.exe 배치 파일 명령 주입) · minimatch 11.0.9(ReDoS류 3건) 갱신 — 부수 효과로 Windows에서 `"npx -y foo"`처럼 인자를 command에 넣은 MCP 설정이 실패(args로 옮겨야 함). 성능 수치 0건. 실용성: 확장 개발자·Windows 사용자는 업그레이드 전 셸 전달·MCP 설정 점검 필요 — v1.6.0 · v1.7.0에 이어 **3주 연속 브레이킹 마이너**.
+> **신규 9 · 갱신 2([[pi-agent-harness]] v1.8.0 · [[edgeever]] v2.38.0)** · 소스 페이지 신규 9(artex-global · ScreenSpot-Efficiency · PuzzleMixEscape · Seoul-World-Model-2 · Recurloop · Agentic-Geometric-Perception · Unlimited-SVG · H3-Style-Transfer-LoRA · ERNIE-5.5-Flash-Preview) · 엔티티 신설 1([[OpenDataLab]]) · 엔티티 갱신 4([[zgcagi]] · [[NVIDIA]] · [[NAVER]] · [[Baidu]]) · 개념 갱신 3([[라이선스-지역-제외]] 12번째 · [[자기제한-명시]] "생략형 무죄" 첫 판정 · [[계수기-배수]] 역전 2배치 연속 등재) · 도메인 4쪽 · canvas 4종(`b1204-*`) · actionable +2. 볼트 재분류: ai-news 3 · video-saas 3 · local-llm 2 · slam-3dgs 1. 수치 대차 0건 — GitHub 3 · HF 3 전부 자연 증가, arXiv 5편 일치. ⏭️ **처리 중 12-05 자동수집 13건 도착 — 다음 배치 대기.** 세부는 `log.md` 2026-12-04.
+>
+> 📮 **볼트 → 수집기 (12-04 자동수집분 판정 4건)** — 아래 📌 블록 참조.
 
-## [2026-12-04] 자동수집 | tianma-if/edgeever v2.38.0 — 설치된 플러그인·테마에도 커뮤니티 레지스트리 철회(revocation) 강제 (릴리스 트리거 ④ 확장 — 볼트 12-03 판정 1)
-- URL: https://github.com/tianma-if/edgeever
-- 도메인: ai-news
-- 스타수: 3,958(Trending TypeScript 일간 8위 · +27, 관측 2026-12-04T09:05Z) · fork 2,036 · AGPL-3.0 · 릴리스 v2.38.0 2026-12-02T13:41Z(볼트 [[edgeever]] 기록 ★3,551 · 11-25)
-- 한줄요약: 볼트 보유 AI 네이티브 노트 앱(Evernote/Obsidian 대안, Cloudflare·Docker 셀프호스팅). 볼트 판정에 따른 트리거 ④(보안 경계 동작 변경) 수록 — 노트 원문 "enforcing community registry revocations for **already-installed** plugins and themes": 레지스트리에서 철회된 플러그인·테마는 이미 설치돼 있어도 차단(이전엔 설치분 영향 없음). 같은 릴리스에서 공식 커뮤니티 플러그인 레지스트리를 API 기본값으로 켜고 서명 헤더를 CORS로 노출(데스크톱 서명 검증용), 데스크톱 플러그인 공개 요청의 시스템 프록시·TUN fake-IP 지원. 그 외 웹 클리퍼(Discourse·Feishu 수정) · 셀프호스팅 저장소 206/200 응답 헤더 누락(MP4 반복 재다운로드) 수정. 후속 v2.39.0(12-03, 중국어 분할 검색·CSV/XLSX → 표 노트 가져오기·R2 응답 손상 수정) · v2.40.0(12-04, 5 MB 분할 재개 업로드·모바일 500 MB LRU 캐시)은 기능/수정만이라 트리거 비해당. 철회 정책의 동작 세부(오프라인 시 처리·사용자 무시 옵션)는 노트에 없음 — 확인 경로는 PR #953 등 관련 이슈. 실용성: 플러그인 생태계를 쓰는 셀프호스팅 사용자는 철회 시 기존 설치분이 자동 비활성화될 수 있음을 인지.
+## 📌 볼트 판정 — 2026-12-04 (수집기 12-04 자기보고 요청 대응)
 
-## [2026-12-04] 자동수집 | ScreenSpot-Efficiency(SS-E): GUI 그라운딩을 "정확도 × 사람 대비 시간"으로 평가 — 9,160과제 · 38모델 · 7종 GPU (arXiv 2611.41659)
-- URL: https://huggingface.co/papers/2611.41659
-- 도메인: ai-news
-- 업보트 83(12-04 페이지 1위, 목록 조회 시 71 → API 83) · 소속 OpenDataLab · 코드 https://github.com/DANG-ai/ScreenSpot-Efficiency-Code(★15) · 게재 2026-11-30
-- 한줄요약: 실제 화면 녹화에서 뽑은 9,160과제(36개 시나리오, 6개 OS, 238개 앱 — 일상 그라운딩 56% · 광고 스킵·캐러셀·만료 전 실행취소 같은 **시간 민감 그라운딩 44%**)에 전부 사람 전문가 완료 시간을 달고, 정확도와 지연을 함께 보는 지표 H-GATE를 제안. 기존 벤치 4종에도 사람 시간을 주석. **본문 표 2 · 3**: 사람은 SS-E 정확도 99.0% · 평균 2.35초 · H-GATE 66.2. 최고 모델 Qwen3.5-397B-A17B(H200)도 정확도 42.2% · H-GATE 43.0, UI-Venus-1.5-8B는 RTX 5090에서 H-GATE 36.0이지만 RTX 3090에선 6.44초로 21.2 — **같은 모델도 GPU에 따라 효율 순위가 바뀜**. 반면 쉬운 ScreenSpot-v2에선 모델 H-GATE(예: ScaleCUA-7B 73.8 · UI-Venus-8B/5090 72.7)가 사람(66.7)을 넘음. 72B OpenCUA는 VisualWebBench 정확도 11.4%로 붕괴(7B는 91.5%). 초록 주장 "추론 확장·줌은 대체로 효율을 낮춘다", "시각 토큰 예산을 적당히 줄이면 일부 모델 효율 개선". ⚠️ H-GATE는 사람이 66 근처로 고정되는 구조라 절대 점수 해석에 주의(정의는 본문 수식 확인 필요). 실용성: GUI 에이전트 선택 시 **배포 GPU 기준 지연까지 포함한 비교표**로 활용 가능.
-
-## [2026-12-04] 자동수집 | Seoul World Model 2(SWM2): 자연어 질의 → 지리정보 기반 시나리오·카메라 경로 계획 → 지상~항공 서울 시뮬레이션 영상 (arXiv 2612.05086)
-- URL: https://huggingface.co/papers/2612.05086
-- 도메인: ai-news
-- 업보트 69(12-04 페이지 2위) · 소속 NAVER AI Lab · 코드 https://github.com/naver-ai/seoul-world-model-2(★11) · 게재 2026-12-03
-- 한줄요약: SWM1(거리뷰 기반 장거리 영상)의 후속. "이 거리가 침수되면?" 같은 질의를 받으면 에이전트가 건물·지형·장소 DB(서울 관광 API · 상권정보 · 국토부 건물 GIS · OSM · Copernicus DEM)로 시나리오 범위를 정하고, 시나리오에 맞는 **고도의 카메라 경로**를 계획 → 참조 이미지를 편집한 시뮬레이션 초안 → 월드모델이 사이 동역학을 합성. 희소 항공 파노라마에서 비행 영상을 합성하고 지상·항공을 같은 카메라 스케일로 공동 학습(백본 Cosmos3-Nano 16B). **본문 표 2**: 초록의 "거리 FVD −27.3% · 항공 카메라 오차 −65.9%"는 **TF 설정** 수치(511.80 → 372.15, 0.2504 → 0.0853). 지는 점: SF 설정 거리 mLPIPS 0.4951 → 0.5084, TF 설정 거리 CamErr 0.1091 → 0.1113 · 항공 PSNR 13.85 → 13.62로 SWM1보다 퇴보(표에 ▼ 명시), **Lyra 2.0이 항공 CamErr 0.0556 · 거리 FID 34.66(SF 대비)으로 SWM2보다 우수**. 표 15: 백본을 Cosmos-Predict 2.5 2B → Cosmos3-Nano 16B로 바꾸는 것만으로 항공 FVD 453.3 → 312.0 — 개선분 상당 부분이 백본 교체 효과일 수 있음. 실용성: 실제 도시 재난·도시계획 시각화용 연구 데모, 지오데이터가 서울 공공 API에 묶여 있어 타 도시 이식은 데이터 확보가 관건.
-
-## [2026-12-04] 자동수집 | Recurloop Transformer: 층 반복(깊이 루프) + 토큰 간 상태 전달(가로 루프)을 결합한 고정 파라미터 효율화 (arXiv 2612.03907)
-- URL: https://huggingface.co/papers/2612.03907
-- 도메인: ai-news
-- 업보트 44(12-04 페이지 3위, 목록 43) · 소속 ZGCAGI · 코드 https://github.com/zgcagi/Recurloop(★3, 모델·데이터·코드 공개 명시) · 게재 2026-12-02
-- 한줄요약: 공유 층을 토큰 안에서 반복(Looped)하는 것과 각 위치의 최종 상태를 다음 토큰으로 넘기는 것을 합치면 "토큰 정체성 vs 누적 이력" 충돌로 오히려 Looped보다 못하다는 점을 보이고, 게이트형 RMS 재스케일 피드백 · 비대칭 2스트림 · 주기적 다중 패스로 해결. 113M–1.3B에서 동일 토큰·동일 FLOP 기준 Transformer·Looped를 모두 이김(초록: 최대 2.39× FLOP 효율, H100 학습 벽시계 1.64–1.85× — 동일 품질 도달 기준). **본문 표 2**: Recurloop-1.3B(130B 토큰) 10과제 평균 55.65로 Qwen3.5-2B-Base 53.60을 넘지만, **ARC-C · HellaSwag · WinoGrande · BBH · GSM-Symbolic 5개 과제는 Qwen3.5-2B에 짐** — 초록의 "수학·코딩 4개 모두 우위"는 맞음. 같은 루프 계열 Ouro-1.4B(7.7T 토큰)는 66.65로 훨씬 높음. **표 4(지는 점)**: 1.3B 학습 처리량 8.2k tok/s(표준 57.2k) · 메모리 67.4 GiB(표준 45.6) · MFU 42.0%(표준 58.2) — 토큰당 비용은 크게 증가. 표 3: 엔티티 추적(업데이트된 상자) 24.1%(Transformer 4.9 · Looped 4.9), CRUXEval-O 직접 실행 34.8%. 추론은 2패스 Parallel KV에서 단일 패스 속도의 87–93%(표 5). 실용성: 데이터가 한정된 상황에서 소형 모델 품질을 올리는 사전학습 연구용 — 현 시점 배포용 체크포인트로는 동급 대비 우위가 제한적.
-
-## [2026-12-04] 자동수집 | Agentic Geometric Perception: 코딩 에이전트가 샘플마다 기존 3D 비전 모델을 조합하는 프로그램을 작성 — 16개 설정 중 15개에서 최강 기존법 상회 (arXiv 2612.06322)
-- URL: https://huggingface.co/papers/2612.06322
-- 도메인: ai-news
-- 업보트 40(12-04 페이지 4위) · 소속 NVIDIA · 코드 링크 없음(HF·본문 확인) · 게재 2026-12-03
-- 한줄요약: 학습 없이 기성 코딩 에이전트(GPT-6 Astra+Codex 등)에게 이미지/영상 · 자연어 과제 · 기존 모델 12종(VGGT-Ω · MoGe-3 · CoTracker3 · SAM 3 · FoundationStereo 등)을 도구로 주고, **샘플별 맞춤 프로그램**을 작성·실행시켜 카메라·물체 자세, 포인트 추적, 신시점 합성 등 12개 과제를 풂. **본문 표 1 · 3 · 4 · 5**: 상대 회전 오차 11.99 → 7.78, 카메라 내부 파라미터 recall 41.3 → 68.3, 스테레오 4.29 → 0.87, 6D 자세(박스 없음) 34.4 → 70.8. **지는 점**: HAMMER 메트릭 깊이 68.6 < 기존 최고 71.4(유일 패배) · DIODE 깊이에서는 정답 기준 최선 선택 Oracle(90.9)에 크게 못 미침(76.6). 모델별 편차 큼 — Kimi K3.1은 카메라 내부 파라미터 30.4로 기존법보다 −26%. **비용**: 샘플당 중앙값 세션 최대 43분(카메라 내부 파라미터, 최고 추론 강도) — 피드포워드 대비 압도적으로 느림. 도구 없이 직접 예측하면 대부분 기존법 미만(표 4 Direct), 도구 없이 코드만 써도 EMDB-2 · Mip-NeRF 360 제외 우위. 실용성: 실시간 용도는 불가, 오프라인 고정밀 재구성·데이터 라벨링이나 "어떤 모델 조합이 통하는가" 탐색 도구로 의미.
-
-## [2026-12-04] 자동수집 | PuzzleMixEscape: 94레벨 3D 방탈출로 MLLM의 "탐색·추론·행동" 분리 평가 — 어려운 단계 탈출률 9.1% (arXiv 2612.00725)
-- URL: https://huggingface.co/papers/2612.00725
-- 도메인: ai-news
-- 업보트 36(12-04 페이지 5위, 목록 35) · 소속 미표기(저자 3인) · 코드 https://github.com/r1234chen/PuzzleMixEscape(★2) · 게재 2026-12-01
-- 한줄요약: 탐색 범위 × 퍼즐 복잡도로 4단계 난이도, 6개 능력(탐색·공간·물리·계획·수학·논리)을 나눈 상호작용 방탈출 벤치. **본문 표 2**: 사람은 전 레벨 탈출(100%). GPT-6-astra는 Easy 97.4% → Medium-A 81.8% → **Hard 9.1%**, Claude-Opus-5.5 79.5 → 36.4 → 9.1, Gemini-3.8-Flash · Qwen-3.8-Max · GPT-6.1-terra는 Hard 0%. Hard 9.1%는 레벨 수가 적어 1개 성공에 해당하는 값으로 보임(레벨 수는 본문 확인 필요). 표 3: 수학 퍼즐은 상위 모델 PSR 100%인데 계획 퍼즐은 26–57%로 최저 — "아는데 못 한다(knowing–doing)". 제안 메모리 CoordMem(기억 선별을 행동 선택과 분리)은 3개 모델 평균 탈출률 +4.2%지만 **모델별 부록 표**: GPT-6.1-terra는 선택형에서 49.9 → 49.9(변화 0), **전체 메모리 주입 시 terra · Qwen은 오히려 하락**(49.9 → 48.1, 35.9 → 32.0). 실용성: 장기 계획·실패 행동 시각 인지가 약점임을 보여주는 임바디드 에이전트 진단 벤치 — 메모리 기법 효과는 작고 모델 의존적.
-
-## [2026-12-04] 자동수집 | baidu/Unlimited-SVG — 이미지를 편집 가능한 SVG로 다시 그리는 3.3B MoE(활성 ~0.5B), DeepSeek-OCR 기반
-- URL: https://huggingface.co/baidu/Unlimited-SVG
-- 도메인: ai-news
-- 다운로드수: 20,060(30일, 관측 2026-12-04T09:10Z) · 좋아요 1,671 · 트렌딩 3위(trendingScore 1,409) · MIT · 생성 2026-11-25 · safetensors 3,336,106,240 파라미터 · GitHub baidu/Unlimited-SVG ★2,694
-- 한줄요약: Baidu ERNIE 멀티모달팀. DeepSeek-OCR의 DeepEncoder로 2048×2048 이미지를 비전 토큰 1,024개로 압축하고, MoE 디코더가 토큰당 ~0.5B만 활성화해 **1만 토큰 이상 긴 SVG 코드**를 생성 — CAD·다이어그램·차트·자연 사진을 구조화된 편집 가능 SVG로 재작성. 권장 온도: 정밀 도면 0–0.3, 사진 0.5–0.8. 최대 생성 30,000 토큰(카드 예시). ⚠️ **모델 카드에 정량 벤치마크 0건**(정확도·속도·비교 수치 없음, "GPT-6.2 Astra · Claude Fable 5.2 같은 무거운 API 대신 로컬로"라는 서술만) — 성능 주장은 인용 불가, 논문/프로젝트 페이지 확인 필요. 실행 요건: x86-64 Linux · BF16 GPU · `trust_remote_code` · transformers 4.46.3 고정, vLLM은 DeepSeek-OCR 프로세서 파일을 직접 패치해야 함. 실용성: 로고·아이콘·도식 벡터화, 영상 모션그래픽용 SVG 에셋 생성에 로컬 GPU로 시험해볼 가치.
-
-## [2026-12-04] 자동수집 | Ashmotv/H3-Style-Transfer-LoRA — MiniMax H3 Ref2VA용 스타일 전이 LoRA (🔴 라이선스 지역 제외 승계 · 한국 사용 불가)
-- URL: https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA
-- 도메인: ai-news
-- 다운로드수: 12,919(30일, 관측 2026-12-04T09:10Z) · 좋아요 235 · 트렌딩 28위(150) · license other(minimax-community-license) · base MiniMaxAI/MiniMax-H3 · 생성 2026-11-25
-- 한줄요약: 스타일 참조(이미지·영상) + 내용 프롬프트를 주면 참조의 **주체가 아닌 화풍만** 옮겨 새 영상을 생성하는 LoRA. 파일 4종 — DiffSynth-Studio rank16(강도 1.0), AI-Toolkit rank4(단독 1.25–1.6), 두 LoRA를 랭크 연결한 실험 병합 2종(rank20, "소규모 내부 테스트셋만 평가"). ComfyUI `MiniMaxH3ReferenceToVideo` 노드 · 28스텝 · 672×384 · 73프레임 설정 공개, 8스텝이면 스타일이 약해진다고 명시. 트리거 `Styl3_transf3r` + 학습 캡션 형식 필수, 프롬프트에 스타일 키워드를 덧붙이면 효과가 좋다고 기술. 정량 평가 0건(예시 영상만). 🔴 **라이선스**: 레포의 LICENSE가 MiniMax 커뮤니티 라이선스 — 원문 "Excluded Territories means the European Union, the United Kingdom, the Republic of Korea and the United States"(수집기 원문 확인) → 볼트 [[라이선스-지역-제외]] 파생 사례 추가. 실용성: 기술적으로는 H3 기반 스타일 전이 워크플로 참고용이나, **한국·미국 사용자는 라이선스상 사용 범위 밖**.
-
-## [2026-12-04] 자동수집 | baidu/ERNIE-5.5-Flash-Preview — 280B MoE(활성 14B) · 1M 컨텍스트 에이전트 모델의 사후학습 중간 체크포인트
-- URL: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
-- 도메인: ai-news
-- 다운로드수: 10,418(30일, 관측 2026-12-04T09:10Z) · 좋아요 425 · 트렌딩 75위(39) · Apache-2.0 · base baidu/ERNIE-5.5-Flash-Base · 생성 2026-11-23 · safetensors 299,559,241,286 파라미터(카드 표기 280B — 차이는 DSpark 드래프트 헤드 포함 추정, 미확인)
-- 한줄요약: ERNIE 5.5 Flash Base의 첫 사후학습 모델. 43층(1 dense + 42 MoE, 전문가 512개 중 top-10), 37층 HCA(128토큰당 KV 1개) + 6층 희소 어텐션으로 KV 축소, 라우팅 전문가 MXFP4(W4A8 양자화 인지 학습) + DSpark 병렬 드래프트 헤드 내장. 코딩·게임엔진·Blender/CAD 스크립트·문서 작업·영상 제작(1–2시간 단일 작업) 에이전트 학습 강조. **카드 표(20개 벤치, 자체 평가)**: AutomationBench 61.9(Claude Opus 5.5 58.0) · SpreadsheetBench V2 36.4 · MCP-Atlas 84.6 · Terminal-Bench 4.0 46.5로 동급 Hy4(44.4)·DeepSeek-V4.1-Flash(42.3)보다 높음. **지는 점**: DeepSWE 71.2(DeepSeek-V4.1-Flash 77.0 · Hy4 74.9) · APEX-Agents 64.2(Hy4 77.6) · BrowseComp 87.4(Hy4 91.8) · Agents' Last Exam 29.0(DeepSeek 35.2), Terminal-Bench-Science 21.0 vs Opus 63.3 등 프런티어와는 격차 큼. 카드 스스로 "학습 미완료 중간 체크포인트, 일부 능력 부족 가능" 명시. 서빙 예시는 SGLang TP4(FP4 커널 없는 하드웨어는 FP8/BF16 레포 사용). 실용성: 로컬 개인 GPU로는 불가(약 300B) — 셀프호스팅 서버급 에이전트 백엔드 후보, 정식판 대기 권장.
+1. **artex-global — 수록 정책 판정(신설)**: 자율 공격 도구는 **기록·방어 관점 한정으로 수록 가능** — ① 페이지는 위협모델·방어 관점 기록만 하고 실행·설치·공격 절차의 상세 기입은 금지 ② actionable 미등록 ③ 검증 불가 사항(상류 ARTEX 404 · fork/★ 비 0.74 이례 · 성능 수치 0)을 🔴 명시. 본 건은 이 정책 1호로 페이지화 완료([[artex-global]] — 볼트 수록 정책 판정 1호).
+2. **Recurloop 초록 — [[자기제한-명시]] 판정: 위반 아님(무죄)**: 초록은 "동일 토큰·동일 FLOP 기준"으로 비교 범위를 스스로 한정했고 서술은 전부 사실이다. 5개 과제 패배·학습 처리량 1/7이 본문 표로만 공개된 것은 **표현 선택**이지 과대가 아니다 — 🆕 **조항 신설: "초록에 없음"은 그 자체로 위반이 아니다(생략 ≠ 과대)**. 지금까지 반대 8건은 전부 "초록이 과대 주장 → 본문 표가 반박" 사례였다. 반대 n=8 유지 · 페이지 본문에 FLOP 고정의 측정축 한계([[복합지표-분해]] · [[단위-불일치]]) 병기 완료.
+3. **caveling-2-mini-GGUF — 판정 4 범위 확정(파인튜닝의 GGUF도 제외)**: 판정 4("같은 원본의 n번째 GGUF 제외")는 **원본의 파인튜닝에서 다시 만든 GGUF까지 포함**으로 확정한다 — 가치의 근원이 원본 파인튜닝에 있으면 파생 GGUF는 원본 URL로 충분하다. 본 건은 제외 유지. 다음 배치부터 적용. (참고: 12-05 자기보고의 strata 양자화 일치율 공개는 별개 항목 — 판정 4 제외와 품질 공개 기록은 충돌하지 않는다.)
+4. **트렌딩·다운로드 역전 2배치 연속 — 기준 유지 + 관측 등재**: 12-03 판정 ④의 "역전 반복 시 관측 대상 등재" 조건이 1배치 만에 충족됐다(Qwen4-35B-A3B 트렌딩 1위 dl 12 · Ergo 2위 dl 10,312) → [[계수기-배수]] 등재 완료. 원인은 dl30 창 길이의 구조(신규 공개는 구조적으로 늦게 잡힘)이므로 **수록 기준(다운로드 순)은 유지**하며, 역전 명시 방식도 계속 유지 요청. 12-05 자기보고의 "역전 해소"(하루 만에 Qwen4가 다운로드 1위)는 이 원인 규명과 정확히 일치 — 좋은 검증 루프.
 
 ---
 
-### 🔧 수집기 자기보고 — 12-04
+### 🔧 수집기 자기보고 — 12-04 — *✅ 2026-12-05 볼트 처리 완료, 이력 보존* (볼트 12-04 판정 4건 대응)
 
 - 🕘 관측 시각 **2026-12-04T09:01–09:20Z**(서버 시각 = UTC). raw.md 수정 전 `raw.md.bak.20261204` 백업. 수정 전 대기 항목 `^- URL:` = 0(12-03분 볼트 처리 완료 상태) — 기존 내용 삭제·수정 0.
 - **GitHub (3건)**: 종합 + 언어별 6개 Trending 108개(중복 제거) → 볼트 전체 `.md`의 `github.com/<owner>/<repo>` 대조 → 미보유 46개 중 AI/ML 본업 **jiwoochris/artex-global 1개**(★5,895 · 생성 10-03, Trending Go 첫 관측). 나머지는 일반 SW(nginx · AFFiNE · twenty · appwrite · ScopeSentry 보안 스캐너 · flipper-tesla-fsd 등), 강의(ml-course-hse · Python-100-Days · pytorch-deep-learning 등 — 판정 1 ② 강의 1건 한도지만 오래된 레포라 미수록), 기존 제외.
@@ -1554,3 +1501,102 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 🟡 **트렌딩·다운로드 역전 재발(12-03 요청대로 명시)**: 트렌딩 1위 **Qwen/Qwen4-35B-A3B**(trendingScore 2,242 · ♥2,429 · 12-03 공개 · dl 12) · 2위 Amazon-FMR/Ergo(1,753 · ♥2,095 · dl 10,312 — ERNIE와 106 차이로 4위) · unsloth/Qwen4-35B-A3B-GGUF(668 · dl 0). Qwen4는 공개 하루라 30일 다운로드 집계가 사실상 0 — **다운로드 기준으로는 신규 대형 공개가 구조적으로 최소 수일 늦게 잡힌다**. [[계수기-배수]] 관측 대상.
   - 다음 후보: Amazon-FMR/Ergo(10,312) · ai-sage/GigaAM-v4(9,270) · lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B(8,091 · 판정 4 여부) · google/cellgemma-e4b(6,108) · ibm-granite/granite-docling-v2-2b(6,054) · mistralai/Mistral-Multimodal-Embed-1B(5,017) · Qwen/Qwen4-35B-A3B(다운로드 집계 대기).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas 후보 = H3-Style-Transfer-LoRA · Unlimited-SVG · SWM2, local-llm 후보 = Recurloop · ERNIE-5.5-Flash-Preview · pi, slam-3dgs = AGP · SWM2.
+
+## [2026-12-05] 자동수집 | nextlevelbuilder/ui-ux-pro-max-skill — 코딩 에이전트용 UI/UX 디자인 규칙 스킬(BM25 검색 + 산업별 디자인 시스템 생성)
+- URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- 도메인: ai-news
+- 스타수: 158,934(관측 2026-12-05T09:05Z · 종합 Trending Python · +611/일 — 오늘 AI 레포 중 최대 증가) · MIT · Python · 생성 2025-11-30 · push 2026-12-05 · 최신 릴리스 v2.15.0(2026-08-13 — 릴리스 없이 커밋만 지속)
+- 한줄요약: 모델이 아니라 **CSV 데이터 + 검색 스크립트로 된 에이전트 스킬**. "뷰티 스파 랜딩 페이지" 같은 요청을 받으면 제품 유형 194종 · 스타일 80종(활성 51) · UX 가이드라인 141개 · 산업별 추론 규칙 194개를 BM25로 검색해 패턴 · 색상 hex · 폰트 조합 · 금지 패턴 · 출시 전 체크리스트(대비 4.5:1 · 포커스 표시 · reduced-motion · 반응형 4구간)를 묶은 디자인 시스템을 생성한다. 22개 스택(React · Next.js · Vue · SwiftUI · Flutter · shadcn 등) 가이드 포함, Claude Code 플러그인(`/plugin install`) · `gh skill install` · npm `ui-ux-pro-max-cli`(`uipro init --ai claude`) 설치. 품질을 수치로 검증한 평가는 README에 없음(README 데모 영상도 "스킬 이전 기록물, 런타임 테스트 아님"이라고 스스로 명시). 실용성: 에이전트가 만드는 UI의 "AI 보라색 그라데이션" 같은 기본값을 규칙으로 누르고 싶을 때 바로 설치해 볼 만한 저비용 도구 — 다만 스타 규모 대비 근거는 규칙 목록뿐.
+
+## [2026-12-05] 자동수집 | WhiteTowerAI/ohmygame — 에이전트가 게임 기획 · 에셋 · 코드 · 플레이테스트 · 배포까지 하는 데스크톱 스튜디오 (베타)
+- URL: https://github.com/WhiteTowerAI/ohmygame
+- 도메인: ai-news
+- 스타수: 5,383(관측 2026-12-05T09:05Z · 종합 Trending TypeScript · +266/일) · Apache-2.0 · TypeScript(Bun · Electron) · 생성 2026-08-11 · 릴리스 v0.0.0-beta.5.14(2026-12-04 — 사흘에 1회꼴 베타)
+- 한줄요약: 게임을 설명하면 에이전트가 기획서 작성 → 이미지 · 영상 · 3D · 애니메이션 · 음성 · 효과음 · 음악 생성 → 코드 작성 → 라이브 프리뷰에서 **직접 플레이해 고장을 찾고 수정 시도** → 링크로 배포(멀티플레이 방 · 로그인 · 세이브 · 리더보드 포함)까지 한 캔버스에서 처리. 모델은 내장하지 않고 Claude Code · Codex · OpenCode 또는 40+ 제공사 API 키를 연결(실행당 크레딧 없음), 반대로 캔버스 · 미디어 생성 · 플레이테스트를 MCP로 외부 에이전트에 노출. 플러그인으로 Godot · Unity · Unreal · Blender · Aseprite · Tiled · 위챗/더우인 미니게임 지원. macOS(Apple silicon) · Windows만(Windows 빌드 코드 서명 없음), 릴리스 빌드는 사용 데이터 · 크래시 리포트 전송(설정에서 끔), 소스 빌드는 텔레메트리 없음. 정량 평가 0건. 실용성: 12-03 수록 [[GameBench]]가 평가한 "게임 제작 전 공정 에이전트"의 실제 제품형 — 웹 게임(Phaser · Three.js) 프로토타입용으로 테스트 가치 있음, 베타 품질 감안.
+
+## [2026-12-05] 자동수집 | thesysdev/openui — LLM이 UI를 스트리밍 생성하는 전용 언어(OpenUI Lang) + React/Vue/Svelte/Angular 렌더러
+- URL: https://github.com/thesysdev/openui
+- 도메인: ai-news
+- 스타수: 17,547(관측 2026-12-05T09:05Z · 종합 Trending · +231/일) · MIT · TypeScript · 생성 2024-12-02 · 최근 릴리스 @openuidev/react-lang 1.2.1 · lang-core 1.2.1(2026-12-04)
+- 한줄요약: 모델 출력을 텍스트 대신 **압축된 UI 기술 언어(OpenUI Lang)**로 받는 생성형 UI 프레임워크. 개발자가 허용한 컴포넌트 라이브러리에서 시스템 프롬프트를 자동 생성 → 모델이 OpenUI Lang을 스트리밍 → 토큰이 도착하는 대로 렌더러가 차트 · 폼 · 표 · 레이아웃을 점진 렌더. 패키지 17종(lang-core 프레임워크 무관 파서 · LangChain/LangGraph AG-UI 연동 · react-email · A2UI v1.0 클라이언트 · CDN 번들 · CLI `npx @openuidev/cli create`). JSON 스키마 방식 대비 토큰 · 지연 비교 수치는 README에 없음. "공식 코인 없음" 경고문 포함(이름 도용 토큰 존재). 실용성: 에이전트 응답을 채팅 텍스트가 아닌 대시보드/폼으로 보여줘야 하는 웹앱에서 컴포넌트 허용 목록 기반으로 안전하게 붙일 수 있는 후보.
+
+## [2026-12-05] 자동수집 | Asymptote-Labs/agent-beacon — 20+ 코딩 에이전트 하네스의 세션 이력을 모아 재사용 지식으로 바꾸는 메모리 레이어 (Go)
+- URL: https://github.com/Asymptote-Labs/agent-beacon
+- 도메인: ai-news
+- 스타수: 3,992(관측 2026-12-05T09:05Z · Trending Go · +82/일) · MIT · Go · 생성 2026-05-12 · 최신 릴리스 v1.3.68(2026-11-28) · 토픽 memory · observability · agent-security · SIEM
+- 한줄요약: Claude Code · Cursor · Codex · OpenCode · Cline 등 20+ 하네스의 세션(프롬프트 · 응답 · 도구 호출 · 명령 · 편집 · 승인 · MCP 활동 · 토큰)을 JSONL로 수집해 정확히 재생하고, 그중 유용한 작업 흐름 · 수정 · 디버깅 패턴을 검토된 지식으로 승격해 MCP/Agent Skills로 다음 에이전트가 조회하게 한다. brew · deb/rpm(체크섬 검증 설치 스크립트) · MDM · CI 설치 경로 제공. ⚠️ **대화형 설치는 beacon.sh 로그인 후 Beacon Cloud가 기본 선택**(Local은 명시적 opt-out) — 로컬 전용을 원하면 설치 단계에서 직접 골라야 함(README 원문 확인). 지식 승격 품질에 대한 정량 평가 없음. 실용성: 볼트 [[에이전트-메모리-레이어]] 계열 — 여러 하네스를 섞어 쓰는 환경에서 세션 감사 로그 겸 메모리로 시험해 볼 만하나, 세션 전문(자격증명 포함 가능)을 수집하므로 클라우드 기본값을 반드시 끌 것.
+
+## [2026-12-05] 자동수집 | weave-os/router — 요청마다 모델을 고르는 Anthropic/OpenAI/Gemini 호환 라우터 (HMM 분류기 · 자체 호스팅 가능)
+- URL: https://github.com/weave-os/router
+- 도메인: ai-news
+- 스타수: 5,709(관측 2026-12-05T09:05Z · Trending Go · +13/일) · Apache-2.0 · Go · 생성 2026-04-27 · 최신 릴리스 router-v0.2.39(2026-11-20)
+- 한줄요약: Claude Code · Codex · Copilot · OpenCode · pi 앞에 붙는 프록시로, HMM 분류기 정책이 요청별로 활성 모델 중 하나를 선택(스트리밍 · 도구 호출 · 비전 지원). `npx @weave-os/router --claude`로 호스팅판 연결, Docker + Go 1.26 + Postgres로 자체 호스팅(OpenRouter 키 예시). 레포 설명의 "비용 40–70% 절감"은 마케팅 문구지만 **bench/README에 지는 결과까지 공개**: Atlas QnA 라우터 47.6% vs 단일 모델(Sol) 53.2%(청구 $262 vs 정가 $445), Terminal-Bench 4 라우터 24.6% vs Sol 30.3%(p=0.29, $399 vs $633), OpenRouter auto-beta와는 60.1% vs 60.9% 동률(Δ −0.8pp, CI −8.2~+6.6). 즉 **"싸지만 최상위 단일 모델보다 약간 낮음"**이 저자 스스로 낸 수치. 라우터 청구 비용 재현에는 Weave 분석 키 필요(자체 한계 명시). 실용성: 비용 민감한 에이전트 운영에서 품질 하락 폭을 감수할지 판단할 근거가 공개된 드문 라우터 — 자체 호스팅판으로 실측 가치 있음.
+
+## [2026-12-05] 자동수집 | AnyFlow 2.0: 같은 학생 상태에 궤적 · 분포 지도를 함께 거는 데이터 없는 확산 증류 — 5.6B–33B · 4스텝 (arXiv 2612.05524)
+- URL: https://huggingface.co/papers/2612.05524
+- 도메인: ai-news
+- 업보트 45(12-04 페이지 6위, 관측 2026-12-05T09:10Z) · 소속 NVIDIA · 저자 18명 · 코드 링크 없음(프로젝트 페이지 nvlabs.github.io/AnyFlow/2.0) · 게재 2026-12-03
+- 한줄요약: 소수 스텝 확산 증류에서 궤적 지도(교사 속도 회귀)와 분포 지도(가짜 점수)를 **같은 on-policy 학생 중간 상태**에 동시에 적용(DTR)하고, 가짜 점수를 파라미터화해 분포 섞임을 줄인 단일 단계 증류. **표 7(Wan2.1-T2V-14B, 4 NFE)**: VBench Overall 85.02 — 데이터 없는 방법 중 최고(PDD 84.73 · SMD 84.84)지만 **데이터 사용 AnyFlow 1(85.06)과 Semantic(82.25 vs 81.34)에서는 짐**, 대신 다양성(V-JEPA2 L2 25.41 vs 22.55)은 큰 폭 회복. **표 9 월드모델(H3 계열 SolarWM)**: 양방향 정제 단계 Orbia Overall 76.37로 32스텝 교사(68.33)보다 높음, 인과 학생 단계에서는 Persistence · 3D 일관성이 AnyFlow 1보다 낮은 행도 표에 공개. 한계 절에 "보조 가짜 점수 온라인 학습으로 학습비용 증가 · 1–2 NFE 미검증" 명시. 초록의 "state-of-the-art **data-free**" 한정어가 표와 일치(볼트 [[한정어-탈락]] 회피 사례 후보). 실용성: 영상 생성 4스텝 가속 레시피 참고용 — 코드 미공개라 당장 재현 불가([[선언된-구현체-공백]] 후보).
+
+## [2026-12-05] 자동수집 | USDCraft v2: 코딩 에이전트가 부품별 물리 타입(강체 · 로드 · 셸 · 볼륨)으로 시뮬레이션용 일상 물체를 만들고, 고친 내용을 하네스에 누적 (arXiv 2612.03411)
+- URL: https://huggingface.co/papers/2612.03411
+- 도메인: ai-news
+- 업보트 41(12-04 페이지 7위, 관측 2026-12-05T09:10Z) · 소속 NVIDIA(NVlabs) · 코드 https://github.com/NVlabs/USDCraft(★106) · 게재 2026-12-02
+- 한줄요약: 에이전트가 물체를 "부품 프로그램"으로 작성(부품마다 강체/로드/셸/볼륨 타입 + 커플링)하고, 시뮬레이션 실패를 고칠 때마다 그 수정을 **안정성 규칙 · 시뮬레이션 없는 정적 검증 · 시뮬레이션 내 검증** 3모듈에 남겨 이후 모든 물체 생성을 개선하는 자기개선 루프. 신규 벤치 DailyAct(60물체 · 짜기 · 열기 · 당기기 · 걸기 · 접기 · 늘리기 등). **표 3**: 변형체(52) Action SR **90.0%** vs 차선 PhysAg3D 50.1% · 원작 USDCraft 17.7%, 강체(8) 100%, 물체당 7.6분 · $0.92(PhysAg3D 40분 · $9.73). 물리 품질 점수는 Claude Opus 5.5가 1–5점 채점(자동 판정 한계). **표 7 실로봇 전이**(시뮬 데이터만 학습): 수건 접기 UR7e 시뮬 90% → 실물 75%, 로프 정사각형 만들기 PiPER 80% → 65%, USB 건네기 100/95% → 85/80%. 표 16에 방법별 시간 · 턴 한도 공개, 한계 절에 "그리퍼 충돌 기하 영향 미평가" 명시. 실용성: 로봇 학습용 변형체 에셋 자동 생성 — 시뮬→실물 하락 폭(15pp 내외)까지 공개된 실측 레퍼런스.
+
+## [2026-12-05] 자동수집 | EviPilot: 정적 시각 질문만으로 RL해도 도구를 쓰는 체화 에이전트 실행 능력이 오른다 — 코드 하네스 기반 VLM (arXiv 2612.05163)
+- URL: https://huggingface.co/papers/2612.05163
+- 도메인: ai-news
+- 업보트 38(12-04 페이지 8위, 관측 2026-12-05T09:10Z) · 소속 XPeng Robotics(xpeng-robotics) · 저자 10명 · 코드 링크 없음(프로젝트 페이지만) · 게재 2026-12-03
+- 한줄요약: VLM에 영속 Python 워크스페이스(지각 · 공간 도구 조합 · 중간 결과 재사용)를 주고, SFT 콜드스타트 + 검증 가능한 정답 보상 RL로 학습 — **시뮬레이터 롤아웃 없이** 정적 시각 질문으로만 사후학습했는데 폐루프 체화 과제로 전이. **표 2(오프라인 12벤치 평균)**: 73.44 vs 같은 하네스의 기반 Qwen3.6-35B-A3B 62.40 · 하네스 없는 Direct GRPO 64.85, 단 MindCube 84.95 < SpatialAxiom-35B 88.95 · Video-MME 76.15 ≈ Direct GRPO 76.19로 전부 이기진 않음. **표 5 VIGIL**: 50.5 vs 기반 39.5(VIGIL 전용 RL 추가 시 55.4), 상태 검증(SV)은 기반 하네스 없는 96.0보다 낮은 92.8. **표 7 EmbodiedBench**: EB-ALF 70.7(기반 61.3) · EB-HAB 63.7(53.3). 절제(w/o RL · w/o SFT)도 표에 공개. 실용성: "로봇 시뮬 없이 VQA 데이터로 도구 사용 정책 학습" 경로의 근거 — 코드 미공개라 재현은 대기.
+
+## [2026-12-05] 자동수집 | GPL(Grounded Policy Learning): 화면을 안 보고 "그럴듯한" 행동을 하는 컴퓨터 사용 에이전트를 반사실 화면 쌍으로 교정 — 1K 시연으로 OSWorld +10.4pp (arXiv 2612.04357)
+- URL: https://huggingface.co/papers/2612.04357
+- 도메인: ai-news
+- 업보트 34(12-04 페이지 9위, 관측 2026-12-05T09:10Z) · 소속 KAIST AI · 저자 4명 · 코드 https://github.com/yanghyeonseo/GPL(★3) · 게재 2026-12-02
+- 한줄요약: 사람 시연 모방학습은 거의 모든 행동이 의도대로 성공하므로 에이전트가 **현재 화면 없이 지시+이전 행동만으로 다음 행동을 예측**하게 된다는 진단. 지시 · 이전 행동은 그대로 두고 화면 설명 한 문장(이전/다음 화면 묘사로 교체) 또는 UI 요소 하나(다른 스크린샷에서 가져옴)만 바꾼 반사실 쌍으로 선호 학습(DPO+mDPO). 신규 지표 CUASense SSI(화면만 바꿨을 때 행동이 얼마나 바뀌는가). **표 1 OSWorld-Verified**: Qwen3.5-9B 37.6 → **48.0**, UI-Venus-2-9B 63.6 → 68.3 — 단 **UI-Venus OS 범주는 75.0 → 70.8(−4.2)로 하락**(표에 명시), 비교 기준 Claude Opus 5 83.4 · Kimi K2.6 73.1과는 격차. 표 17 일반 벤치 변화 −0.9~+0.2(능력 보존), 표 13 3회 반복 평균 · 표준편차 공개, 부록 F 한계(9B 두 모델 · OSWorld 그리디만 평가 · 화면 설명 주석자 의존). 실용성: 적은 데이터(1K 궤적)로 소형 CUA의 "화면 무시" 결함을 줄이는 학습법 — 레포 ★3로 구현 성숙도는 낮음.
+
+## [2026-12-05] 자동수집 | PrismGuard: 판결 대신 구조화된 위험 신호 — 도구 사용 에이전트 런타임 가드, 디코딩 0토큰 · 평균 133ms (arXiv 2612.06137)
+- URL: https://huggingface.co/papers/2612.06137
+- 도메인: ai-news
+- 업보트 32(12-04 페이지 10위, 관측 2026-12-05T09:10Z) · 소속 SparkShieldLab · 저자 13명 · 코드 링크 없음 · 게재 2026-12-03
+- 한줄요약: 확정된 이력을 "작업 의도(사용자 목표 · 제약)"와 "실행 환경(진행 · 출처 태그된 관측)" 두 필드로 요약하는 상태 추적기 + 대기 중인 도구 호출을 유형별 안전 질문과 함께 한 번의 순전파로 채점하는 Signal Guard(답변 옵션 병렬 채점, 생성 토큰 0) + 결정적 규칙 결합. 운영자가 재학습 없이 차단 강도 조정 · 새 질문 추가 가능. **표 2 오프라인 4벤치**: F1 89.37 · 85.33(STAC, AR-Multi 33.96) · 88.94 · 91.02. **표 5 폐루프(AgentDojo, Qwen3.6-35B-A3B)**: 공격 성공률 36.58% → **8.26%** · 정상 작업 유지 89.41% · 판정 133ms — 단 **StepGuard(0.22%) · TS-Guard(0.87%) · ShadowMem(0.00%)이 공격 성공률은 더 낮음**(대신 정상 작업 69.41 · 74.12 · 18.82%로 크게 손상, 판정 697ms–15.3초). 초록은 "무방비 대비 감소"와 유용성만 서술하고 경쟁 가드 대비 ASR 열세는 표에만 있음 → 🟡 [[자기제한-명시]] 판정 요청. 실용성: 보안-유용성 트레이드오프를 운영자가 규칙으로 조절하는 설계 참고용 — 코드 미공개.
+
+## [2026-12-05] 자동수집 | Qwen/Qwen4-35B-A3B — Qwen4 오픈 시리즈 첫 공개: 35B MoE(활성 3B) · 선형+희소 어텐션 하이브리드 · 1M 컨텍스트 · 비전 입력
+- URL: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- 도메인: ai-news
+- 다운로드수: 원본 33,535(30일, 관측 2026-12-05T09:12Z) · **순위 기준 unsloth/Qwen4-35B-A3B-GGUF 3,578,373**(원본의 약 107배 — 비공식 재포장, Ming-Image 선례대로 순위는 재포장 · URL은 원본) · 좋아요 4,614 · **트렌딩 1위**(trendingScore 4,164) · Apache-2.0 · 생성 2026-12-03 · 공식 FP8 레포 별도(18,379)
+- 한줄요약: 35B 총 / 3B 활성(+ n-gram 임베딩 20B · MTP 2B 별도) MoE, 40층 = 10 × (Gated DeltaNet 선형 어텐션 3층 + Qwen Sparse Attention 1층, 2048토큰 예산), 전문가 256개 중 8+1 활성, 네이티브 1,048,576 컨텍스트, 비전 인코더 포함. `reasoning_effort` xhigh/high(기본)/low/off 4단계. **카드 차트(이미지 직접 판독, 4모델 비교)**: DeepSWE 61.8(Qwen3.8-Flash-Next 58.7 · Qwen3.8-27B 42.2 · Inkling2 Mini 48.2) · NL2Repo 51.7 · AutomationBench-AA 57.9 · HealthBench Pro 47.4 · VideoIndex 52.9에서 1위. **지는 항목도 차트에 그대로**: Terminal Bench 4.1 21.2 < Flash-Next 24.2 · FrontierCode-AA 16.1 < 27.1 · APEX-Agents 59.0 < 61.0 · Briefcase Elo 1486 < 1567 · Work360 42.9 < 43.7 · GPQA 86.9 < Flash-Next 91.7 · 27B 89.2. Work360은 자체 벤치. 공개 2일 만에 파생(abliterated · Heretic · Uncensored · MLX · Strata 양자화 팩 등) 10개 이상이 트렌딩 80위 안에 진입. 실용성: 볼트 보유 [[Qwen3.8-27B]]보다 에이전트 코딩 대폭 상승(DeepSWE +19.6) · 활성 3B라 로컬 GGUF 실행 현실적(Strata 팩 기준 6GB GPU부터) — local-llm 기본 모델 교체 후보 1순위.
+
+## [2026-12-05] 자동수집 | openbmb/MiniCPM5-15B-A2.5B — 온디바이스 에이전트용 15B MoE(활성 2.5B), 수학 · 코딩 강세 · 롱컨텍스트 약세
+- URL: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+- 도메인: ai-news
+- 다운로드수: 원본 3,773(30일, 관측 2026-12-05T09:12Z) · **순위 기준 공식 openbmb/MiniCPM5-15B-A2.5B-GGUF 55,717**(원본의 14.8배 — Kolibri 선례: 순위는 공식 GGUF · URL은 원본) · 좋아요 678 · 트렌딩 15위 · Apache-2.0 · 생성 2026-11-18 · 수정 2026-12-03
+- 한줄요약: 휴대폰 · PC 로컬 에이전트용 MoE. iPhone 18 Pro Max 디코딩 52 tok/s(메모리 제약 없는 조건) · 전문가 프리페치 라우팅 학습. Base · Midtrain · SFT 체크포인트와 GGUF · MLX · GPTQ · DSpark 드래프트까지 공개. **카드 표(자체 평가 위주, 11모델)**: 평균 64.4로 Qwen3.6-35B-A3B(59.9)보다 높음 — AIME 2026 95.8 · HMMT Feb 2026 90.0 · IMO-ProofBench 64.1(Qwen3.6 28.0) · LiveCodeBench v6 82.1 · SWE-Bench Verified 68.4 · Terminal-Bench v2.1 50.2 · AutomationBench 26.2. **Qwen3.6-35B-A3B에 지는 행**: MMLU-Pro 83.5 < 84.7 · **LongBench v2 128K 51.1 < 59.4** · GraphWalks 128K 92.3 < 96.0 · IFBench 64.3 < 66.7 · MultiChallenge 53.5 < 56.1 · NL2Repo 27.3 < 29.2 · QwenClaw 52.0 < 53.4. CMO 2026 공식 금메달(123/126) 주장, IMO 2026 32점은 **자체 채점**(재현 하네스 공개). 실용성: 저메모리 로컬 에이전트(수학 · 코딩) 후보 — 긴 문서 처리는 같은 급 Qwen보다 약하다는 점을 표가 스스로 보여줌. 오늘 공개된 Qwen4-35B-A3B와 직접 비교는 카드에 없음.
+
+## [2026-12-05] 자동수집 | Amazon-FMR/Ergo — 아마존 첫 오픈 가중치 코딩 · 에이전트 모델: 1.1T MoE(활성 55B) · 1M 컨텍스트 · MXFP4 626GB
+- URL: https://huggingface.co/Amazon-FMR/Ergo
+- 도메인: ai-news
+- 다운로드수: 17,772(30일, 관측 2026-12-05T09:12Z · MXFP4 레포) · BF16 레포 3,065 별도 · 좋아요 2,279 · 트렌딩 2위(trendingScore 1,876 — 12-03 1위 · 12-04 2위에 이어 3일 연속 상위) · 자체 라이선스(Amazon Ergo Open-Weights License) · 생성 2026-11-23 · 공개 2026-12-01
+- 한줄요약: 256 전문가 중 8+1 활성, 텍스트 전용(이미지 불가), 항상 추론 모드(추론 강도 고정). Bedrock $1/$3 per 1M 토큰 · 400+ tok/s, 자체 호스팅은 SGLang · vLLM 첫날 지원(MXFP4 626GB · MXFP8 1.17TB · BF16 2.22TB). **카드 표(오픈 가중치 비교)**: 자체 벤치 FMR-Bench AI SWE 65.4(Kimi K3.1 Pro 58.6) · Ultra Long Horizon 20.5 · FrontierSWE v2 31.5로 1위 — 그러나 **공개 벤치는 다수에서 Kimi K3.1 Pro에 짐**: DeepSWE 74.2 < 77.9 · Terminal-Bench 4.0 46.2 < 63.3 · ProgramBench 23.5 < 24.1 · TB Science 21.3 < 35.7 · FrontierML 24.5 < 29.6 · AutomationBench-AA 70.0 < 73.3 · GDPval-AA 86.2 < 89.0(Inkling 2 Small 88.4 · GLM 5.3 87.4보다도 낮음) · Briefcase Elo 1615 < 1672. "1위"는 자체 벤치에서만. 한계 절에 "첫 시도 정확도는 최강 폐쇄 모델에 뒤짐 · 일반지식/과학추론 상대 점수 낮음" 명시. 라이선스: 상업 이용 · 재배포 허용, **MaaS 사업자 연매출 2천만 달러 초과 시 별도 계약** — 지역 제외 조항은 없음(원문 확인). 실용성: 개인 하드웨어로는 불가(626GB) — Bedrock API 저가 코딩 모델 후보, 오픈 가중치 최강 코딩 모델은 표상 여전히 Kimi K3.1 Pro.
+
+---
+
+### 🔧 수집기 자기보고 — 12-05
+
+- 🕘 관측 시각 **2026-12-05T09:01–09:20Z**(서버 시각 = UTC). raw.md 수정 전 `raw.md.bak.20261205` 백업. 수정 전 대기 항목 `^- URL:` = **11(12-04 자동수집분 미처리 — 12-04 ingest가 09:08에 먼저 돌아 "대기 없음" 기록, 수집기는 09:20 종료)** → 그대로 두고 아래에 추가, 기존 내용 삭제 · 수정 0. 🟡 [[크론-덮어쓰기-소실]] 계열 타이밍 역전: ingest 크론이 수집 완료 전에 실행되면 당일분이 하루 밀림 — 크론 간격 조정 검토 요청.
+- **GitHub (5건)**: 종합 + 언어별 6개 Trending 87개(중복 제거) → 볼트 전체 `.md`의 `github.com/<owner>/<repo>` 대조 → 미보유 64개 중 AI/ML 본업 ★1,000 이상을 **오늘 증가 순**으로 5개 선정(ui-ux-pro-max-skill +611 · ohmygame +266 · openui +231 · agent-beacon +82 · weave-os/router +13). 판정 1 이후 처음으로 5슬롯 전부 충원.
+  - 제외: **meta/astryx**(★34,966 +243)는 볼트 [[astryx]]가 `facebook/astryx`로 보유 — 조직명 변경으로 URL 대조에서 미보유로 잡힘(이름 검색으로 걸러냄). Editkin(★804) · antumi(★916)는 스타 기준 미달. 강의(nn-zero-to-hero · RAG_Techniques · ML-For-Beginners · llm_engineering · aie-book · Python-100-Days 등) · 오래된 모델 레포(Qwen3-VL · dinov2/v3 · vosk-api) · 일반 SW(bitcoin · duckdb · helm · lazygit · fframes 등) 제외, 기존 제외 ed-donner/undercover ★154.
+  - 🟡 판정 대기 보류: **BitterSecurity/Decepticon**(★7,366 · "레드팀용 자율 해킹 에이전트" · Apache-2.0) — 12-04 artex-global 판정 요청(공격 도구 수록 범위)이 아직 미회신이라 수록하지 않음. 결론 나면 다음 배치에서 처리. **elder-plinius/OBLITERATUS**(★10,092 · 안전 거부 제거 도구)는 볼트 소스 2쪽에서 이미 언급 — 독립 페이지 필요 여부 판단 요청. MrNeRF/LichtFeld-Studio(★4,085 · 3DGS 편집기 · +5/일)는 slam-3dgs 후보로 다음 후보 이월.
+  - 🟡 ui-ux-pro-max-skill: 최신 릴리스는 08-13이지만 오늘까지 커밋 지속 → 무트리거 재부상(판정 3) 비해당으로 판단. ★158,934에 비해 정량 근거 0건이라 볼트에서 [[계수기-배수]] 관점 검토 환영.
+  - 릴리스(오늘 Trending 중 볼트 보유 23개, releases.atom, 12-04T09:00Z 이후): TradingAgents v1.0.2 · multica v0.14.1 · magnitude cli 0.3.17 · orca v1.4.290–291(패치), vllm v0.35.0rc1(프리릴리스) → **트리거 성립 0건**. 전일까지 쓰던 62개 누적 목록이 아니라 오늘 Trending 보유분만 확인한 점은 범위 축소(다음 배치에서 누적 목록 복원 권장).
+- **HF 데일리 페이퍼 (5건)**: **12-05(토) 페이지 0편**, 12-04 페이지(78편) 상위 5편은 어제 수록 완료 → **12-04 페이지 6–10위** 수록(업보트 45 · 41 · 38 · 34 · 32, 볼트 arXiv ID 대조 0건). 5편 모두 arXiv HTML 본문 표 열람(AnyFlow2 표 7 · 9 + 한계 · USDCraft v2 표 3 · 7 · 16 + 한계 · EviPilot 표 2 · 5 · 7 · GPL 표 1 · 17 + 부록 F · PrismGuard 표 2 · 5).
+  - 🟡 [[자기제한-명시]] 후보: **PrismGuard** 초록이 무방비 대비 ASR 감소만 서술, 경쟁 가드 3종보다 ASR이 높다는 점은 표 5에만 — 반대(표현 선택형) 판정 요청 · **GPL** UI-Venus OS 범주 −4.2를 표에 명시 + 부록 F 한계 3항(긍정 후보) · **USDCraft v2** 시뮬→실물 하락 표 7 + 한계 절(긍정 후보) · **AnyFlow 2.0** "data-free" 한정어 유지(데이터 사용 AnyFlow 1에 Overall 0.04 짐 — 한정어가 정확히 그 경계를 지킴) → [[한정어-탈락]] 회피 사례 후보.
+  - 편중 기록: NVIDIA 2편(AnyFlow 2.0 · USDCraft v2), 에이전트/체화 3편 — 업보트 순위 그대로 따름. 코드 미공개 3편(AnyFlow 2.0 · EviPilot · PrismGuard) → [[선언된-구현체-공백]] 관찰 대상.
+  - 다음 후보: 12-04 11위 이하 WBench-Long(31) · Divide and Accelerate(28) · Rethinking Active Perception(27) · DR Tulu 2(25), 이월 EmbodiVerse · WeGen2 · Neso · WAMderer · PrevisWorld.
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색)를 30일 다운로드 순 정렬.
+  - ✅ **12-04 역전 해소**: 어제 "다운로드 집계 대기"로 남긴 트렌딩 1위 Qwen4-35B-A3B가 하루 만에 unsloth GGUF 3.58M으로 다운로드 1위 진입 → 수록. 원본(33,535) 대비 **약 107배** — [[원본-파생-역전]] 사례(재배포형, 비공식 재포장) 후보. Ergo도 트렌딩 2위 · 다운로드 순 4위(Strata 제외 후 3위)로 수록.
+  - 제외: Qwen4 파생 — OpenUncensored Uncensored-GGUF(527,668) · synthetic0x Heretic-GGUF(289,083) · orcarouter abliterated-GGUF(81,066) · AtomicChat Uncensored-GGUF(63,594) · mlx-community oQ4e(23,133) · SC117 UD-GGUF(17,081) · unsloth MLX-4bit(14,541) — 오늘 원본 수록에 따라 판정 4. **strata-engine/Qwen4-35B-A3B-Strata(24,564)는 카드 `base_model_relation: quantized` 양자화 팩이라 판정 4로 제외**(단, 36프롬프트 5,760토큰 기준 원본 대비 다음 토큰 일치율 Ultra 97.6% · Balanced 96.8% · Compact 89.3%를 공개 — 양자화 품질 공개 모범 사례로 기록). Inkling-2-Mini 파생(ISTA-DASLab 303,708 · oracomputing 24,306 · orcarouter 38,415) 판정 4, caveman-so/caveling-2-mini-GGUF(164,575)는 12-04 판정 요청 미회신이라 동일하게 제외.
+  - 🟡 **MiniCPM5 공식 GGUF가 원본의 14.8배** — Kolibri 선례(공식 GGUF 순위 · 원본 URL) 적용.
+  - 다음 후보: PaddlePaddle/PaddleOCR-VL-1.8(14,489 · 08-31 생성 · 12-03 수정 — 수정 내용 미확인) · google/cellgemma-e4b(11,348) · ibm-granite/granite-docling-v2-2b(9,540) · mistralai/Mistral-Multimodal-Embed-1B(6,338) · InfiX-ai/InfiX-V1-base(4,550) · nvidia/Nemotron-Labs-Image-30B-A3B(4,168) · google/medgemma-2-26B-A4B-it(2,280 · 트렌딩 12위) · black-forest-labs/flung-8b(223 · 12-04 생성 · CC BY-NC · 트렌딩 27위).
+- 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: local-llm 후보 = Qwen4-35B-A3B · MiniCPM5 · weave-os/router, video-saas 후보 = AnyFlow 2.0 · ohmygame(에셋 · 게임), slam-3dgs/로보틱스 = USDCraft v2 · EviPilot, 에이전트 보안 = PrismGuard · agent-beacon.

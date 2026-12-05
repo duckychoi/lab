@@ -2379,6 +2379,36 @@
    "width": 400,
    "height": 200,
    "color": "5"
+  },
+  {
+   "id": "b1204-local-llm-hdr",
+   "type": "text",
+   "text": "## 🆕 2026-12-04 배치 local-llm 2 — Recurloop(\"생략 ≠ 과대\" 첫 판정례 · FLOP 2.39× ↔ 처리량 1/7) · ERNIE-5.5-Flash-Preview(280B MoE 중간 체크포인트 선제 고지)",
+   "x": 60,
+   "y": 29530,
+   "width": 940,
+   "height": 160,
+   "color": "5"
+  },
+  {
+   "id": "b1204-local-llm-1",
+   "type": "file",
+   "file": "wiki/sources/Recurloop.md",
+   "x": 60,
+   "y": 29750,
+   "width": 400,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "b1204-local-llm-2",
+   "type": "file",
+   "file": "wiki/sources/ERNIE-5.5-Flash-Preview.md",
+   "x": 500,
+   "y": 29750,
+   "width": 400,
+   "height": 200,
+   "color": "4"
   }
  ],
  "edges": [
@@ -3885,6 +3915,21 @@
   {
    "id": "b1203-local-llm-h4",
    "fromNode": "b1203-local-llm-hdr",
+   "toNode": "b1203-local-llm-4"
+  },
+  {
+   "id": "b1204-local-llm-h1",
+   "fromNode": "b1204-local-llm",
+   "toNode": "b1204-local-llm-1"
+  },
+  {
+   "id": "b1204-local-llm-h2",
+   "fromNode": "b1204-local-llm",
+   "toNode": "b1204-local-llm-2"
+  },
+  {
+   "id": "b1204-local-llm-eb",
+   "fromNode": "b1204-local-llm-2",
    "toNode": "b1203-local-llm-4"
   }
  ]

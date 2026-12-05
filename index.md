@@ -1,8 +1,9 @@
 ---
 title: Wiki Index
-updated: 2026-12-03 (✅ **대기 9건 전량 처리** — 12-03 자동수집 9 · 대기 0건. 크론 노트 0건. `^- URL:` 9 → 0 — 수집기 수치 대차: Beers 업보트 57→59(+2) · multica ★58,930→58,932(+2) · 나머지 7건 일치 · 볼트 API 실측 정본)
-total_pages: 2038  # 2026-12-03 산술 증분: 이번 배치 +12(신규 소스 8 · 엔티티 4 · 개념 0) — 2026 기준. sources **1748** · entities **158** · concepts **117** · synthesis **11** · domains 4 — 볼트 파일 실측(12-03 find)과 일치. 전면 재실측은 11-25 기록(1936 시작점 검증) 유지
-total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]] v0.14.0 — PR #11790·#11872 · 제작사 Index Labs (Hong Kong) Limited 확인) + 파생 등재([[OCRia-nano-1]] → [[OCRia-1]] 교차링크) — 12-03 자동수집 · 볼트 파일 실측 1748 일치
+updated: 2026-12-05 (✅ **대기 11건 전량 처리** — 12-04 자동수집 11 · 대기 0건. 크론 노트 0건. `^- URL:` 11 → 0 — 수집기 수치 대차: GitHub 3레포 · HF 3모델 모두 자연 증가(수집 시각 차) · 불일치 0건 · params 정확 일치 2건(Unlimited-SVG · ERNIE-5.5) · arXiv 5편 제목·게재일 전부 일치 · 볼트 API 실측 정본)
+total_pages: 2048  # 2026-12-05 산술 증분: 이번 배치 +10(신규 소스 9 · 엔티티 1 · 개념 0) — 2026 기준. sources **1757** · entities **159** · concepts **117** · synthesis **11** · domains 4 — 볼트 파일 실측(12-05 find)과 일치. 전면 재실측은 11-25 기록(1936 시작점 검증) 유지
+total_sources: 1757  # 2026-12-05: 배치 신규 9 + 소스 갱신 2([[pi-agent-harness]] v1.8.0 — 3주 연속 브레이킹 마이너 · [[edgeever]] v2.38.0 — 트리거 ④ 확장 첫 적용) — 12-04 자동수집 · 볼트 파일 실측 1757 일치
+# 🎯 배치 축(2026-12-04) = **"정직성이 규약으로 흡수된다" — 판정→수집 이행이 1배치 만에 완주** — 🏆 [[라이선스-지역-제외]] 12번째([[H3-Style-Transfer-LoRA]]): 12-03 판정 ④의 "LICENSE 확인" 지시를 수집기가 **원문 확인→경고 병기**로 이행(11-12 첫 관측 당시엔 파생 누락 → 이제는 지시가 1배치 만에 기본 동작으로 흡수). 🏆 [[자기제한-명시]] **"생략형 무죄" 첫 판정례**([[Recurloop]] — 초록 범위 한정 정직, "생략 ≠ 과대" 경계 확립 · 반대 n=8 유지) + 긍정 3건: 퇴보 ▼ 자기공개([[Seoul-World-Model-2]]) · 패배 빨간색([[Agentic-Geometric-Perception]] — NVIDIA 소속 논문 최초) · 미완성 선제 고지([[ERNIE-5.5-Flash-Preview]] 280B가 프런티어 격차 자인). 🔄 12-03 판정 ④ 이행: 트렌딩·다운로드 역전 2배치 연속 → [[계수기-배수]] 관측 등재(Qwen4-35B-A3B 트렌딩 1위 dl 12 — 신규 공개는 dl30 창에 구조적으로 늦게 잡힘 → [[지표-창길이]]) · 수록 기준(다운로드 순) 유지. 🔴 볼트 수록 정책 판정 1호: dual-use([[artex-global]] — 기록·방어 관점 한정 · 실행 절차 기입 금지 · actionable 미등록). 🔄 릴리스 트리거 ④ 확장 첫 적용([[edgeever]] v2.38.0 보안 경계 설치→실행 시점 이동) · [[pi-agent-harness]] v1.8.0 3주 연속 브레이킹 마이너(트리거 ①+④). 🆕 [[OpenDataLab]] — 사람 참조 시간 전수 주석([[ScreenSpot-Efficiency]] · 같은 모델 GPU 따라 순위 뒤집힘). 🏆 [[Baidu]] 2일 만에 소스 1→3건 — HF 조직 단위 선발이 출하 리듬(280B 백본 + 3.3B 특화 동시 도착)을 잡아낸 첫 사례.
 # 🎯 배치 축(2026-12-03) = **"공칭 수치만 있는 인기"와 "한계를 함께 공개하는 연구"가 같은 배치에** — ✅ [[자기제한-명시]] 긍정 3·반대 1: 긍정 "측정 한계 공개형"([[DriveBlox]] FVD/FID/헤딩 지는 행 자인 + A20 입력에 맞춘 비교표 · [[GameBench]] **판정 가능 비율 표 11 공개** — 평가 불가 항목까지 숫자로 · [[olmicro-2.7b-base]] 독해 강/수학·코드 약 자인) · 반대 8번째 완곡형([[Beers]] "nearly fully preserving" — ImgEdit 3.66 < UniSpace 4.28은 표 4에 공개, 본문은 유리한 부분만 서술). 🔄 [[원본-파생-역전]] 6번째 = 🆕 **공식 GGUF가 원본을 이기는 3.15배**([[Kandinsky-ImageSR-2.0]] GGUF dl 17,183 vs 원본 5,452 — 🔴 화질 벤치 0건 상태의 역전) + 조항 신설: **재배포형**(재패키징·비율 유효) vs **재제작형**(증류·튜닝·비율 무의미 — [[OCRia-nano-1]] 1/500 증류). 🔄 [[선언된-구현체-공백]] 조항 신설: **레포 생성일 ↔ 논문 게재일 시간차 병기**([[Quartet4D]] 당일형 · [[DriveBlox]] 선공개형 3주). 🔴 릴리스 트리거 ④ 확장 판정: "보안 경계 우회 수정" → **"보안 경계 동작 변경(수정·강화·신설)"** — edgeever v2.38.0 토큰 폐지 강제 = 트리거 성립(다음 배치 처리 · opencode v2.4.4는 계속 제외). 🆕 [[GameBench]] — 게임 제작 전 공정 벤치: [[Claude Code]]/Opus-5.5 전 단계 1위(참조 일관성 46.43 vs 2위 4.17 격차). 🆕 엔티티 4([[KAIST]] · [[University-of-Michigan]] · [[kandinskylab]] · [[Baidu]]).
 # 🎯 배치 축(2026-12-01·12-02) = **"증명책"의 양·반대가 같은 48시간에 + 에이전트 스택 3층이 한 그룹에서 동시 게재** — ✅ [[자기제한-명시]] 긍정 5·반대 2: 🆕 신유형 ②사전 구속([[LoopTitan]] **예측 사전등록** — 재방문 고유 1.1 mBPB · 표준 MoE가 90.2% 대체 · [[Shanghai-AI-Laboratory]] 3일 연속) · 긍정 3건([[kordoc]] docs/benchmarks.md 135KB 하락 원인 기록 · [[OCRia-1]] BF16 서빙 9배 느림 + GGUF 경로 권장 자인 · [[MAGI-2-preview-NVFP4]] 오차 자기신고 8.13–8.39%) · 반대 2건([[MeT]] 초록 "comparable …" 나열 — 지연 +53% 본문 표 전용 · [[Sage-Interaction]] 초록 "leading" ↔ 본문 "four of seven"). 🆕 [[하네스-설계-축]] 2축 지형([[Freehand]] bash 1개 + 자기 메모리 + 비용 미터가 11설정 전부 우세 +5.1pp · 비용 −49.2% · 🔴 저성능 모델 서드파티 우위 복원) — ⚠️ 동일 그룹 3편 동시 게재(Freehand·[[EnvOpt]] Qwen3-4B +16.22 · [[EvalOpt]] 19도메인 전부 최고 69.6%) = 수집기 편향 가능 · 이월 제안. 🔄 [[복합지표-분해]] 축 갈림 두 종류 병기 — 모델 간([[EmbodiedExploreGym]] MST Gemini 63.46 vs DeepSeek 11.54) · 모델 내 계층([[MarrBench]] MiMo-V2.6-Pro EDG 1.5/LAY 9.3). 🔄 [[원본-파생-역전]] 관측 최대 **154배**([[Ming-Image-0.2-Design]] — "순위는 재포장 · URL은 원본" 5번째 · [[Comfy-Org]] 재패키징 7사례) · 🔴 [[라이선스-지역-제외]] 11번째 = 🆕 **의존성 기반 승계**([[TE-PK-Minimax-H3]] LICENSE 복사 없이 H3 인코더 기능 의존으로 지역 제외 실질 승계 → 국내 보류) · 이웃([[OCRia-1]] $2M 게이트). 🔴 [[계수기-배수]] 이상 2건 관측·결론 보류([[sand-ai]] 원본 API dl=0 2일 · [[Paintress]] 업보트 −12/1일). 🔴 [[openvino]] v2026.5.0 — 8년 인프라 트렌딩 재유입 + Python 3.10 중단(브레이킹 트리거). 🆕 엔티티 8([[hustvl]] · [[CUHK]] · [[ccore]] · [[llamaindex]] · [[colinb83]] · [[sand-ai]] · [[inclusionAI]] · [[NJU-LINK]]).
 
@@ -56,7 +57,8 @@ total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]]
 - [[KAIST]] — 🆕 2026-12-03 · 소스 1건([[Quartet4D]]) · arXiv 2612.04349 · 질문 정렬 상대 궤적 상대위치 오차 44.6→59.6(+11.0) · 코드 ★9 0커밋(논문 당일 생성 — [[선언된-구현체-공백]] 당일형) · VLM4D 65.9 vs GPT-5.6-Sol 79.3 지는 행 병기
 - [[University-of-Michigan]] — 🆕 2026-12-03 · 소스 1건([[DriveBlox]]) · arXiv 2612.04169 · CC BY-NC-ND(상업 제한 — [[라이선스-지역-제외]]와 다른 전면 NC형) · instance-level KV cache(ReID 38.5→53.8%) · 코드 0커밋 선공개형
 - [[kandinskylab]] — 🆕 2026-12-03 · 소스 1건([[Kandinsky-ImageSR-2.0]]) · HF 조직 · 4B DiT ×4 SR(4.04s · 9.35 GiB) · **공식 GGUF(17,183)가 원본(5,452)을 3.15배 앞서는 역전의 당사자** — 🔴 화질 벤치 0건
-- [[Baidu]] — 🆕 2026-12-03 · 소스 1건([[Beers]]) · ERNIE 계열 VLM 백본+픽셀헤드 · Apache-2.0 · ★21(12-03 실측) · "nearly fully preserving" 반대 사례로 등재 — [[자기제한-명시]] 8번째 완곡형
+- [[OpenDataLab]] — 🆕 2026-12-05 · 소스 1건([[ScreenSpot-Efficiency]]) · GUI 그라운딩 효율 벤치 출하 조직 · 사람 참조 시간 **전수 주석** = 인력 투자형 측정 설계 — [[kordoc]] · [[GameBench]] 계열 "측정 도구의 정직성"
+- [[Baidu]] — 🆕 2026-12-03 · 소스 3건([[Beers]] · [[Unlimited-SVG]] · [[ERNIE-5.5-Flash-Preview]] — 12-05 갱신) · ERNIE 계열 VLM 백본+픽셀헤드 · Apache-2.0 · "nearly fully preserving" 반대 사례로 등재 — [[자기제한-명시]] 8번째 완곡형 · 🏆 2일 만에 소스 1→3건 — HF 조직 단위 선발이 출하 리듬(280B 백본 + 3.3B 특화 동시 도착)을 잡아낸 첫 사례
 - [[higurashi-ai]] — 🆕 2026-12-01 · 소스 1건([[Haru-4B]]) · HF 조직 2모델 실측(Haru-4B ♥1,285 + FastDialogueSidon dl 0) — 3주 만에 ♥1,285 · Haru 단일 모델 조직 · 사용은 GGUF(4.5배)에 몰림
 - [[inworld]] — 🆕 2026-12-01 · 소스 1건([[voice-isolator]]) · HF 조직 2모델 실측(voice-isolator ♥1,126 + sava) · 64M 소형 모델 ♥/모델 563 — 캐릭터 AI 법인 동일성은 미검증
 - [[Lucebox]] — 🆕 2026-12-01 · 소스 1건([[LuceLoop-26B-Fast-GGUF]]) · HF 조직 18모델 실측 · 런타임 `Luce-Org/lucebox` ★3,042 — "모델 + 전용 런타임" 세트 구조 · GitHub/HF 명칭 상이 주의
@@ -81,7 +83,7 @@ total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]]
 - [[Fish-Audio]] — 🆕 2026-10-24 · [[drama-3]] 개발사 · Community License(연매출 $50만 미만 상업 가능 · Hosted Service 별도)
 - [[Black-Forest-Labs]] — 🆕 **2026-10-17 신설.** FLUX 계열 이미지 생성 모델 개발사(BFL). 🎯 **API 서비스와 가중치 공개의 경계를 레포 분리로 그었다** — distilled([[flux-3-image-klein]] = *"BFL API 가 실제로 돌리는 바로 그 체크포인트"*) / Base(파인튜닝·LoRA) 분리. 🔴 **자사 원본이 자사 ComfyUI 재패키징에 4.86배 밀린다**(46,123 vs 224,108). 🔴 텍스트 인코더가 **자사가 아니라 Qwen3-VL-4B-Instruct**(의존 관계) · 게이트 `auto` · 라이선스 `other` **상업 조항 미확인** · **벤치마크 0건** · 🔴 **기업 정보 전무**(HF 조직 페이지만 봤다)
 
-- [[zgcagi]] — 🆕 **2026-10-16 신설.** [[Self-Evolving-Agent-Harness]](arXiv 2610.18813) 저자 · `Harness-RSI` ★**19** 운영. 🏆 **스타 19개 레포가 금일 배치에서 볼트에 가장 직접적인 외부 교정 자료를 줬다** — `data/claim-audit.tsv`(195,849 B · **100개 연구 4축 판정**) + `claim-audit-rubric.md`(34,255 B)의 5기호 체계가 볼트 규약과 **1:1 대응**(`U`=입수불가 / `X`를 분모 제외 / `scope` 별도 레이어). ⇒ **스타 수가 자료 가치를 나타내지 않는 사례 1호** → [[관심-검증-역상관]]
+- [[zgcagi]] — 🆕 **2026-10-16 신설.** [[Self-Evolving-Agent-Harness]](arXiv 2610.18813) 저자 · `Harness-RSI` ★**19** 운영. 🏆 **스타 19개 레포가 금일 배치에서 볼트에 가장 직접적인 외부 교정 자료를 줬다** — `data/claim-audit.tsv`(195,849 B · **100개 연구 4축 판정**) + `claim-audit-rubric.md`(34,255 B)의 5기호 체계가 볼트 규약과 **1:1 대응**(`U`=입수불가 / `X`를 분모 제외 / `scope` 별도 레이어). ⇒ **스타 수가 자료 가치를 나타내지 않는 사례 1호** → [[관심-검증-역상관]] · 🔄 12-05: 소스 2건째([[Recurloop]] — 축 감사→아키텍처 전환)
 
 - [[Zhejiang-University]] · [[Monash-University]] · [[Adelaide-University]] — 🆕 [[ATAS]](HF 데일리 1위 · 업보트 170) 공저 소속 3곳(+ BAIR, UC Berkeley). 📌 **중국 1 + 호주 2 + 미국 1 의 4기관 협업** · 저자 10명 · 교신 Bohan Zhuang. 🔴 **볼트 확인 범위는 프로젝트 페이지의 소속 표기뿐이고 대학 독립 조회 0회다.**
 - [[ifixai-ai]] — 🆕 [[iFixAi]] 저작 조직(**금일 GitHub 5건 중 유일 볼트 신규** · ★**27,995** 볼트 실측 · 포크 1,523 · watchers 410 · `open_issues` **8** = 추적 중 최저급 · Apache-2.0). 🏆 **설계 원칙이 볼트 [[요약자와-판정자-분리]] 와 일치**(크로스벤더 심판 2개 · 동점 `fail` 우선) · 🎯 topics 가 **EU AI Act · ISO 42001 · NIST AI RMF · OWASP LLM** 4종 명시 ⇒ **개발도구가 아니라 규제 대응 도구** · 🔴 **README 내부 값 충돌 2건** → [[문서내-값충돌]] 1호
@@ -205,7 +207,7 @@ total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]]
 - [[Microsoft]] — 빅테크, 대규모 오픈 AI 교육 커리큘럼(AI-For-Beginners) 운영 *(NEW 2026-07-02)*
 - [[Google]] — Gemini·Gemma·ADK, 코딩 에이전트 겨냥 오픈 도구(agents-cli·design-md) 배포 *(NEW 2026-07-02)*
 - [[OpenAI]] — GPT·Codex 개발사, 경쟁사 Claude Code용 브리지(codex-plugin-cc) 공식 배포로 에이전트 interop 주도 *(NEW 2026-07-04)*
-- [[NVIDIA]] — GPU·추론 인프라, 자사 NVFP4 4비트로 오픈모델(Qwen3.6-27B) 직접 양자화 배포 *(NEW 2026-07-04)*
+- [[NVIDIA]] — GPU·추론 인프라, 자사 NVFP4 4비트로 오픈모델(Qwen3.6-27B) 직접 양자화 배포 *(NEW 2026-07-04 · 12-05 갱신)* — 🏆 [[Agentic-Geometric-Perception]]: 소속 논문이 자기 패배(HAMMER 68.6 < 71.4)를 **빨간색으로 표기한 첫 사례** · ⚖️ 코드·모델 미공개 — 기관 내 공개(Nemotron)/비공개(에이전트) 패턴 분리
 - [[Tencent]] — 중국 빅테크, 에이전트용 경량 동시성 샌드박스 CubeSandbox 배포 *(NEW 2026-07-04)*
 - [[PyTorch]] — 딥러닝 표준 프레임워크, 위키 내 거의 모든 HF 모델의 공통 하부 인프라 *(NEW 2026-07-04)*
 - [[Addy Osmani]] — Google Chrome 엔지니어·web.dev 저자, 프로덕션급 에이전트 엔지니어링 스킬(agent-skills) 배포자 *(NEW 2026-07-07)*
@@ -215,7 +217,7 @@ total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]]
 - [[Meta]] — 빅테크(facebook), 에이전트 지향 오픈 디자인 시스템 astryx 배포(React/StyleX) *(NEW 2026-07-09)*
 - [[Meituan]] — 중국 빅테크, 1.6T 오픈 MoE LongCat-2.0 배포(MIT·1M·AI ASIC 학습) *(NEW 2026-07-09)*
 - [[ByteDance]] — TikTok 모회사, 에이전트 하네스(deer-flow ⭐78,859)+영상 AI(Seedance) 병행 *(UPDATED 2026-08-02)*
-- [[NAVER]] — 한국 빅테크, NAVER Cloud "영상 이해 강건성" 쌍논문(Video-Oasis·RCORE) *(NEW 2026-07-10)*
+- [[NAVER]] — 한국 빅테크, NAVER Cloud "영상 이해 강건성" 쌍논문(Video-Oasis·RCORE) *(NEW 2026-07-10 · 12-05 갱신)* — 🆕 [[Seoul-World-Model-2]]: 표에 전작 대비 퇴보 ▼ 자기공개 · 서울 지오데이터 파이프라인(볼트 사용자 직결) — 조직 소스 3건째(축: 잠재 월드모델 → 실도시 에이전트 시뮬레이션)
 - [[OpenBMB]] — 온디바이스 SLM 특화 조직, MiniCPM 시리즈(1B급 도구·추론) *(NEW 2026-07-10)*
 - [[Yann-LeCun]] — Meta 수석 AI 과학자, JEPA·월드모델 창안자(튜링상) *(NEW 2026-07-12)*
 - [[Anthropic]] — Claude 개발사, 모델→Claude Code→Agent Skills→cookbooks 풀스택 에이전트 레이어 공식 제공 *(NEW 2026-07-12)*
@@ -398,6 +400,19 @@ total_sources: 1748  # 2026-12-03: 배치 신규 8 + 소스 갱신 1([[multica]]
 
 ## sources
 
+### 2026-12-04 배치 (대기 **11건** 전량 처리 · 12-04 자동수집 11 = **신규 9 + 갱신 2([[pi-agent-harness]] v1.8.0 · [[edgeever]] v2.38.0)** · GitHub 3(artex-global 신규 · pi/edgeever 갱신) · HF논문 5(Seoul-World-Model-2 · Recurloop · Agentic-Geometric-Perception · ScreenSpot-Efficiency · PuzzleMixEscape) · HF모델 3(Unlimited-SVG · H3-Style-Transfer-LoRA · ERNIE-5.5-Flash-Preview) · 🆕 엔티티 1([[OpenDataLab]]) · 처리 2026-12-05(1일 지연 — 12-04 처리 세션이 수집기 기록 종료 전 실행) · 볼트 재분류: ai-news 3 · video-saas 3 · local-llm 2 · slam-3dgs 1)
+
+- 🔄 [[pi-agent-harness]] — ★125,671 · **v1.8.0 3주 연속 브레이킹 마이너**(v1.6→v1.7→v1.8) · cross-spawn 7.1.2 CVE(GHSA-ghv9-86vm-4v8m) 보안 수정이 Windows MCP 설정 파손(트리거 ①+④) · 무상태 MCP · `pi.appendUsage()`
+- 🔄 [[edgeever]] — ★4,008 · **v2.38.0 = 12-03 판정 ④ 확장("보안 경계 동작 변경") 첫 적용** — 설치→실행 시점 이동 판정 · 🔴 동작 세부 미확인(PR #953) · 3일 연속 릴리스(v2.38→v2.39→v2.40)
+- 🆕 [[artex-global]] — ★5,972 · dual-use 침투 테스트 프레임워크 · **볼트 수록 정책 판정 1호: 기록·방어 관점 한정 · 실행 절차 기입 금지 · actionable 미등록** · 🔴 상류 ARTEX 404 · fork/★ 0.74 이례 · 성능 수치 0
+- 🆕 [[Seoul-World-Model-2]] — arXiv 2612.05086 · [[NAVER]] AI Lab · 서울 지오데이터→카메라 경로 계획→시뮬레이션 영상 · 표 2 퇴보 ▼ 자기공개([[자기제한-명시]] 긍정) · 표 15 백본 교체 FVD 453.3→312.0 귀속 문제
+- 🆕 [[Recurloop]] — arXiv 2612.03907 · [[zgcagi]] · 루프드 모델 FLOP 효율 최대 2.39× ↔ 처리량 8.2k vs 57.2k tok/s · 🏆 **"표현 선택형" 무죄 첫 판정례**([[자기제한-명시]] — "생략 ≠ 과대")
+- 🆕 [[Agentic-Geometric-Perception]] — arXiv 2612.06322 · [[NVIDIA]] · 에이전트가 3D 모델 12종 샘플별 조합 · 16설정 중 15개 최강 · 유일 패배(HAMMER 68.6 < 71.4) **빨간색 명시**([[자기제한-명시]] 긍정) · 샘플당 최대 43분 · 코드·모델 미공개
+- 🆕 [[ScreenSpot-Efficiency]] — arXiv 2611.41659 · 12-04 페이지 1위 · 업보트 83 · GUI 그라운딩 효율(사람 참조 시간 전수 주석) · 같은 모델 GPU 따라 순위 뒤집힘(UI-Venus-1.5-8B 5090 36.0 vs 3090 21.2) · 소속 [[OpenDataLab]]
+- 🆕 [[PuzzleMixEscape]] — arXiv 2612.00725 · 수학 PSR 100% ↔ 계획 26–57% · Hard 9.1%(표본 11개) · CoordMem 음효 — [[에이전트-메모리-레이어]] 대조 사례
+- 🆕 [[Unlimited-SVG]] — [[Baidu]] · dl30 23,118 · MIT · ★2,694 · MoE 3.3B(활성 0.5B) · params 3,336,106,240 정확 일치 · 🔴 벤치 0건 — 성숙도 문제 판정
+- 🆕 [[H3-Style-Transfer-LoRA]] — Ashmotv · dl30 15,854 · ♥281 · 🔴 [[라이선스-지역-제외]] **12번째**(Excluded Territories 한국 포함) · 수집기 LICENSE 원문 확인→경고 병기 이행 · actionable 미등록(보류)
+- 🆕 [[ERNIE-5.5-Flash-Preview]] — [[Baidu]] · dl30 12,485 · Apache-2.0 · 280B MoE(활성 14B) · 1M 컨텍스트 · 사후학습 **중간 체크포인트** 선제 고지 + 지는 행 나란히([[자기제한-명시]] 긍정) · 🔴 [[파라미터-다중표기]](280B ↔ 299,559,241,286)
 ### 2026-12-03 배치 (대기 **9건** 전량 처리 · 12-03 자동수집 9 = **신규 8 + 갱신 1([[multica]] v0.14.0)** · GitHub 1(multica 갱신) · HF논문 4(GameBench · Quartet4D · DiffusionPOND · DriveBlox) · HF모델 3(OCRia-nano-1 · Kandinsky-ImageSR-2.0 · olmicro-2.7b-base) · GitHub신규 1(Beers) · 🆕 엔티티 4([[KAIST]] · [[University-of-Michigan]] · [[kandinskylab]] · [[Baidu]]) · 볼트 재분류: ai-news 1 · local-llm 3 · video-saas 4 · slam-3dgs 1)
 
 - 🔄 [[multica]] — ★58,932(+2) · **v0.14.0**: PR #11790(215파일 +14,097 — **최저 역할 상한 · AES-256-GCM 시크릿 암호화 · 탈퇴 멤버 차단**) · PR #11872(−3,777 — cloud-runtime/mcn_ 제거) · 🆕 제작사 = **Index Labs (Hong Kong) Limited**(볼트 신규 확인) · Multica License = Apache-2.0 + Part I

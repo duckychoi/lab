@@ -4,8 +4,8 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-03
-sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md]
+updated: 2026-12-05
+sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md]
 ---
 
 # Local/Edge LLM + 에이전트 메모리 누적 인사이트
@@ -978,3 +978,7 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 - 🆕 **[[OCRia-nano-1]]** (dl30 20,043 · ♥436 · [[llamaindex]]) — 4B [[OCRia-1]]를 **1/500(8.1M)으로 증류**한 CPU 문서 파서(줄검출 0.08M + 라우터 0.04M + CTC 인식기 4종(한국어 CJK 포함) + LayoutNet 4.27M) · ONNX로 CLI/Python/Node/**WASM 브라우저** · 모델 60–75MB · 16 vCPU 27.8쪽/초 · ParseBench-2 59.2(교사 87.0의 68% — 카드가 스스로 표기) · 🔴 차트 3.1(기능 포기) · 🔴 라이선스: $2M 게이트 + **LlamaParse/LlamaCloud 경쟁 파싱은 규모 무관 상용**(LICENSE 원문 확인 — "not open-source software" 자인).
 - 🆕 **[[olmicro-2.7b-base]]** (dl30 10,640 · ♥47 · [[Allen Institute for AI (AI2)|AI2]]) — Gated DeltaNet:어텐션 **4:1 하이브리드** · 위치 인코딩 없음 · 64K · 토큰/파라미터 2,000(친칠라 100배) · **데이터·코드·중간 체크포인트 638·옵티마이저 상태 전량 공개** · 클러스터 평균 56.6(더 작은 Qwen3 1.7B 58.2에 짐 — 논문 자인: 독해 강/수학·코드 약) — 실배포용이 아니라 **학습 동역학 연구 기반**.
 - 🆕 **[[Beers]]** (업보트 59 · ★21 · [[Baidu]]/ernie-research) — Qwen3-VL-4B 백본 재사용 + 0.5B 픽셀 헤드로 이해·생성·편집 통합(독립 확산 백본·VAE 없음) · 생성은 UMM 동급 최고(48.58) · 🔴 편집은 열위(ImgEdit 3.66 < UniSpace 4.28) · 🔴 초록 "nearly fully preserving" ↔ OCRBench −5.4([[자기제한-명시]] 반대 8번째).
+
+## 2026-12-04 배치 (12-04 자동수집 11 중 local-llm 2 — 볼트 재분류 8건: ai-news 3 · video-saas 3 · slam-3dgs 1 · 갱신 2)
+- 🆕 **[[Recurloop]]** (arXiv 2612.03907 · [[zgcagi]]) — 루프드 언어모델: 동일 토큰·동일 FLOP 기준 Transformer·Looped 모두 이김(최대 2.39× FLOP 효율 · H100 벽시계 1.64–1.85×) ↔ 학습 처리량 8.2k vs 57.2k tok/s(표 4) — FLOP 고정과 벽시계·메모리는 다른 축([[단위-불일치]]). 🏆 [[자기제한-명시]] **"표현 선택형" 무죄 첫 판정례** — 초록이 범위를 정직하게 한정, "생략 ≠ 과대" 경계 확립.
+- 🆕 **[[ERNIE-5.5-Flash-Preview]]** ([[Baidu]] · dl30 12,485 볼트 실측 · Apache-2.0) — 280B MoE(활성 14B) · 1M 컨텍스트 에이전트 모델 **사후학습 중간 체크포인트**. HCA 128:1 KV 압축 · MXFP4 전문가 · DSpark 드래프트 헤드. 🏆 "학습 미완료" 선제 고지 + 지는 행 나란히([[자기제한-명시]] 긍정) · 🔴 [[파라미터-다중표기]](280B ↔ 299,559,241,286 정확 일치).

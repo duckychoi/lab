@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [entity, company, china, ernie, unified-multimodal]
 created: 2026-12-03
-updated: 2026-12-03
-sources: [Beers.md]
+updated: 2026-12-05
+sources: [Beers.md, Unlimited-SVG.md, ERNIE-5.5-Flash-Preview.md]
 reliability: high
 ---
 
@@ -16,7 +16,9 @@ reliability: high
 ## 볼트 관측
 
 - **[[Beers]]** (arXiv 2612.03216 · 12-03 페이지 1위 · 업보트 59) — Qwen3-VL-4B 백본 재사용 + 0.5B 픽셀 헤드 통합 멀티모달 모델. 코드 ernie-research/Beers ★21 · Apache-2.0 · 논문 2일 전 레포 생성.
-- 참고: 볼트가 과거 수집한 "baidu/ERNIE-5.5-Flash-Preview"(HF 모델 · 수집기 다음 후보 상시 언급)와 같은 조직 계열.
+- 🆕 **[[Unlimited-SVG]]** (12-05 · HF baidu · dl30 23,118 볼트 실측 · MIT · GitHub ★2,694) — ERNIE **멀티모달팀** · DeepSeek-OCR DeepEncoder 재활용(2048² → 토큰 1,024) + MoE 3.3B(활성 ~0.5B)로 1만+ 토큰 SVG 코드 생성. 🔴 카드 벤치 0건.
+- 🆕 **[[ERNIE-5.5-Flash-Preview]]** (12-05 · HF baidu · dl30 12,485 볼트 실측 · Apache-2.0) — 280B MoE(활성 14B) · 1M 컨텍스트 에이전트 모델 **사후학습 중간 체크포인트**. HCA 128:1 KV 압축 + MXFP4 전문가 + DSpark 드래프트 헤드. 🏆 "학습 미완료" 선제 고지 + 지는 행 카드 공개([[자기제한-명시]] 긍정).
+- 🎯 **12-05 관측 — 조합 출하 패턴**: 같은 날 범용 에이전트 백본(280B) + 특화 모델(SVG 3.3B) 2건 동시 도착. 12-03 등재(소스 1건) → **2일 만에 소스 3건** — HF 조직 단위 선발이 조직의 출하 리듬을 잡아낸 첫 사례.
 
 ## 관련 페이지
-- [[Beers]] · [[Qwen]] (기반 백본 제공) · [[local-llm]]
+- [[Beers]] · [[Unlimited-SVG]] · [[ERNIE-5.5-Flash-Preview]] · [[Qwen]] (Beers 기반 백본 제공) · [[DeepSeek-OCR]] 계열 인코더([[Unlimited-SVG]]) · [[local-llm]]

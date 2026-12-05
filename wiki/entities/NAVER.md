@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, bigtech, naver, korea, video-understanding, research]
 created: 2026-07-10
-updated: 2026-10-25
-sources: [Compositional-Action-Shortcuts.md, Video-Oasis.md, LaLa-World.md]
+updated: 2026-12-05
+sources: [Compositional-Action-Shortcuts.md, Video-Oasis.md, LaLa-World.md, Seoul-World-Model-2.md]
 reliability: high
 ---
 
@@ -30,3 +30,6 @@ reliability: high
 
 ## 🔄 2026-10-25
 - [[LaLa-World]] — NAVER AI Lab · 행동·시각 변화를 자연어로 기술해 이종 데이터로 JEPA형 잠재 월드모델 공동학습 · 비디오생성(RAEv2) 정합 비교 **동등 성능 · 학습 1/6 · 계획 13.9배** · 같은 날 반대 노선 [[FRED]](KAIST) → [[대립레시피-동시도착]]
+
+## 🔄 2026-12-05
+- 🆕 [[Seoul-World-Model-2]] (arXiv 2612.05086 · 업보트 69 · 12-03 게재) — NAVER AI Lab · SWM1 후속. 자연어 질의 → 지리 DB(서울 관광 API · 국토부 건물 GIS · OSM · Copernicus DEM)로 시나리오 범위 + **카메라 경로 계획** → 지상~항공 서울 시뮬레이션 영상. 🏆 표 2에 **SWM1 대비 퇴보 행을 ▼로 직접 명시**([[자기제한-명시]] 긍정) · 백본 교체(Cosmos3-Nano 16B)만으로 항공 FVD 453.3→312.0 — 개선 귀속 문제 공개. 🎯 볼트 사용자(서울) 직결 지오데이터 파이프라인 — 볼트 보유 [[LaLa-World]](월드모델)와 같은 조직 3번째 소스, 축은 "잠재 월드모델" → "실도시 에이전트 시뮬레이션".
