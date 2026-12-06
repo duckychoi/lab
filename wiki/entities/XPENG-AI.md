@@ -4,8 +4,8 @@ type: entity
 domain: slam-3dgs
 tags: [slam-3dgs, entity, 기업, 자율주행, 로보틱스, 임바디드-AI, 중국]
 created: 2026-10-13
-updated: 2026-10-13
-sources: [GroundingPI.md]
+updated: 2026-12-06
+sources: [GroundingPI.md, EviPilot.md]
 reliability: medium
 ---
 
@@ -45,3 +45,6 @@ reliability: medium
 - 출처: HF paper API `api/papers/2609.39601` → `organization` 필드 · GitHub API `groundingpi/GroundingPI`
 - 수집: 2026-10-13 · 🆕 **볼트 발굴**(수집기 미수집 메타데이터)
 - 신뢰도: ⭐⭐
+
+## 🔄 2026-12-06
+- 🆕 [[EviPilot]] (arXiv 2612.05163 · 업보트 38 · 12-03 게재) — xpeng-robotics 소속 · GroundingPI에 이어 2번째 소스. arXiv 원제 *"From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"*(EviPilot은 방법명). 정적 시각 질문만의 RL(SFT 콜드스타트 + 검증 가능 정답 보상 · 시뮬 롤아웃 0)로 폐루프 체화 과제 전이 — 오프라인 12벤치 평균 73.44 vs 기반 62.40 · VIGIL 50.5 vs 39.5 · MindCube·Video-MME는 미달(표 명시). 자율주행 데이터 인프라를 체화 에이전트 학습에 재활용하는 방향 신호. 코드 미공개.

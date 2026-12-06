@@ -4,8 +4,8 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-05
-sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md]
+updated: 2026-12-06
+sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md, Qwen4-35B-A3B.md, MiniCPM5-15B-A2.5B.md, agent-beacon.md]
 ---
 
 # Local/Edge LLM + 에이전트 메모리 누적 인사이트
@@ -982,3 +982,8 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 ## 2026-12-04 배치 (12-04 자동수집 11 중 local-llm 2 — 볼트 재분류 8건: ai-news 3 · video-saas 3 · slam-3dgs 1 · 갱신 2)
 - 🆕 **[[Recurloop]]** (arXiv 2612.03907 · [[zgcagi]]) — 루프드 언어모델: 동일 토큰·동일 FLOP 기준 Transformer·Looped 모두 이김(최대 2.39× FLOP 효율 · H100 벽시계 1.64–1.85×) ↔ 학습 처리량 8.2k vs 57.2k tok/s(표 4) — FLOP 고정과 벽시계·메모리는 다른 축([[단위-불일치]]). 🏆 [[자기제한-명시]] **"표현 선택형" 무죄 첫 판정례** — 초록이 범위를 정직하게 한정, "생략 ≠ 과대" 경계 확립.
 - 🆕 **[[ERNIE-5.5-Flash-Preview]]** ([[Baidu]] · dl30 12,485 볼트 실측 · Apache-2.0) — 280B MoE(활성 14B) · 1M 컨텍스트 에이전트 모델 **사후학습 중간 체크포인트**. HCA 128:1 KV 압축 · MXFP4 전문가 · DSpark 드래프트 헤드. 🏆 "학습 미완료" 선제 고지 + 지는 행 나란히([[자기제한-명시]] 긍정) · 🔴 [[파라미터-다중표기]](280B ↔ 299,559,241,286 정확 일치).
+
+## 2026-12-05 배치 (12-05 자동수집 13 중 local-llm 3 — 볼트 재분류 10건: ai-news 6 · video-saas 2 · slam-3dgs 2)
+- 🆕 **[[Qwen4-35B-A3B]]** ([[Qwen]] · dl30 63,617 볼트 12-06 실측 · ♥5,415 · safetensors 56.8GB 정합 · Apache-2.0) — Qwen4 오픈 시리즈 첫 공개: 35B MoE(활성 3B) · Gated DeltaNet 3+QSA 1 하이브리드(40층) · 네이티브 1M 컨텍스트 · 비전. DeepSWE 61.8 vs [[Qwen3.8-27B]] 42.2(+19.6) — **local-llm 기본 교체 후보 1순위**(GPQA 86.9 < 27B 89.2 · TB 21.2 < Flash-Next 24.2는 지는 행, 카드에 그대로). 🏆 [[원본-파생-역전]] **비공식 GGUF 106.7배 등재**(재배포형 · [[Ming-Image-0.2-Design]] 154배 다음 2위급) · 🏆 12-03 [[지표-창길이]] "dl30 창 지연" 추론이 하루 만에 관측으로 확인(dl30 12 → 63,617 — **볼트→수집기 루프 2번째**) · [[계수기-배수]] 12-05 "창 길이의 구조" 조항 첫 검증. actionable: GGUF 로컬 스모크(높음).
+- 🆕 **[[MiniCPM5-15B-A2.5B]]** ([[OpenBMB]] · dl30 6,248 볼트 실측 · ♥834 · safetensors 15,002,556,640 정합 · Apache-2.0) — 온디바이스 에이전트 15B MoE(활성 2.5B) · iPhone 18 Pro Max 디코딩 52 tok/s(메모리 제약 없는 조건) · 전문가 프리페치 라우팅. AIME 2026 95.8 · IMO-ProofBench 64.1(Qwen3.6 28.0) ↔ **LongBench v2 128K 51.1 < 59.4** — 수학·코딩 강/롱컨텍스트 약을 표가 스스로(IMO 32점은 자체 채점 구분). 🏆 [[원본-파생-역전]] **공식 GGUF 14.76배**(Kolibri 선례 — 재포장형 아님 · 현재 11.86 수렴).
+- 🆕 **[[agent-beacon]]** (★4,034 볼트 실측 · MIT · Go) — Claude Code · Cursor · Codex · OpenCode · Cline 등 **20+ 하네스 세션**(JSONL 전문 재생) → 유용 패턴을 검토된 지식으로 승격 → MCP/Skills 조회. 🏆 [[에이전트-메모리-레이어]] **"하네스 간 공유 외부 메모리" 칸 신설** — 개별 하네스도 클라이언트도 아닌 별도 계층 · SIEM 토픽(감사 로그=메모리 동근원). 🔴 설치 기본값이 Beacon Cloud — **Local 명시적 opt-out 필수**(세션 전문에 자격증명 가능) · 승격 품질 정량 평가 0.

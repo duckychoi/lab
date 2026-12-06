@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [entity, 기업, 빅테크, diffusion-lm, usa]
 created: 2026-10-03
-updated: 2026-10-03
-sources: [HC-DLM.md]
+updated: 2026-12-06
+sources: [HC-DLM.md, Ergo.md]
 reliability: high
 ---
 
@@ -33,3 +33,7 @@ reliability: high
 ## 원본
 - PDF 실측: `arXiv:2610.02193v1` 저자 각주 2 — *"2Amazon.com, Inc."*
 - 신뢰도: ⭐⭐⭐⭐⭐ (PDF 1차 문서 확인) / 🔴 참여 범위는 미확인
+
+## 🔄 2026-12-06
+- 🆕 [[Ergo]] — Amazon 첫 오픈 가중치 코딩·에이전트 모델(1.1T MoE · 활성 55B · MXFP4 626GB · 12-01 공개). "1위"는 자체 벤치 FMR-Bench(65.4) 한정 — 공개 벤치 다수에서 Kimi K3.1 Pro에 짐을 표에 명시 + 한계 절("첫 시도 정확도는 최강 폐쇄 모델에 뒤짐") 자인. 라이선스 신구간: 상업·재배포 허용 + **MaaS 사업자 연매출 $2천만 초과 시 별도 계약**(지역 제외 없음 · 원문 확인) — Bedrock $1/$3 per 1M 병행.
+- [[HC-DLM]](2610.02193)에 이어 소스 2건째 — 아마존 모델 공개가 연구 논문에서 오픈 가중치 제품으로 확대되는 전환점 기록.

@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [local-llm, edge-ai, slm, openbmb, on-device, minicpm]
 created: 2026-07-10
-updated: 2026-09-18
-sources: [MiniCPM5-2B.md, MiniCPM5-1B.md, MiniCPM-V-4.6.md, MiniCPM.md]
+updated: 2026-12-06
+sources: [MiniCPM5-2B.md, MiniCPM5-1B.md, MiniCPM-V-4.6.md, MiniCPM.md, MiniCPM5-15B-A2.5B.md]
 reliability: high
 ---
 
@@ -68,3 +68,7 @@ reliability: high
 - [[MiniCPM5-2B-GGUF]]
 - [[단위-불일치]]
 - [[한정어-탈락]]
+
+## 🔄 2026-12-06
+- 🆕 [[MiniCPM5-15B-A2.5B]] — 온디바이스 에이전트용 15B MoE(활성 2.5B · 11-18 공개 · Apache-2.0). iPhone 18 Pro Max 디코딩 52 tok/s(메모리 제약 없는 조건) · AIME 2026 95.8 · IMO-ProofBench 64.1(Qwen3.6 28.0) ↔ LongBench v2 128K 51.1 < Qwen3.6 59.4 — 수학·코딩 강 / 롱컨텍스트 약을 표가 스스로 보여줌. IMO 32점은 자체 채점(재현 하네스 공개).
+- [[원본-파생-역전]] — 공식 GGUF dl이 원본의 14.76배(수집 시점 · 현재 11.86 수렴 중) — Kolibri 선례("순위는 공식 GGUF · URL은 원본") 재적용. GGUF · MLX · GPTQ 공식 배포는 09월의 GGUF 카드 함정([[단위-불일치]] md5 규칙)과 함께 OpenBMB 배포 관례로 고정.

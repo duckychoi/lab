@@ -4,8 +4,8 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-12-05
-sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md]
+updated: 2026-12-06
+sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md]
 ---
 
 # 로봇 SLAM / 3DGS / 카메라 누적 인사이트
@@ -651,3 +651,7 @@ _소스 ingest 시 자동 누적_
 
 ## 2026-12-04 배치 (12-04 자동수집 11 중 slam-3dgs 1 — 볼트 재분류 8건: ai-news 3 · video-saas 3 · local-llm 2 · 갱신 2)
 - 🆕 **[[Agentic-Geometric-Perception]]** (arXiv 2612.06322 · 업보트 40 · [[NVIDIA]]) — 코딩 에이전트가 3D 비전 모델 12종(VGGT-Ω · MoGe-3 · CoTracker3 · SAM 3 · FoundationStereo 등)을 **샘플별 프로그램으로 조합**해 12과제 풀이 · 16설정 중 15개 최강 기존법 상회 · DIODE 깊이 Oracle(90.9) 대비 76.6 간극. 🏆 유일 패배(HAMMER 깊이 68.6 < 71.4)를 표 1 **빨간색 명시**([[자기제한-명시]] 긍정) · 샘플당 최대 43분 — 오프라인 라벨링용 · 코드·모델 미공개.
+
+## 2026-12-05 배치 (12-05 자동수집 13 중 slam-3dgs 2 — 볼트 재분류 11건: ai-news 6 · local-llm 3 · video-saas 2)
+- 🆕 **[[USDCraft]]** v2 (arXiv 2612.03411 · 업보트 41 · NVlabs · 코드 NVlabs/USDCraft ★106) — 코딩 에이전트가 부품별 물리 타입(강체/로드/셸/볼륨 + 커플링) 프로그램으로 시뮬용 변형체 생성 · 시뮬 실패 수정을 **안정성 규칙 · 시뮬 없는 정적 검증 · 시뮬 내 검증** 3모듈에 누적하는 자기개선 루프. 표 3 변형체 Action SR **90.0%**(원작 17.7% · PhysAg3D 50.1%) · 물체당 7.6분/$0.92(40분/$9.73 대비) · **표 7 실로봇 전이 시뮬→실물 −15pp 내외를 표에 공개**(수건 90→75% 등 — [[자기제한-명시]] 긍정). 물리 품질은 Claude Opus 5.5 자동 채점 한계 자인. 수정 누적 = [[에이전트-메모리-레이어]] 도메인 지식-누적 변형.
+- 🆕 **[[EviPilot]]** (arXiv 2612.05163 · 업보트 38 · [[XPENG-AI]] xpeng-robotics · 원제 *"From Visual Questions to Execution"* · 코드 미공개) — 영속 Python 워크스페이스 + SFT 콜드스타트 + 검증 가능 정답 보상 RL — **시뮬레이터 롤아웃 0**으로 정적 시각 질문만 학습해 폐루프 체화 과제로 전이. 오프라인 12벤치 평균 73.44 vs 기반 62.40 · VIGIL 50.5 vs 39.5 · MindCube·Video-MME는 미달(표 명시) · SV 92.8 < 96.0. [[선언된-구현체-공백]] 미선언(프로젝트 페이지만) · xpeng-robotics 2번째 소스 — 자율주행 인프라의 체화 재활용 신호.

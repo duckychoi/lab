@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-05
+updated: 2026-12-06
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md]
 ---
 
@@ -730,3 +730,7 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 - 🆕 **[[Seoul-World-Model-2]]** (arXiv 2612.05086 · 업보트 69 · [[NAVER]] AI Lab · 코드 naver-ai ★11) — 자연어 질의 → 서울 지오데이터(관광 API · 국토부 건물 GIS · OSM · Copernicus DEM) → 카메라 경로 계획 → 지상~항공 시뮬레이션 영상의 4단계 에이전트 워크플로. 🏆 표 2에 SWM1 대비 퇴보 행 ▼ 명시 + 표 15가 백본 교체(Cosmos3-Nano 16B)만으로 항공 FVD 453.3→312.0 — 귀속 문제 공개([[자기제한-명시]] 긍정). 볼트 사용자(서울) 지오데이터 직결.
 - 🆕 **[[Unlimited-SVG]]** ([[Baidu]] · dl30 23,118 볼트 실측 · MIT · ★2,694) — MoE 3.3B(활성 ~0.5B) · params 3,336,106,240 정확 일치 · DeepEncoder 재활용(2048² → 토큰 1,024)로 1만+ 토큰 SVG 코드 생성. 🔴 카드 벤치 0건 — "주장 없음+근거 없음=성숙도 문제" 판정 단 "API 대신 로컬로"는 근거 없는 주장 0.5건.
 - 🆕 **[[H3-Style-Transfer-LoRA]]** (Ashmotv · dl30 15,854 볼트 실측 · ♥281) — 화풍 전이 LoRA. 🔴 [[라이선스-지역-제외]] **12번째** — MiniMax 커뮤니티 라이선스 승계(Excluded Territories 한국 포함) · 수집기 LICENSE 원문 확인→경고 병기 이행 사례 · actionable 미등록(보류).
+
+## 2026-12-05 배치 (12-05 자동수집 13 중 video-saas 2 — 볼트 재분류 11건: ai-news 6 · local-llm 3 · slam-3dgs 2)
+- 🆕 **[[ohmygame]]** (★5,559 볼트 실측 · +176/일 · Apache-2.0 · 베타 v0.0.0-beta.5.14) — 게임 설명 → 기획 → 이미지·영상·3D·음성·음악 생성 → 코드 → **라이브 프리뷰에서 에이전트가 직접 플레이해 고장 탐지·수정** → 링크 배포(멀티플레이 · 세이브 · 리더보드). [[GameBench]](12-03 학술 평가)의 실제 제품형 · 핵심 차별점은 **플레이테스트 루프**. 모델 미내장(Claude Code · Codex · 40+ API 키 연결) + 캔버스·미디어·플레이테스트를 **MCP로 외부 노출** — [[pi-agent-harness]] "하네스가 제품" 전략의 게임판. 🔴 정량 평가 0 · Windows 빌드 코드 서명 없음 · 릴리스 텔레메트리 기본 전송. actionable: 웹 게임 프로토타입 테스트(중간).
+- 🆕 **[[AnyFlow-2.0]]** (arXiv 2612.05524 · 업보트 45 · [[NVIDIA]] · 코드 미공개) — 데이터 없는 확산 증류 DTR: 궤적 지도(교사 속도 회귀)+분포 지도(가짜 점수)를 **같은 on-policy 학생 중간 상태**에 동시 적용 · 5.6B–33B · 4스텝. VBench 85.02(data-free 최고 · 데이터 사용 AnyFlow 1 85.06에는 소폭 짐) · 다양성 V-JEPA2 L2 25.41 vs 22.55 큰 폭 회복 · 표 9 월드모델 Orbia 76.37 > 32스텝 교사 68.33(지는 행도 표에). 🏆 **[[한정어-탈락]] 회피 사례 확정** — 초록의 "state-of-the-art **data-free**" 한정어가 표 7과 정확히 일치. [[선언된-구현체-공백]] 미선언(프로젝트 페이지만 — 시간차 병기 규약 적용 불가).

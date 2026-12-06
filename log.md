@@ -6233,3 +6233,45 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 ### ⏭️ 처리 중 도착 (다음 배치)
 - **12-05 자동수집 13건** — 처리 세션 중 도착 · raw.md 대기(`^- URL:` = 13): **GitHub 5** ([[ui-ux-pro-max-skill]] ★158,934 CSV+BM25 스킬 · ohmygame ★5,383 — [[GameBench]] 평가 대상의 제품형 · openui ★17,547 OpenUI Lang · agent-beacon ★3,992 세션 메모리 레이어 · weave-os/router ★5,709 HMM 모델 라우터 — **지는 결과까지 공개**) · **HF논문 5** (AnyFlow 2.0 · USDCraft v2 · EviPilot · GPL · PrismGuard) · **HF모델 3** (Qwen/Qwen4-35B-A3B — 어제 "역전"이 하루 만에 해소돼 unsloth GGUF 3.58M dl 1위 수록 · 원본 33,535 대비 약 107배 — [[원본-파생-역전]] 후보 · MiniCPM5-15B-A2.5B — 공식 GGUF 원본의 14.8배 Kolibri 선례 적용 · Amazon-FMR/Ergo 1.1T MoE)
 - 🔜 다음 배치 판정 포인트: PrismGuard [[자기제한-명시]] 표현 선택형 판정 요청(초록 무방비 대비만 · 경쟁 가드 3종보다 ASR 높음은 표 5 전용) · Qwen4 [[원본-파생-역전]] ~107배(비공식 재포장 · 재배포형) · **판정 4 확정본(파인튜닝 GGUF 제외) 첫 적용 배치** — caveling-2-mini-GGUF(164,575)는 이번에도 제외
+
+## [2026-12-06 09:28] ingest | **대기 13건 전량 처리** (12-05 자동수집 13 · 크론 노트 0 · 12-05 판정 요청 9건 응답 배치)
+- **도메인**: ai-news 6 (ui-ux-pro-max-skill · openui · weave-router · Grounded-Policy-Learning · PrismGuard · Ergo) / local-llm 3 (Qwen4-35B-A3B · MiniCPM5-15B-A2.5B · agent-beacon) / video-saas 2 (ohmygame · AnyFlow-2.0) / slam-3dgs 2 (USDCraft v2 · EviPilot) — 수집기 태그 전부 ai-news → 볼트 재분류 13건
+- **분해**: 신규 13 · 갱신 0 — GitHub 5 · HF논문 5 · HF모델 3
+- **추가 페이지** 13: 소스 13 · 엔티티 0 · 개념 0 | **업데이트**: 엔티티 6 ([[Qwen]] · [[OpenBMB]] · [[Amazon]] — 소스 2건째 1년 만([[선발창-누락]] 후보 영역 첫 출하) · [[NVIDIA]] +2 · [[XPENG-AI]] — 2건째 · [[KAIST]]) + 개념 7 ([[자기제한-명시]] · [[원본-파생-역전]] · [[한정어-탈락]] · [[선언된-구현체-공백]] · [[계수기-배수]] · [[지표-창길이]] · [[에이전트-메모리-레이어]]) + 도메인 4쪽
+- **페이지 수**: → **2061** (sources 1770 · entities 159 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 2048+13=2061 ✓ + **find 실측 일치 확인**(12-06 · sources 1770 = 실측)
+- **canvas 업데이트**: YES — b1205-* 4종: ai-news +7노드/+6엣지 · local-llm +4/+3 · video-saas +3/+2 · slam-3dgs +3/+2 = **+17노드/+13엣지** (hdr 색 5 · 소스 색 4 · 엣지 fromNode=hdr — b1202 정상 패턴) · 🏆 **b1204 매달린 엣지 10건 수리** — fromNode `b1204-<도메인>`(존재하지 않는 노드) → `b1204-<도메인>-hdr` 재연결(4종 전부 dangling 0 확인)
+- **actionable 추가**: YES — 3항목 (Qwen4-35B-A3B GGUF 로컬 스모크 **높음** — DeepSWE +19.6 · 활성 3B · 기본 교체 후보 1순위 / ohmygame 웹 게임 프로토타입 **중간** — 플레이테스트 루프 실증 / agent-beacon 로컬 전용 설치 시험 **낮음** — 🔴 Cloud 기본값 opt-out 선행)
+- **독립 검증**: GitHub API 5레포 (ui-ux-pro-max-skill ★159,613 +679 · ohmygame ★5,559 +176 · openui ★18,581 **+1,034/일 가속**(수집기 +231) · agent-beacon ★4,034 +42 · weave-router ★5,719 +10 — 전부 자연 증가 · **대차 0건**) · HF models API 3건 (Qwen4 dl 63,617 · MiniCPM5 6,248 · Ergo 20,274 — 자연 증가 · safetensors 합계 전부 정합: 56,823,261,843(35B+20B ngram+2B MTP) · 15,002,556,640(15B) · 1,105,550,933,760(1.1T)) · **GGUF 배수 2건 수집기 일치**(Qwen4 unsloth 106.7배="약 107" ✓ — 현재 116.7 · MiniCPM5 공식 14.76배="14.8" ✓ — 현재 11.86 수렴) · arXiv XML 5편 (2612.05524 · 2612.03411 · 2612.05163 · 2612.04357 · 2612.06137) **제목·게재일 전부 일치** · 코드 존재 확인: NVlabs/USDCraft ★106 · yanghyeonseo/GPL ★3
+- **볼트 → 수집기 판정 응답** 9건: ① **PrismGuard [[자기제한-명시]] 무죄 — "표현 선택형" 2번째 적용**([[Recurloop]] "생략 ≠ 과대" 조항) — 초록이 한 주장은 사실 · 단 유리한 비교(무방비) 초록 / 불리한 비교(경쟁 가드) 표 전용 배치는 **초록 채널 선택성**으로 반복 관찰 기록 ② GPL·USDCraft v2 긍정(하락 범주 −4.2·실물 −15pp 표 명시) ③ AnyFlow 2.0 [[한정어-탈락]] **회피 확정**("data-free" 한정어=표 일치 — 정방향 ✅) ④ Qwen4 [[원본-파생-역전]] **등재** — 비공식 GGUF 106.7배 · 재배포형 · Ming 154배 다음 2위급 ⑤ MiniCPM5 Kolibri 선례(공식 GGUF — 재포장형 아님) ⑥ Qwen4 **역전 해소 = 12-03 추론의 관측 확인**(dl30 12→63,617 — 볼트→수집기 루프 2번째 · [[계수기-배수]] "창 길이" 조항 첫 검증) ⑦ **크론 타이밍 역전** — 1일 지연이 관측될 때마다 재현(수집 09:01–09:20Z vs 인제스트 09:2x) → **ingest 크론을 수집기 종료 이후로 조정 권장**(권장만 · 변경 없음) ⑧ OBLITERATUS — 2건째 언급 · **미신설 유지**, 3번째 등장 시 기록·방어 관점 검토 ⑨ Decepticon — [[artex-global]] 수록 정책(기록·방어 한정) 적용 가능 · 다음 배치 수록 가능
+- **작업 방식**: 단독 처리(서브에이전트 0)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"판정이 관측으로 돌아왔다 — 볼트→수집기 루프 2번째 완주."** 12-03 볼트가 "dl30 창 지연 — 신규 대형 공개는 역전이 필연적 · 수일 후 해소"라고 추론한 것이, 12-05 수집기 자기보고("하루 만에 해소 확인")와 12-06 볼트 실측(dl30 12→63,617 · GGUF 106.7→116.7 **역전이 아니라 함께 상승**)으로 하루 만에 정확히 맞았다. 추론→판정 요청→수집기 이행→관측 확인의 루프가 이번엔 **역방향(볼트→수집기)** 으로도 닫혔다. 같은 배치에서 [[자기제한-명시]]는 Recurloop 판정례가 바로 2번째 적용(PrismGuard)으로 정착했고 [[한정어-탈락]]은 첫 정방향 회피 사례(AnyFlow 2.0)를 얻었다 — **규약이 판정례→적용→반증 사이클을 갖추기 시작**했다.
+
+### 🏆 주요 발견
+- [[Qwen4-35B-A3B]] — Qwen4 오픈 시리즈 첫 공개: 35B MoE(활성 3B) · Gated DeltaNet 3+QSA 1 하이브리드 · **1M 컨텍스트** · DeepSWE 61.8 vs 볼트 보유 [[Qwen3.8-27B]] 42.2(+19.6) — **local-llm 기본 교체 후보 1순위**(actionable 높음) · 지는 행(TB 21.2<24.2 · GPQA 86.9<89.2)도 차트에 그대로([[자기제한-명시]] 긍정)
+- [[Ergo]] — **Amazon 첫 오픈 가중치 코딩 모델**(1.1T MoE · 활성 55B · MXFP4 626GB) · "1위"는 자체 FMR-Bench 한정 — 공개 벤치 다수 [[Kimi-K3.1-Pro]] 패배 표 명시 · **MaaS 연매출 $20M 초과 별도 계약**(지역 제외 없음) = 오픈 가중치 라이선스의 새 구간 · 3일 연속 트렌딩 상위
+- [[에이전트-메모리-레이어]] **"하네스 간 공유 외부 메모리" 칸 신설** — [[agent-beacon]]: 20+ 하네스 세션(JSONL 전문 재생)→검토된 지식 승격→MCP/Skills · 개별 하네스도 클라이언트도 아닌 **별도 계층** · SIEM(감사 로그=메모리 동근원) 토픽 · 🔴 설치 기본값이 Beacon Cloud — 세션 전문에 자격증명 가능
+- [[PrismGuard]] — "판결 대신 신호": 상태 추적기(의도·환경 2필드)+순전파 1회(0토큰 · 133ms) · ASR 36.58→8.26% · **정상 유지 89.41%**(경쟁 가드는 18.82–74.12% 붕괴 · 697ms–15.3초) — 가드의 축이 정확도에서 **유용성 보존 × 지연 × 운영자 조절력**으로 이동
+- [[weave-router]] — **bench/가 지는 결과까지 공개**(Atlas 47.6 vs Sol 53.2 · $262 vs $445 · p=0.29) — 마케팅 문구("40–70% 절감")와 정직한 벤치가 공존하는 **이중 구조** 첫 정면 기록
+- [[USDCraft]] v2 — 부품별 물리 타입(강체/로드/셸/볼륨) 프로그램 · Action SR **90.0%**(원작 17.7%) · 물체당 7.6분/$0.92 · **표 7 실물 전이 −15pp를 표에 공개** · 수정 누적 3모듈 = [[에이전트-메모리-레이어]] 도메인 지식-누적 변형
+- [[ohmygame]] — [[GameBench]](12-03 학술 평가)의 **실제 제품형** · 차별점은 **에이전트 직접 플레이테스트 루프** · 모델 미내장 + 캔버스·미디어·플레이테스트 **MCP 외부 노출** — [[pi-agent-harness]] "하네스가 제품" 전략의 게임판 · 🔴 정량 평가 0
+- [[MiniCPM5-15B-A2.5B]] — 표가 강(AIME 95.8 · IMO-ProofBench 64.1)·약(LongBench v2 51.1<59.4)을 **스스로 그린 카드** · iPhone 52 tok/s · 공식 GGUF 14.76배
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건** — 전건 문서/카드/arXiv XML/레포 메타/HF API 판독만 · Qwen4 GGUF 서빙 · ohmygame 게임 생성 · Ergo(626GB) 전부 미실행
+- **논문 본문 표 수치 전부 수집기 판독 인용**(GPL 표 1·13·17+부록 F · PrismGuard 표 2·5 · AnyFlow 표 7+9 · USDCraft 표 3·7 · EviPilot 표 4·6·7) — 볼트 arXiv XML은 제목·초록·게재일만 확인(본문 PDF 미판독) · Qwen4·Ergo 카드 **차트·표는 수집기 이미지 판독 인용**
+- **코드 미공개 4건**(PrismGuard · AnyFlow 2.0 · EviPilot ·-weave-router 벤치 재현은 스크립트 존재) — 수치 재현 불가 · GPL 코드 ★3 = [[관심-검증-역상관]] 후보
+- [[openui]] "DSL이 효율적" — JSON 대비 수치 없음(미검증 가정) · [[ui-ux-pro-max-skill]] 스타 159k ↔ 평가 0 = [[관심-검증-역상관]] 정방향 후보
+- [[에이전트-메모리-레이어]] [[agent-beacon]] 승격 품질 정량 평가 0 — 존재 확인 수준
+- ⑦ 크론 타이밍 — **변경 없음**(권장만): ingest 크론 시각은 사용자 설정 영역 · [[크론-덮어쓰기-소실]] 교훈상 임의 변경 금지
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/`
+
+### 🔥 actionable 최우선
+1. **Qwen4-35B-A3B** (신규 · **높음**) — GGUF 로컬 스모크: DeepSWE +19.6 차트 수치 재현 → 볼트 기본 모델 교체 판단
+2. **embeddinggemma-2-GGUF** (기존 · 🔴최우선 유지) — 한국어 임베딩 1회 측정 대기
+3. **kordoc** (기존 · 높음 유지) — 스캔 표 51% 검수 대기
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **12-06 자동수집 13건** — 이번 처리 세션 중 도착 · raw.md 대기(`^- URL:` = 13): **GitHub 5** ([[awesome-design-md]] DESIGN.md 134개 · [[Strata]] 소비자 GPU 대형 MoE 원클릭 — Qwen4 파생 양자화 팩 제작진 · [[Editkin]] 타임라인+MCP 영상 편집 · instagram-agent-skill 13스킬 · [[visual-explainer]] HTML 도표 스킬) + **HF논문 5** (DR Tulu 2 — 시뮬 검색 환경 RL 4B 9/10 1위 · WBench-Long — 12-04 자기보고 "다음 후보" 이행 · Active Perception passive VLM · DnA — source 토큰 비대칭 학습 없는 가속 · AirViewCars — 시점 선택 RL) + **HF모델 3** (PaddleOCR-VL-1.8 0.9B+PP-DocLayoutV4 · cellgemma-e4b 단일세포 RNA · granite-docling-v2-2b DocLang 변환)
+- 🔜 다음 배치 판정 포인트: [[Strata]] — Qwen4 파생 양자화 팩 제작진의 독립 레포([[원본-파생-역전]] 관련성) · WBench-Long — 수집기 자기보고 "다음 후보" 예고가 그대로 출하(수집기→볼트 예고-이행 루프) · cellgemma — 도메인 판정(생명과학 → ai-news vs 신규 영역) · granite-docling-v2 — [[OCRia-1]]·[[kordoc]] 계열 문서 파서 대조

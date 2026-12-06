@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [ai-news, nvidia, quantization, nvfp4, hardware, inference, harness, agent, entity]
 created: 2026-07-04
-updated: 2026-12-05
-sources: [Qwen3.6-27B-NVFP4.md, LocateAnything-3B.md, SoL-Pi.md, NVIDIA-Nemotron-3.5-Bolt-E4B-4GB.md, Posterior-Matching-Distillation.md, Agentic-Geometric-Perception.md]
+updated: 2026-12-06
+sources: [Qwen3.6-27B-NVFP4.md, LocateAnything-3B.md, SoL-Pi.md, NVIDIA-Nemotron-3.5-Bolt-E4B-4GB.md, Posterior-Matching-Distillation.md, Agentic-Geometric-Perception.md, AnyFlow-2.0.md, USDCraft.md]
 reliability: high
 ---
 
@@ -104,3 +104,8 @@ reliability: high
 
 ## 🔄 2026-12-05
 - 🆕 [[Agentic-Geometric-Perception]] (arXiv 2612.06322 · 업보트 40 · 12-03 게재) — 코딩 에이전트가 3D 비전 모델 12종(VGGT-Ω · MoGe-3 · CoTracker3 · SAM 3 · FoundationStereo 등)을 **샘플별 프로그램으로 조합**해 12과제 풀이 · 16설정 중 15개 최강 기존법 상회. 🏆 유일 패배(HAMMER 깊이 68.6 < 71.4)를 표 1에 **빨간색으로 명시** — NVIDIA 소속 논문이 자기 패배를 색으로 표기한 첫 사례. ⚖️ **코드·모델 미공개** — 연구 출하 패턴이 기관별로 갈린다(공개: Nemotron 계열 / 비공개: 에이전트 계열). 샘플당 최대 43분 — 실시간 불가, 오프라인 라벨링용.
+
+## 🔄 2026-12-06
+- 🆕 [[AnyFlow-2.0]] (arXiv 2612.05524 · 업보트 45 · 12-03 게재) — 데이터 없는 확산 증류 DTR(궤적+분포 지도를 같은 학생 중간 상태에 동시 적용). VBench 85.02(data-free 최고 · 데이터 사용 AnyFlow 1 85.06에는 소폭 짐) · 다양성 V-JEPA2 L2 25.41 vs 22.55 회복. 초록의 "state-of-the-art **data-free**" 한정어가 표와 정확히 일치 — [[한정어-탈락]] 회피 사례 확정. 코드 미공개([[선언된-구현체-공백]]).
+- 🆕 [[USDCraft]] v2 (arXiv 2612.03411 · 업보트 41 · 12-02 게재) — NVlabs · 부품별 물리 타입(강체/로드/셸/볼륨) 프로그램으로 시뮬용 변형체 생성. Action SR 90.0%(원작 17.7%) · 물체당 7.6분/$0.92 · 실로봇 전이 시뮬→실물 −15pp 내외를 표에 공개. 수정 누적 3모듈 하네스 = [[에이전트-메모리-레이어]]의 도메인 지식-누적 변형. 코드 NVlabs/USDCraft ★106.
+- NVIDIA 소속 소스가 한 배치에 2건 — 영상 생성 증류(연구)와 로봇 에셋 생성(제품 인접) 동시 진출.
