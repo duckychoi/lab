@@ -4,8 +4,8 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-12-06
-sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md]
+updated: 2026-12-07
+sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md, Active-Perception.md, AirViewCars.md]
 ---
 
 # 로봇 SLAM / 3DGS / 카메라 누적 인사이트
@@ -655,3 +655,7 @@ _소스 ingest 시 자동 누적_
 ## 2026-12-05 배치 (12-05 자동수집 13 중 slam-3dgs 2 — 볼트 재분류 11건: ai-news 6 · local-llm 3 · video-saas 2)
 - 🆕 **[[USDCraft]]** v2 (arXiv 2612.03411 · 업보트 41 · NVlabs · 코드 NVlabs/USDCraft ★106) — 코딩 에이전트가 부품별 물리 타입(강체/로드/셸/볼륨 + 커플링) 프로그램으로 시뮬용 변형체 생성 · 시뮬 실패 수정을 **안정성 규칙 · 시뮬 없는 정적 검증 · 시뮬 내 검증** 3모듈에 누적하는 자기개선 루프. 표 3 변형체 Action SR **90.0%**(원작 17.7% · PhysAg3D 50.1%) · 물체당 7.6분/$0.92(40분/$9.73 대비) · **표 7 실로봇 전이 시뮬→실물 −15pp 내외를 표에 공개**(수건 90→75% 등 — [[자기제한-명시]] 긍정). 물리 품질은 Claude Opus 5.5 자동 채점 한계 자인. 수정 누적 = [[에이전트-메모리-레이어]] 도메인 지식-누적 변형.
 - 🆕 **[[EviPilot]]** (arXiv 2612.05163 · 업보트 38 · [[XPENG-AI]] xpeng-robotics · 원제 *"From Visual Questions to Execution"* · 코드 미공개) — 영속 Python 워크스페이스 + SFT 콜드스타트 + 검증 가능 정답 보상 RL — **시뮬레이터 롤아웃 0**으로 정적 시각 질문만 학습해 폐루프 체화 과제로 전이. 오프라인 12벤치 평균 73.44 vs 기반 62.40 · VIGIL 50.5 vs 39.5 · MindCube·Video-MME는 미달(표 명시) · SV 92.8 < 96.0. [[선언된-구현체-공백]] 미선언(프로젝트 페이지만) · xpeng-robotics 2번째 소스 — 자율주행 인프라의 체화 재활용 신호.
+
+## 2026-12-06 배치 (12-06 자동수집 13 중 slam-3dgs 2 — 볼트 재분류 11건: ai-news 4 · local-llm 3 · video-saas 4)
+- 🆕 **[[Active-Perception]]** (arXiv 2612.03306 · 업보트 29 · [[POSTECH]] · 코드 ★1 · 저자 3명) — 동결 VLM이 **학습 없이 프롬프트 유도만으로** 카메라·서랍 열기 행동과 답변 시점을 스스로 선택: 필요한 증거 진술 → 행동이 보여줄 것 예측 → 관찰 검토(별도 탐색 정책 0). ESI-Bench 17과제 · 2,420문항: Qwen3.8-27B **72.8%**(오라클 시점 대비 −0.7) · Muse Glimmer-30B 68.3%(−2.5) · 미공개 장면 탐색 기준선 5종 최강 **+11.2점**(행동 수는 더 적음). ⚠️ 유도법은 **추론 모드에서만 유효**(+5.9 vs 추론 없이 +0.5) — "능동 지각 = 학습 문제" 통념의 반례. 실물 매니퓰레이터 8과제 160문항 66.9%(초기 시점 24.4% · 오라클 71.9%). 남은 오류는 행동 부족이 아니라 증거 충분한데 조기 종료 — 🟡 [[자기제한-명시]] 긍정 후보(범위 제한 명시), 판정 대기.
+- 🆕 **[[AirViewCars]]** (arXiv 2612.05439 · 업보트 26 · 저자 7명 · 코드·데이터 공개 여부 HF 페이지 미표기) — 드론 시점 차량 세부 차종 데이터셋+시점 선택 RL: 평가셋 **138,897 크롭 · 1,998대 · 315차종 · 68브랜드**, 차량당 16~201뷰(중앙값 66) + 차량 기준 카메라 위치 메타데이터. 지상→공중 분포 이동의 극단 실측(표 2): 차종 Qwen3.5-9B 58.56→**10.06%** · GPT-6.1-Sol **78.80→13.16%** · 브랜드 93.88→32.64% · 98.37→28.52%. 🏆 특화 분류기(고정 DINOv3+폐집합) 단일 이미지 차종 46~50% vs 범용 MLLM 개방형 4~6% — **10배 격차 재확인**. 녹화된 뷰를 재생하며 다음 시점을 고르는 RL 정책이 무작위 취득보다 정확(뷰가 적을 때 특히) · 같은 브랜드 안에서도 유용 시점 영역이 모델별로 다름 — "범용 시점 휴리스틱"의 한계.

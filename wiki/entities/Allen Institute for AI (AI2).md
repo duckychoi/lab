@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, research-lab, open-source, allenai]
 created: 2026-07-02
-updated: 2026-12-03
-sources: [olmocr.md, olmicro-2.7b-base.md]
+updated: 2026-12-07
+sources: [olmocr.md, olmicro-2.7b-base.md, DR-Tulu-2.md]
 reliability: high
 ---
 
@@ -28,3 +28,6 @@ reliability: high
 - 조직: Allen Institute for AI (allenai), 비영리 AI 연구소
 - 노선: 오픈 웨이트·오픈 데이터·재현성
 - 신뢰도: ⭐⭐⭐ (검증된 오픈 AI 연구 기관)
+
+## 🔄 2026-12-07
+- 🆕 **[[DR-Tulu-2]]** (arXiv 2612.02821 · 12-01 게재 · 12 저자) — 딥리서치 에이전트를 자동 생성 시뮬 검색 환경에서 순수 RL로 학습(DR-Anything 환경 생성기): 롤아웃당 검색 대기 233배 · API 비용 260배 감소, 라이브 웹 대비 성능 차 없음 주장. Qwen3.5-4B만으로 오픈 딥리서치 10벤치 중 9개 1위(평균 49.3) — 단 Qwen3.5-397B −0.9 · GPT-6.1-sol −18.6. 코드 github.com/allenai/dr-tulu2 ★80. 초록 "on par"는 −0.9 뭉갬([[자기제한-명시]] 반대 9번째 — 본문은 정확).

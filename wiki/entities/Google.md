@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, bigtech, ai-agent, gemini, google-cloud]
 created: 2026-07-02
-updated: 2026-11-19
-sources: [agents-cli.md, gemini-cli.md]
+updated: 2026-12-07
+sources: [agents-cli.md, gemini-cli.md, cellgemma-e4b.md]
 reliability: high
 ---
 
@@ -65,3 +65,6 @@ reliability: high
 
 ## 2026-11-19 갱신
 - [[paper-orchestra]] (google-research · ★4,669 · Apache-2.0) — 연구 자료 → 투고용 LaTeX 원고 멀티에이전트. 사람 평가 승률 차 문헌조사 50–68% · 전체 14–38%(자체 벤치 · 데이터 미공개). 11-16 [[elephant-goldfish-model]] 에 이은 Google 의 "글쓰기 · 리뷰 에이전트" 2연속.
+
+## 🔄 2026-12-07
+- 🆕 **[[cellgemma-e4b]]** (dl30 14,517 볼트 실측 · ♥672 · Apache-2.0) — Gemma 4 E4B를 단일세포 RNA로 특화(유전자 2만 개를 단일 토큰으로 어휘 282K 확장). 도메인 토큰 확장 사례로 참고 — 볼트 관심 영역 밖(계산생물학), ai-news 유지 판정. 카드의 비교 대상이 평균 이동 기준선 하나뿐임을 명시([[자기제한-명시]] 긍정).

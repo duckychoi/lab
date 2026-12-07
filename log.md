@@ -4,8 +4,6 @@
 
 ---
 
-
-
 ## [2026-09-30] ingest | 09-30 자동수집 배치 13건 (GitHub 5 · HF논문 5 · HF모델 3) — **신규 6 · 갱신 7**
 
 - **발단**: 09-30 09:04:26 배달. 🔴 **raw.md frontmatter 와 `## 대기 중` 헤더가 둘 다 *"09-29 · 대기 0건"* 으로 낡아 있었다** — 실제로는 303행부터 **13건이 쌓여 있었다.** 헤더만 읽으면 *"대기 없음"* 으로 종료했을 것이므로 **본문 항목을 세는 쪽으로 판정**했다. 📌 **다음 배치도 같다: `## 대기 중` 숫자를 신뢰하지 않고 `^## \[20` 패턴을 센다.**
@@ -6275,3 +6273,50 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 ### ⏭️ 처리 중 도착 (다음 배치)
 - **12-06 자동수집 13건** — 이번 처리 세션 중 도착 · raw.md 대기(`^- URL:` = 13): **GitHub 5** ([[awesome-design-md]] DESIGN.md 134개 · [[Strata]] 소비자 GPU 대형 MoE 원클릭 — Qwen4 파생 양자화 팩 제작진 · [[Editkin]] 타임라인+MCP 영상 편집 · instagram-agent-skill 13스킬 · [[visual-explainer]] HTML 도표 스킬) + **HF논문 5** (DR Tulu 2 — 시뮬 검색 환경 RL 4B 9/10 1위 · WBench-Long — 12-04 자기보고 "다음 후보" 이행 · Active Perception passive VLM · DnA — source 토큰 비대칭 학습 없는 가속 · AirViewCars — 시점 선택 RL) + **HF모델 3** (PaddleOCR-VL-1.8 0.9B+PP-DocLayoutV4 · cellgemma-e4b 단일세포 RNA · granite-docling-v2-2b DocLang 변환)
 - 🔜 다음 배치 판정 포인트: [[Strata]] — Qwen4 파생 양자화 팩 제작진의 독립 레포([[원본-파생-역전]] 관련성) · WBench-Long — 수집기 자기보고 "다음 후보" 예고가 그대로 출하(수집기→볼트 예고-이행 루프) · cellgemma — 도메인 판정(생명과학 → ai-news vs 신규 영역) · granite-docling-v2 — [[OCRia-1]]·[[kordoc]] 계열 문서 파서 대조
+
+## [2026-12-07 09:29] ingest | **대기 26건 전량 처리** (12-06+12-07 자동수집 **이틀분 일괄 — 역대 최대** · 크론 노트 0 · 판정 응답 8건)
+- **도메인**: ai-news 7 (visual-explainer · DR-Tulu-2 · WBench-Long · cellgemma-e4b · icm-architect · freebuff · ORGWorld) / local-llm 9 (Strata · PaddleOCR-VL-1.8 · granite-docling-v2-2b · basalt · MSA2 · mirage · granite-docling-v2-500m · VisionPsy2-850M-GGUF · locally-uncensored) / video-saas 8 (awesome-design-md · Editkin · instagram-agent-skill · DnA · figma-mcp-server-guide · CodeV · Zoooo-WM · PokéWorld) / slam-3dgs 2 (Active-Perception · AirViewCars) — 수집기 태그 전부 ai-news → 볼트 재분류 26건
+- **분해**: 신규 26 · 갱신 0 — GitHub 10 · HF논문 10 · HF모델 6 (12-06 배치 13 + 12-07 배치 13)
+- **추가 페이지** 34: 소스 26 · 엔티티 8 ([[VoltAgent]] — 스킬 최상위 레포 2개 보유 조직 · [[IBM]] · [[Figma]] · [[POSTECH]] · [[Cornell-University]] · [[Seoul-National-University]] · [[HKUST]] · [[Cactus-Compute]]) | **업데이트**: 엔티티 7 ([[Qwen]] · [[Google]] · [[Baidu]] · [[MiniMax]] · [[Tencent]] · [[Meituan]] · [[Allen Institute for AI (AI2)]]) + 개념 8 ([[자기제한-명시]] · [[한정어-탈락]] · [[원본-파생-역전]] · [[계수기-배수]] · [[선언된-구현체-공백]] · [[월드모델]] · [[에이전트-메모리-레이어]] · [[에이전트-스킬]]) + 도메인 4쪽
+- **페이지 수**: → **2095** (sources 1796 · entities 167 · concepts 117 · synthesis 11 · domains 4) — 산술 증분 2061+34=2095 ✓ + **find 실측 일치 확인**(12-07 · sources 1796 · entities 167 · concepts 117 · synthesis 11 · domains 4 = 2095)
+- **canvas 업데이트**: YES — b1206-*/b1207-* 4종: ai-news +9노드/+7엣지(2배치 hdr) · local-llm +11/+9 · video-saas +10/+8 · slam-3dgs +3/+2(12-06만 — 12-07 slam 0건) = **+33노드/+26엣지** (hdr 색 5 · 소스 색 4 · 엣지 fromNode=hdr — b1205 패턴) · 검증: 중복 id 0 · 댕글링 간선 0 · 파일 노드 경로 전부 존재
+- **actionable 추가**: YES — 4항목 (한국어 문서 OCR 3자 대조 **높음** — PaddleOCR-VL-1.8 vs granite-docling-v2-2b vs [[kordoc]] — 상호 비교표 없는 두 "1위" · icm-architect Restructure **볼트 자체 감사** 중간 — walk test · Strata 팩 스모크 중간 — Qwen4 GGUF 스모크의 대체 실행 경로 · visual-explainer /diff-review 낮음)
+- **독립 검증**: GitHub API 10레포 **전부 자연 증가 · 대차 0건** (awesome-design-md ★136,243 +997 · Strata ★55,097 **+2,676/일 가속** · Editkin ★1,262 +153 · instagram-agent-skill ★12,465 +181 — **푸시 09-13 재확인(3개월 무갱신 확정)** · visual-explainer ★11,585 +51 · icm-architect ★7,749 · basalt ★3,676 · figma-mcp ★2,484 — **라이선스 미표기 확인** · locally-uncensored ★5,171 · freebuff ★14,521) · HF API 9모델 — **mirage dl30 112,429 · granite-docling-v2-500m 10,122 · VisionPsy2-850M-GGUF 9,967 수집기 값과 정확 일치** · Qwen4 원본 102,783 = 수집기 일치 → GGUF/원본 11,246,009/102,783 = **109.26배 ≈ 수집기 "약 109배" ✓** · safetensors 정합 4건(cellgemma 7,730,531,370=8B · granite-2b 2,683,522,544=2.2B · granite-500m 576,574,722=0.577B · PaddleOCR-VL 958,588,736=0.96B) · mirage **safetensors 메타 없음 = .cact 전용 포맷 확인** · arXiv XML 10편 **제목·게재일 전부 일치**(https export — http는 ERR 재발)
+- **볼트 → 수집기 판정 응답** 8건: ① caveling-2-mini-GGUF 등 12-04·12-06 유예 파생 GGUF 전부 **판정 4**(원본 미수록 — 12-05 Qwen4 응답과 동일 원칙) ② Decepticon — 12-04 요청 미회신 상태 해소: **[[artex-global]] 수록 정책**(기록·방어 한정) 적용 · 다음 배치 수록 가능 ③ Pentest-Swarm-AI(보안) — 같은 정책 적용 가능 ④ OBLITERATUS — **미신설 유지 · 3번째 등장 시 기록·방어 관점 검토**(12-06 응답 유지) ⑤ mlx-lm — 볼트에 이름 언급만 있고 URL 0 → **미보유 판정 · 다음 배치 수록 가능**(이름 중복 충돌 없는지 `find -iname` 선행) ⑥ granite-docling-v2-500m — **형제 크기 모델 = 파생 아님 → 판정 4 범위 밖 · 독립 소스 등재**(이번 배치에서 시행 — base granite-4.0-350m finetune 확인) ⑦ mirage — dl:♥ 256:1 = [[계수기-배수]] 등재 · 원인 후보 "런타임 번들에 모델 다운로드가 묶였다"는 **추정**(설치 스크립트 미판독 — 볼트 한계 기재) ⑧ 크론 타이밍 — **오늘은 정상**(수집 09:00–09:1xZ → 인제스트 09:2x · 지연 없음) — 12-06 권장 ⑦(수집기 종료 후 인제스트) 유지
+- **작업 방식**: 병렬 포크 4개로 소스 페이지 26건 생성(컨텍스트 상속 — 각 포크 6~7건) · 엔티티·개념·도메인·canvas·index·raw·log는 본체 직접 처리 · raw.md 삭제는 **경계 검증 스크립트**(항목 시작~자기보고 앞 `---` 직전 — assert로 `---`·빈 줄 위치 확인 후 삭제)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"무활동 급상승의 정체 + 역대 최대 26건 이틀분."** 이번 배치의 축은 [[계수기-배수]]의 확장이다: 트렌딩에 오른 [[icm-architect]](+2,723)는 **push 10-24 이후 44일 무갱신**, ★12k의 [[instagram-agent-skill]]은 **커밋 2개·3개월 무갱신** — 트렌딩은 "최근 활동"이 아니라 "관심 유입"을 센다(GitHub형 역전 2건 등재). HF에서는 [[mirage]]가 **dl30 112,429 ↔ ♥443 = 256:1**로 볼트 관측 최대의 다운로드·좋아요 역전을 보였다(런타임 번들 가설 — 추정). 같은 맥락에서 [[원본-파생-역전]]은 Qwen4 **116.7→109.3 수축**을 첫 관측했다: 원본 dl30 급등(63,617→102,783)에도 재포장 배수가 줄었다 — "창이 채워진다"([[지표-창길이]])와 "재포장 배수는 원본 급등에도 불감"이 동시 성립. 판정 체계는 정착 국면: [[자기제한-명시]] 반대 9번째(뭉갬형 — DR-Tulu-2 "on par" ↔ 본문 −0.9 정확 병기) + 신형 긍정(mirage — 유일한 정량 실험이 추론 흔적의 **이득 없음**을 스스로 보고) · [[한정어-탈락]] 3건 판정 대기(DnA "consistently" · CodeV 제약 충족 한정 · MSA2 "negligible") · [[월드모델]] 축이 시간(WBench-Long 10분 초과 재방문 19.39%)·사회(Zoooo-WM 정량 0 자인)·기억(PokéWorld 파트너 기억 31→91% — **메모리를 가중치 안으로**, [[에이전트-메모리-레이어]]의 정반대 해법)으로 3면 확장.
+
+### 🏆 주요 발견
+- [[mirage]] — 51.3M · 2비트 22MB로 장면·오픈 어휘 객체·마스크·OCR·관계·선택형을 **1회 추론**으로(S26 NPU 74ms) — 인식 파이프라인 멀티스테이지가 단일 호출로 · 🔴 표준 벤치 0 · **한글 OCR 불가**(라틴 306자) · dl:♥ 256:1 볼트 최대([[계수기-배수]] HF형 등재)
+- [[ORGWorld]] — **HF 데일리 1위** · 9시간 근무일 벤치(회사 56 · 도구 106 · 동료 15): 필수 업무 전부 완료 + 금지행동 0일 때만 그날 성공(프로그램 검증) · Fable 5.2 69.6% · **13개 모델 20% 미만** — 판정 단위가 "과제"→"하루 근무"로 확장된 첫 벤치 · "시트 신규 행은 알림 없음" = 조직 인프라 인지까지 측정
+- [[WBench-Long]] — 월드모델 **1분~1시간 세션 첫 시간축 벤치**(840 세션): 절반이 수 분 내 생성 한계 · 최강 모델도 10분 초과 재방문 **19.39%** · 1시간 9개 중 6개 회전 오차 유의 — "한계는 화질이 아니라 시간"
+- [[PokéWorld]] — 영상 세계모델이 몇 시간 전 선택을 기억: 3단계 레시피(paired rollout)로 파트너 기억 **31%→91%** · 이력 1%→86% — [[에이전트-메모리-레이어]] 정반대 **"메모리를 가중치 안으로"** · 서울대 VGI · 코드 공개 · 🔴 게임 1종(최유리 조건)
+- [[DR-Tulu-2]] — 실제 웹 대신 **자동 생성 시뮬 검색 환경**에서 순수 RL: 4B로 10 벤치 중 9개 오픈 1위(평균 49.3 vs 39.6) · 검색 대기 233배·비용 260배 절감 · 🏆 "약한 검색기로 학습할수록 정책이 끈질긴다" — RL 환경 설계 원칙 실증 · 🏆 [[자기제한-명시]] **반대 9번째 뭉갬형**
+- 문서 파서 3자 경쟁 — [[PaddleOCR-VL-1.8]](CMLOCRBench 91.02 **한국어 포함 최강** · 0.9B · 🔴 카드 TODO 4개 · 기본 꺼짐 기능) vs [[granite-docling-v2-2b]](DocLang **좌표 보존** · MLX 6GB · 자체 채점 95.8) — **상호 비교표 없는 두 "1위"**([[비매칭-비교]]) · [[granite-docling-v2-500m]] 밀도 라우터(빽빽한 페이지만 256토큰 — 0.54B로 3B급 표 경쟁) · 결론: **한국어 문서는 2B · 영문 대량 PDF는 500M** · actionable 높음
+- [[MSA2]] — KV 캐시 **4배 감소**의 비밀은 어텐션 수학이 아니라 "연산 밀도"(MQA에 쿼리 헤드·차원 확장) · FP8 디코딩 8배 · KV 전체 CPU 오프로드(2층 lookahead) — [[latent-MoE]](파라미터 절약)와 나란히 **어텐션 상태 절약** 축 · KV 공유는 조건에 따라 독(절제실험 표)
+- [[Editkin]] — EditGraph+MCP 영상 편집([[ohmygame]] "하네스가 제품"의 편집판) · 🔴 **소스 동결 공지(11-05)가 트렌딩 재진입(하루 +305)에 선행** — "트렌딩 유입→상용화→동결" 채택 전 공지 날짜 교훈
+- [[icm-architect]] — 폴더 구조=에이전트 아키텍처(ICM) · **walk test**("기억 없는 에이전트가 파일만 보고 상태 파악 가능한가") · 🎯 **이 볼트(raw→wiki→index→log)가 ICM 대상 그 자체** — Restructure 감사 actionable(중간)
+- [[VisionPsy2-850M-GGUF]] — 공식 GGUF가 **양자화 손실을 26벤치 표로 공개**(Q4_K_M-i −0.36 · Q4_0 −1.50) · [[freebuff]] "무료 모델 Q8_0 서빙 가능" 고지 — **수치 공개의 모범 사례 2건이 상업 배포에서 나옴**
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건 30배치** — 전건 문서/카드/arXiv XML/레포 메타/HF API 판독만 · OCR 3자 대조 · Strata 스모크 · icm 감사 전부 미실행
+- **논문 본문 표 수치 전부 수집기 판독 인용** — 수집기가 12-07 자기보고에서 "5편 모두 arXiv HTML 본문 확인(ORGWorld 표 2 · MSA2 표 1 · CodeV 표 1–2 · Zoooo-WM 한계 절 · PokéWorld 초록)"이라 명시했으나 **볼트는 제목·게재일만 독립 확인** — 본문 PDF 미판독 · DnA·AirViewCars·Active-Perception·WBench-Long·DR-Tulu-2 표도 수집기 인용
+- **mirage 256:1 원인 가설 미검증** — "런타임 번들에 모델 다운로드가 묶였다"는 설치 스크립트(`pip install cactus-compute`) 미판독 추정 · 검증 전까지 추정으로 기재
+- **코드·데이터 공개 불명 2건**(AirViewCars — HF 페이지 미표기 · CodeV — 코드 레포 있으나 가중치 공개 여부 미확인) · [[figma-mcp-server-guide]] **라이선스 미표기**
+- cellgemma-e4b — 생명과학: 볼트 관심 밖 + 신규 도메인 기준(소스 5개+) 미달 → **ai-news 유지 판정**(재검토 조건: 생물학 소스 5개+)
+- 12-06 배치는 수집 후 **1일 경과** 상태로 처리(어제 인제스트 세션 중 도착 — 12-06 log "처리 중 도착" 항목 그대로 이월) · 오늘은 이틀분을 한 세션에서 일괄 처리
+- git 커밋 안 함 (볼트는 git 미사용) · 작업 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/`(update_domains · update_canvas · update_index · clean_raw · write_log)
+
+### 🔥 actionable 최우선
+1. **한국어 문서 OCR 3자 대조** (신규 · **높음**) — PaddleOCR-VL-1.8 vs granite-docling-v2-2b vs [[kordoc]]: 상호 비교표 없는 두 "1위" · 왜곡 보정 옵션 켬/끔 이중 측정
+2. **Qwen4-35B-A3B GGUF 로컬 스모크** (기존 · 높음 유지) + **Strata 팩 스모크** (신규 · 중간 — 대체 실행 경로 비교)
+3. **embeddinggemma-2-GGUF** (기존 · 🔴최우선 유지) — 한국어 임베딩 1회 측정 대기(31배치)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **0건** — 처리 세션 중 신규 도착 없음(처리 후 `^- URL:` = 0)
+- 🔜 수집기 "다음 후보" 예고(GitHub): trailhq/Trail-Code(★11,654 · 팀 공유 에이전트 메모리) · lightseekorg/tokenspeed · Armur-Ai/Pentest-Swarm-AI — Decepticon 정책 적용 대상
+- 🔜 HF논문: Inverse VFX(23) · EasySwitch(17) · Robots Should Not Start Over(15) · VideoPkg(14)
+- 🔜 HF모델: RecursiveSI/flint-v1.1 · xiaomi-lens-0 · duplex-v0 · BEN3 · Ming-Image-0.2-Design-Layer · google/medgemma-2-E4B-it(**게이트 — 카드 열람 불가 보류**)
+- 🔜 mlx-lm — 볼트 미보유 판정으로 다음 배치 수록 가능(수록 시 `find -iname` 중복 검사 선행 — [[정규명-우선-중복검사]])

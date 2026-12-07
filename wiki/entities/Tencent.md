@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, tencent, agent-infra, sandbox, hunyuan, browser-automation, entity]
 created: 2026-07-04
-updated: 2026-12-03
-sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md, DiffusionPOND.md]
+updated: 2026-12-07
+sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md, DiffusionPOND.md, CodeV.md]
 reliability: high
 ---
 
@@ -104,3 +104,6 @@ reliability: high
 
 ## 🔄 2026-12-03
 - 🆕 **[[DiffusionPOND]]** (arXiv 2612.03900 · 업보트 42) — **Tencent Games Central Tech** 소속. few-step 확산 생성기 온라인 RL(교사·보상 그래디언트·우도 불필요) · Wan2.1-1.3B VBench 84.25 · GPU 764시간(경쟁법 3.5배 절감) · MiniMax-H3 33B 오디오+비디오까지 확장. 코드 ★16 · Python 2.47MB · Apache-2.0(논문 당일 생성). 게임 사업부가 생성 모델 튜닝 경로를 공개한 사례.
+
+## 🔄 2026-12-07
+- 🆕 **[[CodeV]]** (arXiv 2612.07890 · 업보트 31 · 12-04 게재) — 계층형 에이전트가 3D 코드로 동작·카메라 대역을 만들고 전용 렌더러가 실사화하는 제어형 영상 생성. 자체 CodeVid-Bench 종합 0.791 > Seedance 2.5 0.778 — 단 신체 무결성·시각 품질은 열세, 비교 기준이 자작 벤치([[한정어-탈락]] 경미 유죄 판정). 코드 공개(robingg1/CodeV) — 가중치 공개 여부 미확인([[선언된-구현체-공백]] 신유형).

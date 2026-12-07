@@ -4,7 +4,7 @@ type: entity
 domain: local-llm
 tags: [HuggingFace, 조직, Alibaba, 오픈웨이트, VLM, 파생생태계, apache-2.0]
 created: 2026-09-29
-updated: 2026-12-06
+updated: 2026-12-07
 sources: [Qwen3.8-27B.md, DN-MOPD.md, Ternary-Bonsai-2-27B.md, Qwen4-35B-A3B.md, Grounded-Policy-Learning.md]
 reliability: medium
 ---
@@ -149,3 +149,6 @@ reliability: medium
 - 🆕 [[Qwen4-35B-A3B]] — Qwen4 오픈 시리즈 첫 공개(35B MoE · 활성 3B · 12-03 · Apache-2.0). DeepSWE 61.8로 Qwen3.8-27B(42.2) 대비 +19.6 — 볼트 보유 모델 대비 에이전트 코딩 대폭 상승, local-llm 기본 교체 후보 1순위. 단 GPQA 86.9 < 27B 89.2 · Terminal Bench 4.1 21.2 < Flash-Next 24.2(전방위 우위 아님 — 카드 차트가 지는 항목도 그대로 표시).
 - [[원본-파생-역전]] — 비공식 unsloth GGUF dl이 원본의 106.7배(수집 시점 · 현재 116.7배) — 재배포형 등재. 12-03 "dl30 창 지연" 추론이 하루 만에 관측으로 확인(dl30 33,535 → 63,617).
 - [[Grounded-Policy-Learning]] — KAIST가 Qwen3.5-9B 기반 CUA를 반사실 학습으로 OSWorld 37.6 → 48.0.
+
+## 🔄 2026-12-07
+- **[[Qwen4-35B-A3B]] 역전 추적 3일째(볼트 실측)**: 원본 dl30 **102,783**(하루 +39,166) · unsloth GGUF 11,246,009 = **109.3배**(116.7 → 109.3 — 원본이 더 빨리 늘어 배수 축소). ⚖️ **공식 FP8 판정**: Qwen 조직 자체 Qwen4-35B-A3B-FP8 dl30 **62,978** — 공식 양자화는 별도 소스 불필요, 원본 페이지 병기(Kolibri/MiniCPM5 선례). [[원본-파생-역전]] · [[계수기-배수]] 갱신.

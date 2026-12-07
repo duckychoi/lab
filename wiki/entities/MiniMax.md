@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, entity, minimax, china, video-generation, omni-modal, hailuo, partial-open-source]
 created: 2026-08-29
-updated: 2026-11-22
-sources: [MiniMax-H3-Image.md, P-H3-Image-Comfy.md, MiniMax-H3.md, MiniMax-M2.7.md, MiniMax-M3.md, MiniMax-Sparse-Attention.md, MiniMax-H3-Turbo-Lora.md, MiniMax-H3-Physical-Reasoning.md, FreeVideo.md]
+updated: 2026-12-07
+sources: [MiniMax-H3-Image.md, P-H3-Image-Comfy.md, MiniMax-H3.md, MiniMax-M2.7.md, MiniMax-M3.md, MiniMax-Sparse-Attention.md, MiniMax-H3-Turbo-Lora.md, MiniMax-H3-Physical-Reasoning.md, FreeVideo.md, MSA2.md]
 reliability: medium
 ---
 
@@ -77,3 +77,6 @@ reliability: medium
 
 ## 2026-11-22 갱신
 - 🔴 [[FreeVideo]] (★4,205) — H3 를 VRAM 8GB 부터 돌린다는 서드파티 추론 엔진. 코드는 Apache-2.0, **가중치는 H3 Community License**(README 149행 "territorial and acceptable-use restrictions"). [[라이선스-지역-제외]] 파생 8번째 — 이번에는 파생 쪽이 제한의 존재를 README 에 적었다.
+
+## 🔄 2026-12-07
+- 🆕 **[[MSA2]]** (arXiv 2612.07395 · 업보트 33 · 12-04 게재 · 23 저자) — MiniMax-M4 전 층에 적용된 하드웨어 맞춤 희소 어텐션: MQA + 쿼리 헤드·헤드 차원 확장으로 연산 밀도 ↑, lookahead 점수로 디코딩 중 KV 캐시 전체 CPU 강등. 주장: KV 캐시 M3 대비 1/4 · TFLOP/s FP8 prefill 4.48배. 볼트 등재 첫 **아키텍처 논문** 축. 🟡 "품질 희생 거의 없음"은 대형 직접 비교표 미확인 — [[한정어-탈락]] 판정 보류.

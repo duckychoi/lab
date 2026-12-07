@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [entity, company, china, ernie, unified-multimodal]
 created: 2026-12-03
-updated: 2026-12-05
-sources: [Beers.md, Unlimited-SVG.md, ERNIE-5.5-Flash-Preview.md]
+updated: 2026-12-07
+sources: [Beers.md, Unlimited-SVG.md, ERNIE-5.5-Flash-Preview.md, PaddleOCR-VL-1.8.md]
 reliability: high
 ---
 
@@ -22,3 +22,6 @@ reliability: high
 
 ## 관련 페이지
 - [[Beers]] · [[Unlimited-SVG]] · [[ERNIE-5.5-Flash-Preview]] · [[Qwen]] (Beers 기반 백본 제공) · [[DeepSeek-OCR]] 계열 인코더([[Unlimited-SVG]]) · [[local-llm]]
+
+## 🔄 2026-12-07
+- 🆕 **[[PaddleOCR-VL-1.8]]** (PaddlePaddle 조직 · dl30 19,160 볼트 실측 · Apache-2.0) — 0.9B 문서 파서 + PP-DocLayoutV4 레이아웃(왜곡 보정 · 읽기 순서). Baidu의 문서 AI 트랙(ERNIE 언어 축과 별개) — 한국어 포함 17개 언어 벤치 표 공개. 🔴 카드 TODO 4개 잔존(공식 카드 미완성) · 차트·도장·왜곡 보정은 기본 꺼짐(벤치는 켠 상태)을 명시.

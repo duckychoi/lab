@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, entity, meituan, longcat, moe, china, big-tech]
 created: 2026-07-09
-updated: 2026-11-11
-sources: [dNaViT.md, LongCat-2.0.md]
+updated: 2026-12-07
+sources: [dNaViT.md, LongCat-2.0.md, WBench-Long.md]
 reliability: high
 ---
 
@@ -32,3 +32,6 @@ reliability: high
 
 ## 🔄 2026-11-11
 - 🆕 [[dNaViT]] — LongCat 팀의 네이티브 해상도 이산 비전 토크나이저(HF Daily Papers 11-11 업보트 1위 · 28). 초록 수치 0 · 코드 미공개.
+
+## 🔄 2026-12-07
+- 🆕 **[[WBench-Long]]** (arXiv 2612.05396 · 업보트 32 · 12-03 게재 · LongCat 팀) — 대화형 월드모델을 1분~1시간 세션 840개로 재는 벤치: 17개 중 약 절반 수 분 내 생성 한계 · 최강 모델 재방문 2분 이내 82.52% → 10분 초과 19.39%. 코드 공개(meituan-longcat/WBench-Long ★2). 한계 절이 평가 범위(정적 합성 장면 카메라 이동만)를 스스로 한정([[자기제한-명시]] 긍정).
