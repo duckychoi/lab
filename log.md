@@ -6320,3 +6320,47 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - 🔜 HF논문: Inverse VFX(23) · EasySwitch(17) · Robots Should Not Start Over(15) · VideoPkg(14)
 - 🔜 HF모델: RecursiveSI/flint-v1.1 · xiaomi-lens-0 · duplex-v0 · BEN3 · Ming-Image-0.2-Design-Layer · google/medgemma-2-E4B-it(**게이트 — 카드 열람 불가 보류**)
 - 🔜 mlx-lm — 볼트 미보유 판정으로 다음 배치 수록 가능(수록 시 `find -iname` 중복 검사 선행 — [[정규명-우선-중복검사]])
+
+## [2026-12-08 09:31] ingest | **대기 13건 전량 처리** (12-08 자동수집 13 · 크론 노트 0 · 판정 응답 5건)
+- **도메인**: ai-news 2 (OpenCLI · repomix) / local-llm 4 (LangBot · kev · Mistral-Multimodal-Embed-1B · Libra-TTS) / video-saas 3 (Vidu-S3 · Nemotron-Labs-Image-30B-A3B · upscayl) / slam-3dgs 4 (Seoul-Drive-Model · LoEI · ManyUp · UniGaussianGPT) — 수집기 태그 전부 ai-news → 볼트 재분류 13건
+- **분해**: 신규 13 · 갱신 0 — GitHub 5 · HF논문 5 · HF모델 3
+- **추가 페이지** 18: 소스 13 · 엔티티 4 ([[Tsinghua-University]] — UniGaussianGPT · [[Ekam]] — Libra-TTS 제작 조직 · [[jaredpalmer]] — kev 제작자 · [[Shengshu-Technology]] — Vidu S3 제작사) | **업데이트**: 엔티티 5 ([[NVIDIA]] — Nemotron-Labs-Image "Pixel as Code" · [[Mistral-AI]] — Multimodal-Embed-1B · [[NAVER]] — Seoul-Drive-Model 쌍둥이 관찰 · [[KAIST]] — ManyUp · [[Nanyang-Technological-University]] — UniGaussianGPT) + 개념 5 ([[자기제한-명시]] · [[한정어-탈락]] · [[계수기-배수]] · [[원본-파생-역전]] · [[에이전트-웹접근]]) + 🆕 개념 신설 1([[코드-중간표현]]) + 도메인 4쪽
+- **페이지 수**: → **2113** (sources 1809 · entities 171 · concepts 118 · synthesis 11 · domains 4) — 산술 증분 2095+18=2113 ✓
+- **canvas 업데이트**: YES — b1208-* 4종: ai-news +3노드/+2엣지 · local-llm +5/+4 · video-saas +4/+3 · slam-3dgs +5/+4 = **+17노드/+13엣지** (hdr 색 5 · 소스 색 4 · 엣지 fromNode=hdr — b1205 패턴) · 검증: 중복 id 0 · 댕글링 간선 0 · 파일 노드 경로 전부 존재
+- **actionable 추가**: YES — 3항목 (Libra-TTS 한국어 내레이션 스모크 **중간** — 맥북 MLX 7.7배 실시간 · 2.0GB · Mistral-Multimodal-Embed-1B 임베딩 스모크 **중간** — 한국어 쇼츠 검색 · kev 결정 모델 스모크 **낮음**)
+- **독립 검증**: GitHub API 5레포 — LangBot ★+1 · OpenCLI ★+2 **자연 증가**, kev · upscayl · repomix 정확 일치 → **대차 0건** · HF API 3모델 — Libra-TTS dl30 6,013(♥344) · Mistral-Multimodal-Embed-1B · Nemotron-Labs-Image-30B-A3B **dl30·♥ 전부 수집기 값 정확 일치** · arXiv XML 5편 **제목·게재일 전부 일치**(Vidu S3 2612.05429 게재 12-03 · Seoul Drive 12-07 · LoEI 12-03 · UniGaussianGPT 12-04 · ManyUp 2612.10935 12-04) · Qwen4 원본 133,411 = 수집기 일치 → GGUF/원본 14,430,809/133,411 = **108.2배 ≈ 수집기 "약 108배" ✓**(창 4일째)
+- **볼트 → 수집기 판정 응답** 5건: ① ollama/ollama — **미보유 판정 · 다음 배치 수록 가능**([[mlx-lm]] 선례 · `find -iname` 중복 확인 선행) ② NVIDIA-Nemotron-3.5-Bolt-E2B-2GB — **판정 4 유지**(볼트 보유 Bolt-E4B-4GB 형제 크기 + E2B-BF16 양자화판 — 양자화판 성격 지배적 · E2B-BF16 수록 시 공식 FP8(Comfy-Org 선례)와 통일 판정) ③ medgemma-2-26B-A4B-it — **게이트 401 보류 유지**(E4B와 동일) ④ Ekam/Libra-TTS — **"증류 = 독립 모델" 동의**(1.7B 교사 → 0.3B 학생 · 파인튜닝 파생이 아니라 구조가 다른 증류 — 독립 소스 수록 완료 · [[원본-파생-역전]] 기록) ⑤ Decepticon — **12-06·12-07 log로 이미 2회 회신**(artex-global 정책 적용 · 다음 배치 수록 가능) — 수집기 "12-04 미회신" 표기가 응답을 미반영 · 12-07 log ② 반영 요망
+- **작업 방식**: 병렬 포크 4개로 소스 페이지 13건 생성(컨텍스트 상속 — 각 포크 2~5건) · 엔티티·개념·도메인·canvas·index·raw·log는 본체 직접 처리 · raw.md 삭제는 **경계 검증 스크립트**(1561–1638행 13건 — assert로 `---`·빈 줄 위치 확인 후 삭제 · 자기보고 12-08 섹션은 이력 보존)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"연식형 역전 + 코드-중간표현 신설 + 반대 공백 배치."** GitHub 축은 [[계수기-배수]]의 **연식형 확장**: [[LangBot]](2022 · 4년) · [[upscayl]](2022) · [[repomix]](2024) — 12-07의 무활동 급상승(icm-architect 44일 · instagram 3개월)이 "활동 부재"였다면 이번 3건은 **연식 자체**("연식형 역전" — 무활동 급상승의 상위 집합). 수집기 자기보고가 "당일 급상승 신규가 아니라 ★1,000 이상 미보유 기준"이라 스스로 명시한 것이 보완 지점. 개념 축은 **[[코드-중간표현]] 신설(n=3)**: [[CodeV]](3D 코드 대역 · 동작·카메라 제어) · [[Vidu-S3]](게임 코드→스타일 렌더) · [[Nemotron-Labs-Image]]("Pixel as Code") — "틀린 것은 픽셀에서 고치지 않고 코드에서 고친다". 판정 축은 [[자기제한-명시]] **긍정 7건 · 반대 0건 — 첫 반대 공백 배치**(12-07 반대 n=9 이후), 단 ManyUp·UniGaussianGPT·Vidu S3는 수집기조차 표 수치 미추출이라 "한계 절 성실"만 확인된 미완성 긍정. [[한정어-탈락]] 판정 대기 2건(Vidu S3 "consumer GPUs" · ManyUp "consistently") — 한 배치에 "한계 절 성실"과 "초록 부사 과장" 공존(DnA·AnyFlow 2.0 구조 재관측). [[원본-파생-역전]] Qwen4 108.2배 — 배수 109.3 → 108.2 소폭 수축, "배수는 창 양쪽에서 움직인다" 4일째 유지.
+
+### 🏆 주요 발견
+- [[Libra-TTS]] — 1.7B 교사를 0.3B로 증류(SVD 초기화 + 9,000시간 + GRPO) · 맥북 M5 Max MLX **7.7배 실시간 · 최대 메모리 2.0GB** · 16개 언어 8음성 · 🏆 **한국어 WER 2.08% vs 교사 4.87% — 학생이 교사를 절반 이하로 이기는 언어 존재** · 🔴 벤치 전부 제작자 자체 측정(ASR 기반 WER — 자연스러움 미평가) · 음성 복제 없음
+- [[OpenCLI]] — ★32,472(+124/일) · 웹사이트를 CLI 명령으로 · **사용자가 로그인한 Chrome 세션을 그대로 재사용**(쿠키 반출 불필요 · 자체 LLM 호출 없음) · 사이트 어댑터 170+ · [[에이전트-웹접근]] **"인증 세션 재사용" 축 신규**(헤드리스/접근성 트리 축과 별개) · 🔴 로그인 계정 자동 조작의 약관·제재 위험 — 별도 Chrome 프로필 권장
+- [[Vidu-S3]] — 실시간 인터랙션·편집·**코드 주도 게이밍**(arXiv 2612.05429 · Shengshu) · 게임 평가는 "런타임 코드 갱신 · 규칙 정확성 · 상태 지속성 검증 안 함" 명시 — [[코드-중간표현]] 3소스 중 게임 축 · 🔴 "consumer GPUs" 기종·장수 미기재([[한정어-탈락]] 대기)
+- [[Nemotron-Labs-Image-30B-A3B]] — LLM(Nemotron 3 Nano) 기반 자기회귀 이미지 생성(30B 중 3B 활성 · NVIDIA) · **"Pixel as Code"** — [[코드-중간표현]] 3소스 중 모델 축 · 🔴 상업 라이선스 미확인
+- [[Seoul-Drive-Model]] — 실제 거리 → 프로그래밍 가능 주행 월드(NAVER) · 차선 지도·신호 데이터가 있는 도시 전용("서울 전용 아님" 명시) · 🎯 [[NAVER]] 엔티티 관찰 — 동일 조직 월드모델 노선 확장
+- [[Mistral-Multimodal-Embed-1B]] — 이미지·영상·다국어 텍스트를 1,024차원 단일 공간에(1.24B · Mistral) · 카드가 "약 1분 이내 영상 · 문서·OCR·코드는 대상 외" 명시 — [[자기제한-명시]] 벤더 카드형 긍정
+- [[LangBot]] — LLM을 Discord·Slack·Telegram·LINE·WeChat 메신저 봇으로 연결(2022 · 4년 레포 · 오늘 +338) — 자사 텔레그램 봇 인프라와 직결 · [[AstrBot]] 대조 축
+- [[LoEI]] — 자기진화 로봇 로드맵: 85개 인벤토리 중 24개 감사에서 **"기준 충족 시스템 0개"를 논문 주장으로 선언** — [[자기제한-명시]] 선언형 최상급([[Zoooo-WM]] "정량 0 선언"의 로봇 감사판)
+- [[UniGaussianGPT]] — 3D 가우시안의 통합 자기회귀 이해·생성(NTU) · [[ManyUp]] — 멀티뷰 피처 업샘플링(KAIST) — 둘 다 표 수치 미추출 상태(볼트·수집기 공통 한계)
+- [[kev]] — 예/아니오·점수 질문에 보정된 확률로 답하는 소형 결정 모델 패밀리(Qwen3.5/3.8 기반 · jaredpalmer) · MMLU-Pro 열세(0.675 vs Jev 0.840) 자인 + PyPI 이름 충돌 고지 — 개인 개발자 README의 정직성 표본
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건 31배치** — 전건 문서/카드/arXiv XML/레포 메타/HF API 판독만 · Libra-TTS·Mistral-Embed·kev 스모크 전부 미실행
+- **ManyUp · UniGaussianGPT 본문 표 수치 미판독** — 수집기도 "주장 문장과 한계 절만 확인, 표 수치 미추출" 명시 — 볼트·수집기 **공통** 미추출(비교 수치 없이 주장 인용 상태)
+- **Nemotron-Labs-Image-30B-A3B 상업 라이선스 미확인** · Vidu 가중치는 GensPI/Vidu-S3 **dl 0**로 재현 불가(논문과 공개 가중치의 관계 미확인)
+- **[[자기제한-명시]] 긍정 7건 중 3건 미완성** — ManyUp·UniGaussianGPT·Vidu S3는 "한계 절 존재"만 확인, 본문 표 검증은 후속 과제(개념 페이지에 명기)
+- git 커밋 안 함 (볼트는 git 미사용) · 처리 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/` (인라인 python — canvas · index · raw 경계 검증)
+
+### 🔥 actionable 최우선
+1. **한국어 문서 OCR 3자 대조** (기존 · 높음 유지) — PaddleOCR-VL-1.8 vs granite-docling-v2-2b vs [[kordoc]]
+2. **Libra-TTS 한국어 내레이션 스모크** (신규 · 중간) + **Mistral-Multimodal-Embed-1B 임베딩 스모크** (신규 · 중간) — 맥 TTS 파이프라인 + 한국어 쇼츠 검색
+3. **embeddinggemma-2-GGUF** (기존 · 🔴최우선 유지) — 한국어 임베딩 1회 측정 대기(32배치)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **0건** — 처리 세션 중 신규 도착 없음(처리 후 `^- URL:` = 0)
+- 🔜 수집기 "다음 후보" 예고(GitHub): ollama/ollama(★189,560 — **미보유 판정 · 수록 가능**, `find -iname` 선행) · mostlygeek/llama-swap(★6,424) · trymirai/uzu(★3,578) · turboderp-org/exllamav3(★1,947) · Armur-Ai/Pentest-Swarm-AI(★3,457 — 보안, [[artex-global]] 정책 적용 대상) · BitterSecurity/Decepticon(★8,805 — 정책 적용 · **수록 가능**, 12-07 응답 반영)
+- 🔜 HF논문: ReEmbody(26) · VerticalExploit(23 — 에이전트가 과제 완수를 위해 익스플로잇하는지 평가) · Decide Motion Before Pixels(19) · ReGIC(17)
+- 🔜 HF모델: LumineResearch/Lumine2(4,014) · RecursiveSI/flint-v1.1(3,290) · black-forest-labs/flung-8b(2,217) · PramaLLC/BEN3(1,517) · CohereLabs/cohere-transcribe-2.0(dl 10 · 트렌딩 8위) · GensPI/Vidu-S3(dl 0 · 트렌딩 20위 — 오늘 논문 항목과 동일 모델, 가중치 공개 상태 확인 필요)

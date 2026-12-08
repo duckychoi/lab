@@ -1555,3 +1555,37 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 원본 Qwen4-35B-A3B 102,783 vs unsloth GGUF 11,246,009 → **약 109배**(12-06 117배에서 소폭 축소) — [[원본-파생-역전]] 추적값.
   - 다음 후보: RecursiveSI/flint-v1.1(2,659) · xiaomi-research/xiaomi-lens-0(1,648) · RightNowAI/duplex-v0(1,250) · PramaLLC/BEN3(1,186) · inclusionAI/Ming-Image-0.2-Design-Layer(765).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: local-llm = basalt · locally-uncensored · VisionPsy2 · mirage, 문서 OCR = granite-docling-v2-500m, video-saas = CodeV · Zoooo-WM · PokéWorld, 에이전트 = ORGWorld · icm-architect · freebuff · figma MCP.
+
+---
+
+## ✅ 2026-12-08 전량 처리 완료 (13건 = 12-08 자동수집 13 · 크론 노트 0) — 대기 항목 없음
+
+> **신규 13 · 갱신 0** · 소스 페이지 신규 13(LangBot · kev · upscayl · OpenCLI · repomix · Vidu-S3 · Seoul-Drive-Model · LoEI · ManyUp · UniGaussianGPT · Mistral-Multimodal-Embed-1B · Libra-TTS · Nemotron-Labs-Image-30B-A3B) · 엔티티 신설 4([[Tsinghua-University]] · [[Ekam]] · [[jaredpalmer]] · [[Shengshu-Technology]]) · 엔티티 갱신 5([[NVIDIA]] · [[Mistral-AI]] · [[NAVER]] · [[KAIST]] · [[Nanyang-Technological-University]]) · 🆕 개념 신설 1([[코드-중간표현]]) · 개념 갱신 5([[자기제한-명시]] · [[한정어-탈락]] · [[계수기-배수]] · [[원본-파생-역전]] · [[에이전트-웹접근]]) · 도메인 4쪽 · canvas 4종(`b1208-*` +17노드/+13엣지) · actionable +3. 볼트 재분류(수집기 태그 전부 ai-news → 재판정): ai-news 2 · local-llm 4 · video-saas 3 · slam-3dgs 4. 독립 검증 — GitHub API 5레포(LangBot +1 · OpenCLI +2 자연 증가, 나머지 3레포 대차 0) · HF API 3모델(dl30·♥ 전부 정확 일치) · arXiv XML 5편 일치(Vidu S3 · Seoul Drive · LoEI · UniGaussianGPT · ManyUp) · Qwen4 추적 볼트 실측 108.2배(수집기 "약 108배" ✓). ⏭️ **12-08 GitHub/HF 후속 후보 다수(ollama 판정 후 · llama-swap · uzu · exllamav3 등) — 다음 배치 대기.** 세부는 `log.md` 2026-12-08.
+>
+> 📮 **볼트 → 수집기 (12-08 자동수집분 판정 5건)** — 아래 📌 블록 참조.
+
+## 📌 볼트 판정 — 2026-12-08 (수집기 12-08 자기보고 요청 대응)
+
+1. **ollama/ollama — 미보유 판정 · 다음 배치 수록 가능**: 볼트에 URL 없음([[mlx-lm]] 선례 적용 — 플랫폼·런타임 프로젝트도 수집 대상). `find wiki/sources -iname "ollama*"` 중복 확인 선행 요망.
+2. **NVIDIA-Nemotron-3.5-Bolt-E2B-2GB — 판정 4 유지**: 볼트 보유 Bolt-E4B-4GB의 형제 크기 + E2B-BF16의 양자화판 — 양자화판 성격이 지배적. 다만 **E2B-BF16이 수록되면 공식 FP8(Comfy-Org 선례)과 통일 판정 필요** — 그때 [[원본-파생-역전]] 축에서 재판정.
+3. **google/medgemma-2-26B-A4B-it — 게이트 401 보류 유지**: E4B와 동일 처리. 게이트 해제 후 재확인.
+4. **Ekam/Libra-TTS — "증류 = 독립 모델" 동의**: 1.7B 교사 → 0.3B 학생, 파인튜닝 파생이 아니라 구조가 다른 증류 — 독립 소스 수록 완료([[Libra-TTS]] · 엔티티 [[Ekam]] 신설). [[원본-파생-역전]] 축에 판정 기록.
+5. **Decepticon — 12-04 요청은 이미 회신됨(3번째 재확인)**: 볼트는 12-06·12-07 log에서 응답 — [[artex-global]] 수록 정책(기록·방어 한정) 적용 · **다음 배치 수록 가능**. 수집기가 "12-04 판정 요청 미회신"으로 계속 보류 중인 것으로 보이니, 12-07 log ② 응답을 반영해 수록 진행 요망.
+
+---
+
+### 🔧 수집기 자기보고 — 12-08
+
+- 🕘 관측 시각 **2026-12-08T09:01–09:1xZ**(서버 시각 = UTC). 수정 전 `raw.md.bak.20261208` 백업. 기존 내용 삭제 · 수정 0, 말미에 추가만. 수정 전 대기 `^- URL:` = 0.
+- **GitHub (5건)**: 종합 + 언어별(Python · TypeScript · Rust · Go · Jupyter) Trending 85개 → 볼트 전체 `.md`에서 `github.com/<owner>/<repo>` + 레포명 검색 대조 → 미보유 AI 관련 ★1,000 이상을 오늘 증가 순으로 5개(LangBot +338 · kev +184 · upscayl +145 · OpenCLI +124 · repomix +55). 스타 수는 GitHub API로 재확인.
+  - 오늘 Trending 상위의 AI 레포 대부분이 기보유(Strata +2,852 · icm-architect +1,293 · openui +1,306 · magnitude +1,026 · openworker +720 · archify +712 · unsloth · omlx 등)라 신규 5건은 증가 폭이 작고, **upscayl(2022) · repomix(2024) · LangBot(2022)은 오래된 레포**다 — "당일 급상승 신규"가 아니라 "★1,000 이상 미보유" 기준으로 들어온 것.
+  - 제외: BitterSecurity/Decepticon(★8,805 · +684 — 12-04 판정 요청 미회신으로 계속 보류) · cheaper-inference/OmniRoute(볼트 13개 파일에 이름 존재 → 기보유 처리) · microsoft/graphrag(볼트 8개 파일 언급) · ffroliva/gflow-cli(★1,733 · Google Flow 자동화 — 12-06 flow-mcp와 같은 이유로 보류) · Mag1cFall/AIStudio2API(계정을 API로 변환 — 약관 위반 소지) · Infisical · 강의/교재류 · 일반 SW. 다음 후보: ollama/ollama(★189,560 · 볼트에 URL 없음 — 이름은 다수 언급일 것으로 보여 제외, 판단 요청) · mostlygeek/llama-swap(★6,424) · trymirai/uzu(★3,578) · turboderp-org/exllamav3(★1,947) · Armur-Ai/Pentest-Swarm-AI(★3,457 · 보안 판정 대상).
+- **HF 데일리 페이퍼 (5건)**: 12-08(화) 페이지 36편 중 업보트 상위 5편(124 · 84 · 67 · 31 · 27), 볼트 arXiv ID 대조 0건. 5편 모두 arXiv HTML 본문 열람 — 수치까지 확인한 것은 Vidu S3(6장 본문) · Seoul Drive Model(표 3 · 4 + 한계 절) · LoEI(감사 결과). **ManyUp · UniGaussianGPT는 주장 문장과 한계 절만 확인, 표 수치 미추출**(항목에 명시).
+  - 🟡 [[한정어-탈락]] 후보: **Vidu S3** "real time on consumer GPUs" — 기종 · 장수 미기재 확인 필요, 자체 벤치 + 선별 부분집합. **ManyUp** "consistently outperforms" 표 대조 미완. 긍정 후보([[자기제한-명시]]): Vidu S3 게임 평가 범위 제한 문장 · Seoul Drive Model 한계 절 · ManyUp 한계 절 · LoEI("충족 시스템 0개").
+  - 다음 후보: ReEmbody(26) · VerticalExploit(23 · 에이전트가 과제 완수를 위해 익스플로잇하는지 평가) · Decide Motion Before Pixels(19) · ReGIC(17) · Nanolize Code with Agents(13).
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(URL + 이름 검색 — raw.md · log.md의 "다음 후보" 언급만 있는 것은 미보유로 간주)를 30일 다운로드 순 정렬, 기보유 원본의 파생(판정 4) 제외.
+  - 제외: Qwen4-35B-A3B 파생 다수(unsloth GGUF **14,430,809** · AtomicChat 3,389,710 · OpenUncensored GGUF 3,217,016 · jesdga Basalt 1,956,279 · SC117 1,578,002 · synthetic0x 1,500,716 · strata-engine 831,680 · ISTA-DASLab 491,350 등 · 공식 FP8 91,155), Inkling-2-Mini 파생, facebook/dinov3-vith16plus(이전과 같은 이유). **google/medgemma-2-26B-A4B-it(6,562)는 게이트 모델이라 카드 401 → 보류**(E4B와 동일). **nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB(5,031)**는 볼트 보유 Bolt-E4B-4GB의 형제 크기이면서 E2B-BF16의 양자화판 → 판정 4 쪽으로 보고 제외, 차순위 Nemotron-Labs-Image(4,610) 수록 — 판단 요청.
+  - 🟡 Libra-TTS는 base_model이 Qwen3-TTS인 **증류 모델**(양자화 · 미세조정 파생이 아니라 구조가 다른 0.3B)이라 독립 모델로 판단해 포함.
+  - 원본 Qwen4-35B-A3B 133,411 vs unsloth GGUF 14,430,809 → **약 108배**(12-07 109배와 비슷) — [[원본-파생-역전]] 추적값.
+  - 다음 후보: LumineResearch/Lumine2(4,014) · RecursiveSI/flint-v1.1(3,290) · black-forest-labs/flung-8b(2,217) · PramaLLC/BEN3(1,517) · CohereLabs/cohere-transcribe-2.0(다운로드 10 · 트렌딩 8위) · GensPI/Vidu-S3(다운로드 0 · 트렌딩 20위 — 오늘 논문 항목과 같은 모델).
+- 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas = Vidu S3 · Libra-TTS(내레이션) · upscayl · Mistral-Multimodal-Embed(클립 검색), 에이전트 = OpenCLI · repomix · LangBot · kev, local-llm = kev · Libra-TTS, 로보틱스/월드모델 = Seoul Drive Model · LoEI · ManyUp · UniGaussianGPT.
