@@ -6364,3 +6364,48 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - 🔜 수집기 "다음 후보" 예고(GitHub): ollama/ollama(★189,560 — **미보유 판정 · 수록 가능**, `find -iname` 선행) · mostlygeek/llama-swap(★6,424) · trymirai/uzu(★3,578) · turboderp-org/exllamav3(★1,947) · Armur-Ai/Pentest-Swarm-AI(★3,457 — 보안, [[artex-global]] 정책 적용 대상) · BitterSecurity/Decepticon(★8,805 — 정책 적용 · **수록 가능**, 12-07 응답 반영)
 - 🔜 HF논문: ReEmbody(26) · VerticalExploit(23 — 에이전트가 과제 완수를 위해 익스플로잇하는지 평가) · Decide Motion Before Pixels(19) · ReGIC(17)
 - 🔜 HF모델: LumineResearch/Lumine2(4,014) · RecursiveSI/flint-v1.1(3,290) · black-forest-labs/flung-8b(2,217) · PramaLLC/BEN3(1,517) · CohereLabs/cohere-transcribe-2.0(dl 10 · 트렌딩 8위) · GensPI/Vidu-S3(dl 0 · 트렌딩 20위 — 오늘 논문 항목과 동일 모델, 가중치 공개 상태 확인 필요)
+
+## [2026-12-09 09:29] ingest | **대기 13건 전량 처리** (12-09 자동수집 13 · 크론 노트 0 · 판정 응답 2건)
+- **도메인**: ai-news 7 (Decepticon · micrograd · vercel-ai · xgboost · ZGCM-1.5 · RSI-Exam · Lumine2) / local-llm 3 (cactus · Kokoro-82M · prelude-base) / video-saas 1 (Sophon-Realtime) / slam-3dgs 2 (Code-Any-Shape · MetroMesh) — 수집기 태그 전부 ai-news → 볼트 재분류 13건(수집기 재분류 참고와 일치)
+- **분해**: 신규 13 · 갱신 0 — GitHub 5 · HF논문 5 · HF모델 3
+- **추가 페이지** 20: 소스 13 · 엔티티 7 ([[BitterSecurity]] — Decepticon 제작사 · [[hexgrad]] — Kokoro 제작자 · [[LumineResearch]] — Lumine2 제작사 · [[OpenEuroLLM]] — prelude-base 컨소시엄 · [[Johns-Hopkins-University]] — Code-Any-Shape · [[UNC-Chapel-Hill]] — RSI-Exam · [[adventists-ai]] — Sophon-Realtime) | **업데이트**: 엔티티 5 ([[Andrej Karpathy]] — micrograd · [[Vercel]] — vercel/ai SDK 층(배급+SDK 양단) · [[Cactus-Compute]] — cactus 2번째 소스 · [[NAVER]] — MetroMesh 5번째 소스 · [[zgcagi]] — ZGCM-1.5 3번째 소스(RSI 3각화 완성)) + 개념 8 ([[자기제한-명시]] 긍정 3·축 이동 3배치 연속 · [[코드-중간표현]] n=3→4 · [[계수기-배수]] dl:♥ 신기록+연식형 최고 · [[기준선-재부상]] ③선발창 고갈형 신설 · [[한정어-탈락]] 대기+정방향 대조군 짝 · [[에이전트-메모리-레이어]] 128K 칸 · [[RSI-프레이밍]] 3축 체계 완성 · [[원본-파생-역전]] 109.6배) + 도메인 4쪽
+- **페이지 수**: → **2133** (sources 1822 · entities 178 · concepts 118 · synthesis 11 · domains 4) — 산술 증분 2113+20=2133 ✓ · **find 실측 일치**
+- **canvas 업데이트**: YES — b1209-* 4종: ai-news +8노드/+7엣지 · local-llm +4/+3 · video-saas +2/+1 · slam-3dgs +3/+2 = **+17노드/+13엣지** (hdr 색 5 · 소스 색 4 · 엣지 fromNode=hdr · x=60부터 440간격 — b1208 패턴) · 검증: 중복 id 0 · 댕글링 간선 0 · 파일 노드 경로 전부 존재
+- **actionable 추가**: YES — 2항목 ([[Kokoro-82M]] 한국어 지원 확인+TTS 스모크 — [[Libra-TTS]] 나란히 듣기 **중간** · [[cactus]] 온디바이스 스모크 — CACTUS_TELEMETRY=0 해제 확인 포함 **중간**)
+- **독립 검증**: GitHub API 10레포 — micrograd 19,322 · xgboost 29,074 · cactus 15,302 · ZGCM-1.5 ★19 · MetroMesh ★13 · Code-Any-Shape ★46 **정확 일치** · vercel/ai 28,464(+1) · Decepticon 9,419(수집 9,416 +3) · RSI-Exam 225(수집 217 +8) · sophon-realtime 765(수집 757 +8) **자연 증가** · 라이선스·생성일 전부 일치 → **대차 0건** · HF API 4모델 — Kokoro-82M dl30 13,760,582·♥7,448 · Lumine2 5,097·677 · prelude-base 5,830·196 **전부 정확 일치** · arXiv XML 5편(ZGCM-1.5 · Sophon-Realtime · RSI-Exam · Code-Any-Shape · MetroMesh) **제목·게재일 일치** — Lumine2 arXiv 2612.02332는 XML 미검증(소스 페이지에 명기) · Qwen4 원본 155,467 vs unsloth GGUF 17,046,819 = **109.6배 ≈ 수집기 "약 110배" ✓**(108.2→109.6 반등)
+- **볼트 → 수집기 판정 응답** 2건: ① **ollama/ollama — Trending 밖 특별 수록 승인**("Trending 7개 페이지에 없어 미수록 — 넣을지 판단 요청"에 대한 응답): local LLM 런타임 허브로서 [[mlx-lm]] 선례(미보유 판정 → 수록 가능)의 확장 — 단 "특별 수록"임을 항목에 명기하고, **Trending 밖 선발이 매주 확대되면 선발창 고갈 보완 수단이 아니라 선발 기준 변경이 되므로 볼트는 이 좌표를 [[선발창-누락]]에 별도 추적**. `find -iname` 중복 검사 선행. ② **Blackfrost-AI/Cyber-Frost-35B(1,467) — 조건부 수록**: "파생 여부 미확인"이므로 다음 배치 base_model 확인 후 판정 — Qwen4 계열이면 기존 파생 제외 규칙(판정 4) 적용, 독립 학습이면 수록 가능. 이름만으로 판단하지 않음([[artex-global]]은 관계없음 — 방어·공격 도구가 아니라 모델)
+- **작업 방식**: 병렬 포크 4개로 소스 페이지 13건 생성(각 포크 2~5건) · 엔티티·개념·도메인·canvas·index·raw·log는 본체 직접 처리 · raw.md 삭제는 **경계 검증 스크립트**(13건 78행 — assert로 URL 13 · 헤더 13 · `---` 위치 확인 후 삭제 · 자기보고 12-09 블록에 ✅ 주석) · ⚠️ **정정 1건**: 초고에서 "GitHub 5건 전부 2023년 이전"으로 썼으나 실측(Decepticon 2025-06 · cactus 2026-02)과 달라 **"당일 신작 0"으로 수정**(계수기-배수 · domains/ai-news 2곳 — CLAUDE.md 사실 확인 원칙)
+
+### 🎯 핵심 인사이트 (배치 축)
+**"재부상 배치 — 트렌딩이 좌표를 다시 재는 날."** 이번 13건은 신작 경쟁이 아니라 **기존 좌표의 재확인**: [[xgboost]](2014 · 12.8년 — [[계수기-배수]] 연식형 최고 기록 · 수집기가 "미보유 AI/ML 레포 부족"이라 스스로 명시) · [[micrograd]](2020 · 6.7년 교육용) · [[vercel/ai]](2023 · 3.6년) · [[Kokoro-82M]](2024 · 2년차) — 당일 신작 0인 배치에서 트렌딩은 "무엇이 새로 나왔는가"가 아니라 **"무엇이 아직 안 죽었는가"**를 측정한다([[기준선-재부상]] ③선발창 고갈형 신설 — 단일 배치 4건 = 관측 이래 최고 밀도 · 트리거 전부 0). 축 성립은 3개: ① [[RSI-프레이밍]] **3축 체계 완성** — 감사(10-16 zgcagi 루브릭)·실천([[ZGCM-1.5]] HF 데일리 1위)·측정([[RSI-Exam]] 비공개 45과제 · 최고 48.7<60)이 한 배치에서 만나고, 실천·측정이 같은 날 쌍 도착 ② [[자기제한-명시]] 축 이동 3배치 연속 — 이번엔 **비용·환경**(지연 +0.34초 · 사용성 저하 · H100 256장 전제) ③ [[코드-중간표현]] n=3→4 — [[Code-Any-Shape]]가 생성물 4종째(영상 동작·게임 로직·이미지 문서·**3D 형상**)이자 **비용 축 첫 수치**("반복 에이전트 동급 약 200배 저비용"). [[원본-파생-역전]] Qwen4 109.6배 — 수축(108.2) 후 반등, "배수는 창 양쪽에서 움직인다" 5일째.
+
+### 🏆 주요 발견
+- [[Kokoro-82M]] — 82M 디코더 전용 TTS(StyleTTS 2+ISTFTNet · 확산 없음) · 🏆 **총 학습 비용 약 $1,000 카드 공개** — 소형 TTS가 취미 예산에 진입한 좌표 · 🏆 **dl:♥ 1,847:1 볼트 신기록**(mirage 256:1의 7.2배 — 모델 단품이라 번들 해석 불통 = 첫 사례) · 🔴 한국어 포함 여부 미판독 → [[Libra-TTS]]와 나란히 듣기 actionable
+- [[ZGCM-1.5]] — **HF 데일리 12-09 1위**(업보트 64) · Qwen3.8-27B Environment-Task RSI(실패를 새 과제·환경으로) · 가중치·데이터·환경·코드 공개 · 🏆 [[자기제한-명시]] 선언형 — **사용성 저하를 초록에서 직접 고지** · [[zgcagi]] 3번째 소스로 RSI 3각화 완성
+- [[Sophon-Realtime]] — 전이중 음성 앵커-프로듀서 · **확약 정책만으로 83.1→97.6% · 철회 2.2%** · 🏆 **첫 소리 지연 +0.34초를 같은 초록에 병기**(이득·비용 동시 고지) · 🔴 "GPU 1장" 기종 미기재 — [[Lumine2]] 완전기재(H100 256장 명시)와 **같은 배치 정·부 방향 짝**([[한정어-탈락]])
+- [[RSI-Exam]] — "개선된 방법의 이득이 숨은 입력에서 유지되는가" — **비공개 45/80과제**가 벤치 적응 방어 · 척도 0/60/100 · 최고 GPT-6.2 Astra+Codex 48.7(<60) · **전 시스템이 숨은 입력에서 하락**(Claude 계열 최소)
+- [[Lumine2]] — 키보드·마우스로 AAA 게임(Qwen3.5-9B · H100 256장 · 1만 시간+) · 자체 보고 완주(Cyberpunk 23.7h · 미학습 Phantom Liberty) · 🔴 완주 **자체 보고** · VM 필수 — 관측은 기록만
+- [[MetroMesh]] — 항공 소수 시점 → **장면별 최적화 없이** 도시 메시 · 마스크 복셀 토큰 복원으로 고층 뒤 미관측 채움 · 미학습 도시 3곳 Chamfer **26–66% 감소** · 🔴 미관측 채움은 "생성"이지 "관측" 아님 · 🏆 [[NAVER]] 5번째 소스 — 생성·시뮬 축에서 **관측→재구성** 축으로 확장
+- [[prelude-base]] — EU [[OpenEuroLLM]] 9B · GPU 1,024장 · 10조 토큰 · 🏆 **Qwen3 구조 호환** — 주권 AI가 독자 구조 대신 생태계 표준 합류 · 중간 체크포인트·데이터·W&B 로그 전면 공개(투명성 극대) · 🔴 completions 전용 · dl 5,830 초기
+- [[Decepticon]] — ★9,419(+714/일) · 레드팀 자율 해킹 에이전트 · ⚖️ [[artex-global]] 정책 적용(기록·방어 한정 · actionable 미등록) · 🏆 **12-08 볼트 판정 ⑤를 수집기가 다음 날 수록 근거로 인용 — 판정→수집 이행 사이클 확인**(볼트→수집기→볼트 루프 3번째 완주)
+- [[cactus]] — 온디바이스 추론 pip 패키지 · **[[mirage]]가 번들 이미지 설명 기능으로 명시** — 12-07 "dl 번들 가설"의 구조적 토지 확인(계수 귀속은 여전히 미확정) · 🔴 **텔레메트리 기본 수집**(CACTUS_TELEMETRY=0) — 온디바이스 제품의 트레이드오프
+- [[Code-Any-Shape]] — 이미지 1장 → GeoFunc 3D 프로그램 순전파 · CAS-600K + 실행 기반 RL · 🔴 구체 수치 초록에 없음(표 미판독 — 수집기·볼트 공통) · 🏆 [[코드-중간표현]] 4번째 + 비용 축 첫 수치
+
+### 🔴 볼트 한계 (숨기지 않는다)
+- **실행 0건 32배치** — 전건 문서/카드/arXiv XML/레포 메타/HF API 판독만 · Kokoro·cactus 스모크 전부 미실행
+- **수집기 검증 수준 하락 명시 + 볼트 동일 한계** — 수집기: "5편 모두 HF API가 돌려준 초록만 확인 — arXiv 본문·표 미열람(어제보다 검증 수준 낮음)" → **ZGCM-1.5·Sophon·RSI-Exam·Code-Any-Shape·MetroMesh의 표 수치는 전부 수집기 초록 판독 인용**, 볼트 독립 확인은 제목·게재일(XML)까지. Code-Any-Shape "약 200배"는 **초록에 수치 없음 — 주장 문장 인용 상태**
+- **Lumine2 arXiv 2612.02332 XML 미검증**(완주 수치 · 게재일 모두 자체 보고) · **Sophon "GPU 1장" 기종 미판정**([[한정어-탈락]] 대기) · **Kokoro EVAL.md 미열람**(음질 벤치 인용 불가)
+- **Decepticon은 실행·공격 절차 상세를 기입하지 않음** — 기록·방어 관점 한정 수록([[artex-global]]) · XBOW 98.08%는 제3자 재현 미확인 자체 보고
+- git 커밋 안 함 (볼트는 git 미사용) · 처리 스크립트: `/home/ducky/.cokacdir/workspace/5C3416C9/` (인라인 python — canvas · index · raw 경계 검증 · API 재검증)
+
+### 🔥 actionable 최우선
+1. **한국어 문서 OCR 3자 대조** (기존 · 높음 유지) — PaddleOCR-VL-1.8 vs granite-docling-v2-2b vs [[kordoc]]
+2. **[[Kokoro-82M]] 한국어 확인+TTS 스모크** (신규 · 중간) + **[[cactus]] 온디바이스 스모크** (신규 · 중간 — 텔레메트리 해제 확인 포함) — 82M vs 0.3B TTS 나란히 + mirage 번들 가설 마무리
+3. **embeddinggemma-2-GGUF** (기존 · 🔴최우선 유지) — 한국어 임베딩 1회 측정 대기(33배치)
+
+### ⏭️ 처리 중 도착 (다음 배치)
+- **0건** — 처리 세션 중 신규 도착 없음(처리 후 `^- URL:` = 0)
+- 🔜 수집기 "다음 후보" 예고(GitHub): **ollama/ollama(★189,691 — 특별 수록 승인 · Trending 밖**, `find -iname` 선행) · mostlygeek/llama-swap · trymirai/uzu · turboderp-org/exllamav3(전부 Trending 밖 — ollama 판정이 좌표) · Armur-Ai/Pentest-Swarm-AI([[artex-global]] 정책 적용 대상)
+- 🔜 HF논문: EdenLive(28) · ECOS(20) · WearAct(19) · Quantization Everywhere with Rotated Fourier Surrogate(19) · DexWAM(18) — HarnessTax(2612.05657 · 63)는 12-09 페이지 소속 아님(수집기 제외)
+- 🔜 HF모델: RecursiveSI/flint-v1.1(3,856) · CohereLabs/cohere-transcribe-2.0(3,334) + nano(2,871) · black-forest-labs/flung-8b(2,890) · PramaLLC/BEN3(1,688) · **Blackfrost-AI/Cyber-Frost-35B(1,467 — 조건부 수록: base_model 확인 후)** · inclusionAI/Ling-3.2-flash(697) · Haru-122B-A10B-Preview(595) · adventists-ai/Sophon-Realtime-v2-29B(4 — 12-09 논문 2위와 동일 모델)
+- 🔜 medgemma-2 게이트 모델 2종 — 오늘도 카드 401 · 보류 유지

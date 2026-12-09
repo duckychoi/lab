@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [entity, github, harness, rsi, claim-audit, survey]
 created: 2026-10-16
-updated: 2026-12-05
-sources: [Self-Evolving-Agent-Harness.md, Recurloop.md]
+updated: 2026-12-09
+sources: [Self-Evolving-Agent-Harness.md, Recurloop.md, ZGCM-1.5.md]
 reliability: medium
 ---
 
@@ -34,3 +34,8 @@ reliability: medium
 ## 🔄 2026-12-05 — 🆕 [[Recurloop]] (arXiv 2612.03907 · 업보트 44) — 조직 2번째 소스, 축이 "감사"에서 "아키텍처"로
 - Recurloop Transformer(113M–1.3B · 코드·모델·데이터 공개 명시 ★3) — 층 반복+토큰 간 상태 전달 결합. 동일 FLOP 기준 우위(10과제 평균 55.65 > Qwen3.5-2B 53.60) · 🔴 학습 처리량 표준의 1/7(8.2k vs 57.2k tok/s).
 - 🎯 **10-16의 "감사·루브릭 배포 주체"에서 12-05의 "아키텍처 연구 조직"으로** — 같은 조직이 벤치 문화와 모델 연구를 둘 다 출하. 볼트 등록 기준(기관급)에 첫 재관측이 생긴 엔티티.
+
+## 🔄 2026-12-09 — 🆕 [[ZGCM-1.5]] (arXiv 2612.09708 · 업보트 64 · HF 데일리 1위 · 27B) — 조직 3번째 소스, 축 "감사 → 아키텍처 → 사후학습 모델"
+- Qwen3.8-27B 베이스 · **Environment-Task RSI**: 공개 벤치로 약점 진단 → 모델 실패를 새 실행 가능 과제·환경으로 전환 → 검증된 성공 궤적 수집을 사후학습 반복. 초록 주장: 분포 내 Ornith-1.5-122B · Nex-N2.5-397B 상회, 분포 밖(ALE · OfficeQA-Pro V2) GLM-5.2 경쟁적, 학습 3.23배 · MXFP4 추론 3.16배. 🔴 초록만 확인 · 표 미판독(수집기·볼트 공통).
+- 🏆 **[[자기제한-명시]] 선언형 긍정**: "벤치 점수 상승이 더 긴 추론 · 중복 도구 호출 · 컨텍스트 소진 전 미완료라는 사용성 저하와 함께 옴"을 초록에서 직접 고지 — 벤치 최적화의 대가를 정량적 정성 항목으로 선언. 가중치·데이터·환경·코드 전면 공개.
+- 🎯 **RSI 축 3각화 완성**: 이 조직 하나가 감사(10-16 Harness-RSI 루브릭) · 아키텍처(12-05 Recurloop) · 실천(12-09 ZGCM-1.5 사후학습)을 전부 보유 — 볼트가 [[RSI-프레이밍]]을 3각도로 관측하는 유일 엔티티. 🔴 정량 수치는 전부 초록 자기 보고, 제3자 재현 미확인.

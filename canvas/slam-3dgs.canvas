@@ -1569,6 +1569,36 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1209-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-09 배치 slam-3dgs 2 — Code-Any-Shape(이미지→GeoFunc 3D 프로그램 한 번의 순전파 · CAS-600K + 실행 기반 RL · 반복 에이전트 동급 약 200배 저비용 · [[코드-중간표현]] 4번째) · MetroMesh(항공 소수 시점→도시 메시 장면별 최적화 없이 · 복셀 토큰 복원으로 미관측 채움 · Chamfer 26–66% ↓ · [[NAVER]] 5번째 소스)",
+      "x": 60,
+      "y": 22945,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1209-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/Code-Any-Shape.md",
+      "x": 60,
+      "y": 23165,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-slam-3dgs-2",
+      "type": "file",
+      "file": "wiki/sources/MetroMesh.md",
+      "x": 500,
+      "y": 23165,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -2556,6 +2586,16 @@
       "id": "b1208-slam-3dgs-h4",
       "fromNode": "b1208-slam-3dgs-hdr",
       "toNode": "b1208-slam-3dgs-4"
+    },
+    {
+      "id": "b1209-slam-3dgs-h1",
+      "fromNode": "b1209-slam-3dgs-hdr",
+      "toNode": "b1209-slam-3dgs-1"
+    },
+    {
+      "id": "b1209-slam-3dgs-h2",
+      "fromNode": "b1209-slam-3dgs-hdr",
+      "toNode": "b1209-slam-3dgs-2"
     }
   ]
 }

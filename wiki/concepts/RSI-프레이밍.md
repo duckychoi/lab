@@ -4,8 +4,8 @@ type: concept
 domain: ai-news
 tags: [ai-news, concept, rsi, 한정어, 마케팅, 신설]
 created: 2026-09-18
-updated: 2026-11-14
-sources: [SoL-Pi.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, TokenRhythm.md, NeoHorse-1-Paper.md, ModularRSI.md, RSIAgent.md, Physical-RSI.md]
+updated: 2026-12-09
+sources: [SoL-Pi.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, TokenRhythm.md, NeoHorse-1-Paper.md, ModularRSI.md, RSIAgent.md, Physical-RSI.md, RSI-Exam.md, ZGCM-1.5.md]
 reliability: medium
 ---
 
@@ -113,3 +113,8 @@ reliability: medium
 
 ## 🔄 2026-11-14 — [[PhysLoop]]: 영상 생성 쪽 첫 사례, 같은 방향
 - *"marks a key milestone **toward** recursive self-improvement (RSI) in video generation models with **limited** human intervention"*(초록). 달성이 아니라 지향 · 사람 개입 0 이 아니라 "제한적". 루프 회차와 개선 폭은 초록에 없다. LLM 영역 밖(영상 생성)에서 RSI 어휘가 쓰인 볼트 첫 기록이다. 수집기 요약도 이 한정을 보존했다(✅).
+
+## 🔄 2026-12-09 — 축의 분화: 측정(RSI-Exam)과 실천(ZGCM-1.5)이 같은 날 도착
+- 🆕 **[[RSI-Exam]]** (UNC Chapel Hill 외 · 업보트 39 · 저자 146) — RSI를 **측정 축**으로 정식화: "동작하는 방법을 개선했을 때 그 이득이 **숨은 입력**에서도 유지되는가"를 6분야 80과제(공개 35 · **비공개 45**)로 시험. 척도: 시작점 0 · 참조 해법 60 · 상한 100. 최고 기록 GPT-6.2 Astra + Codex 평균 **48.7** — 참조 해법(60) 밑. **전 시스템이 보이는 입력보다 숨은 입력에서 하락**(Claude 계열 하락 최소라고 보고). 비공개 45과제는 벤치 적응과 실력을 갈라내는 방어 설계([[벤치마크-이미지-봉인]] 계열 교차).
+- 🆕 **[[ZGCM-1.5]]** (zgcagi · 업보트 64 · HF 데일리 1위) — **실천 축**: Environment-Task RSI 사후학습(공개 벤치 진단 → 실패를 새 과제·환경으로 전환 → 검증된 성공 궤적 수집). 🔴 수치는 초록 자기 보고 · 벤치 상승의 대가(긴 추론 · 중복 도구 호출 · 미완료)를 스스로 고지([[자기제한-명시]] 긍정).
+- 📌 **3축 체계 완성**: 볼트 RSI 관측은 이제 ①감사(10-16 zgcagi Harness-RSI 루브릭 — "보고된 이득의 검증") ②실천(11월 이래 사례들) ③측정(12-09 RSI-Exam — "이득의 일반성 검정")을 갖는다. 10-25 규칙("관층 vs 미입증")의 상위 프레임. 🎯 같은 조직(zgcagi)이 감사→아키텍처(Recurloop)→실천(ZGCM-1.5)을 순차 출하한 것이 이번 주 축 — RSI 문제를 생태계 전체가 "감사 → 도구 → 측정" 순서로 다루기 시작한 좌표.

@@ -1919,6 +1919,26 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1209-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-09 배치 video-saas 1 — Sophon-Realtime(전이중 음성 앵커-프로듀서 · 확약 정책 83.1→97.6% · 철회 2.2% · 첫 소리 지연 +0.34초 병기 · HF 데일리 2위 · GPU 1장 기종 미기재 [[한정어-탈락]] 대기 · [[Lumine2]] 완전기재와 대조)",
+      "x": 60,
+      "y": 26440,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1209-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/Sophon-Realtime.md",
+      "x": 60,
+      "y": 26660,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -3044,6 +3064,11 @@
       "id": "b1208-video-saas-h3",
       "fromNode": "b1208-video-saas-hdr",
       "toNode": "b1208-video-saas-3"
+    },
+    {
+      "id": "b1209-video-saas-h1",
+      "fromNode": "b1209-video-saas-hdr",
+      "toNode": "b1209-video-saas-1"
     }
   ]
 }

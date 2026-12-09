@@ -2609,6 +2609,46 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1209-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-09 배치 local-llm 3 — cactus(온디바이스 추론 pip 패키지 · ★15.3k · [[mirage]] 번들 기능 명시 = 12-07 가설 구조적 토지 · 텔레메트리 기본 ON 경고) · Kokoro-82M(82M 디코더 전용 TTS · dl 1,376만 · 학습 $1,000 공개 · dl:♥ 1,847:1 [[계수기-배수]] 신기록 · 2년차 재부상) · prelude-base(EU [[OpenEuroLLM]] 9B 베이스 · 10조 토큰 · Qwen3 구조 호환 · 데이터·체크포인트 전면 공개 · completions 전용 미완성 고지)",
+      "x": 60,
+      "y": 32530,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1209-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/cactus.md",
+      "x": 60,
+      "y": 32750,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-local-llm-2",
+      "type": "file",
+      "file": "wiki/sources/Kokoro-82M.md",
+      "x": 500,
+      "y": 32750,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-local-llm-3",
+      "type": "file",
+      "file": "wiki/sources/prelude-base.md",
+      "x": 940,
+      "y": 32750,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -4211,6 +4251,21 @@
       "id": "b1208-local-llm-h4",
       "fromNode": "b1208-local-llm-hdr",
       "toNode": "b1208-local-llm-4"
+    },
+    {
+      "id": "b1209-local-llm-h1",
+      "fromNode": "b1209-local-llm-hdr",
+      "toNode": "b1209-local-llm-1"
+    },
+    {
+      "id": "b1209-local-llm-h2",
+      "fromNode": "b1209-local-llm-hdr",
+      "toNode": "b1209-local-llm-2"
+    },
+    {
+      "id": "b1209-local-llm-h3",
+      "fromNode": "b1209-local-llm-hdr",
+      "toNode": "b1209-local-llm-3"
     }
   ]
 }

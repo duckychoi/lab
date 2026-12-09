@@ -9998,6 +9998,86 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-09 배치 ai-news 7 — Decepticon(레드팀 자율 해킹 에이전트 · ★9.4k · XBOW 98.08% 자체 보고 · [[artex-global]] 기록·방어 한정 수록 — 판정→수집 이행) · micrograd(스칼라 자동미분 교육용 · ★19.3k · 2020년 6.7년 재부상 · [[기준선-재부상]] 커리큘럼형) · vercel-ai(AI SDK 본체 · ★28.5k · 라이선스 NOASSERTION · [[Vercel]] 배급+SDK 양단) · xgboost(GBDT 전통 ML · ★29.1k · 2014년 12.8년 볼트 최고 연식 · 선발창 고갈형) · ZGCM-1.5(Environment-Task RSI 사후학습 · HF 데일리 1위 · [[자기제한-명시]] 선언형 · [[zgcagi]] 3번째 소스) · RSI-Exam(RSI 측정 벤치 · 비공개 45과제 · 최고 48.7<60 · [[RSI-프레이밍]] 측정 축) · Lumine2(AAA 게임 에이전트 · H100 256장 완주 자체 보고 · [[한정어-탈락]] 정방향 대조군) — 재부상 배치: GitHub 5건 전부 2023년 이전 생성",
+      "x": 60,
+      "y": 75080,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1209-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/Decepticon.md",
+      "x": 60,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/micrograd.md",
+      "x": 500,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/vercel-ai.md",
+      "x": 940,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/xgboost.md",
+      "x": 1380,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/ZGCM-1.5.md",
+      "x": 1820,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/RSI-Exam.md",
+      "x": 2260,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1209-ai-news-7",
+      "type": "file",
+      "file": "wiki/sources/Lumine2.md",
+      "x": 2700,
+      "y": 75300,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -18163,6 +18243,41 @@
       "id": "b1208-ai-news-h2",
       "fromNode": "b1208-ai-news-hdr",
       "toNode": "b1208-ai-news-2"
+    },
+    {
+      "id": "b1209-ai-news-h1",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-1"
+    },
+    {
+      "id": "b1209-ai-news-h2",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-2"
+    },
+    {
+      "id": "b1209-ai-news-h3",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-3"
+    },
+    {
+      "id": "b1209-ai-news-h4",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-4"
+    },
+    {
+      "id": "b1209-ai-news-h5",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-5"
+    },
+    {
+      "id": "b1209-ai-news-h6",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-6"
+    },
+    {
+      "id": "b1209-ai-news-h7",
+      "fromNode": "b1209-ai-news-hdr",
+      "toNode": "b1209-ai-news-7"
     }
   ]
 }

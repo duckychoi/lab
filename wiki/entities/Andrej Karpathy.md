@@ -3,8 +3,8 @@ title: Andrej Karpathy
 type: entity
 tags: [인물, AI, OpenAI, Tesla, 연구자]
 created: 2026-04-09
-updated: 2026-04-11
-sources: [llm-wiki-karpathy-2026.md, andrej-karpathy-skills.md]
+updated: 2026-12-09
+sources: [llm-wiki-karpathy-2026.md, andrej-karpathy-skills.md, micrograd.md]
 ---
 
 # Andrej Karpathy
@@ -58,9 +58,18 @@ AI 연구자. OpenAI 공동창업자. Tesla AI 前 디렉터. 교육자.
 
 ---
 
+## micrograd (2026-12-09 GitHub Trending)
+
+[[micrograd]] — 스칼라 값 단위 자동미분 엔진 + PyTorch식 소형 신경망(교육용 · 2020-04 생성 · MIT). **★19,322 볼트 GitHub API 실측**(수집기 정확 일치 · 당일 +16). 신규 급상승이 아니라 "★1,000 미보유" 선발 기준으로 유입된 항목 — 6.7년차 교육 레포의 지속 재부상([[기준선-재부상]] "커리큘럼형" 후보 · [[계수기-배수]] 연식형). 사용 프레임워크가 아니라 **원리 학습용 코드**라는 성격은 수집기도 명시.
+
+→ 소스: [[micrograd]]
+
+---
+
 ## 관련 페이지
 
 - [[LLM-Wiki]]
 - [[RAG vs LLM-Wiki]]
 - [[andrej-karpathy-skills]]
+- [[micrograd]]
 - [[Claude-Code-워크플로우]]

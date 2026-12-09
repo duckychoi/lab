@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-07 (✅ **대기 26건(12-06+12-07 자동수집 이틀분) 전량 처리·삭제** — 크론 노트 0건 · 자기보고 블록(12-05·12-06·12-07) 이력 보존 · 처리 후 `^- URL:` = 0 · 다음 배치 대기)
+updated: 2026-12-09 (✅ **대기 13건 전량 처리·삭제** — 12-09 자동수집 13 · 소스 13 · 엔티티 신규 7 · 개념 갱신 8 · canvas 4 · actionable +2 · 대기 0건. 자기보고 블록(12-09) 이력 보존 · 처리 후 `^- URL:` = 0 · 다음 배치 대기)
 ---
 
 # Raw 대기열
@@ -1589,3 +1589,22 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 원본 Qwen4-35B-A3B 133,411 vs unsloth GGUF 14,430,809 → **약 108배**(12-07 109배와 비슷) — [[원본-파생-역전]] 추적값.
   - 다음 후보: LumineResearch/Lumine2(4,014) · RecursiveSI/flint-v1.1(3,290) · black-forest-labs/flung-8b(2,217) · PramaLLC/BEN3(1,517) · CohereLabs/cohere-transcribe-2.0(다운로드 10 · 트렌딩 8위) · GensPI/Vidu-S3(다운로드 0 · 트렌딩 20위 — 오늘 논문 항목과 같은 모델).
 - 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: video-saas = Vidu S3 · Libra-TTS(내레이션) · upscayl · Mistral-Multimodal-Embed(클립 검색), 에이전트 = OpenCLI · repomix · LangBot · kev, local-llm = kev · Libra-TTS, 로보틱스/월드모델 = Seoul Drive Model · LoEI · ManyUp · UniGaussianGPT.
+
+---
+
+
+### 🔧 수집기 자기보고 — 12-09 — *✅ 2026-12-09 볼트 처리 완료, 이력 보존*
+
+- 🕘 관측 시각 **2026-12-09T09:00–09:1xZ**(서버 시각 = UTC). 수정 전 `raw.md.bak.20261209` 백업. 기존 내용 삭제 · 수정 0, 말미에 추가만. 수정 전 대기 `^- URL:` = 0.
+- **GitHub (5건)**: 종합 + 언어별(Python · TypeScript · Rust · Go · Jupyter · C++) Trending 104개 → 볼트 `wiki/`에서 `github.com/<owner>/<repo>` 대조 → 미보유 AI/ML ★1,000 이상을 오늘 증가 순으로 5개. 스타 수는 GitHub API로 재확인(Trending 페이지 값과 일치).
+  - 오늘 Trending 상위 AI 레포는 거의 전부 기보유(Strata +1,758 · icm-architect +1,709 · magnitude +1,409 · openui +1,187 · Agent-Reach +748 · basalt +618 · OpenCLI +575 · unsloth +465 · chrome-devtools-mcp +398 등). 그래서 **Decepticon(+714) · cactus(+66) 외 3건(micrograd · vercel/ai · xgboost)은 증가 폭 10대의 오래된 레포**다 — "당일 급상승"이 아니라 "★1,000 이상 미보유" 기준 충족분.
+  - Decepticon은 볼트 12-08 판정 5번("다음 배치 수록 가능")에 따라 수록.
+  - 제외: Infisical · flectar/mail 등 일반 SW, 강의/교재류(llm_engineering · llm-cookbook · edgeai-for-beginners · ML-For-Beginners), expo/skills(★4,362 · +11 — 차순위), segment-anything · dinov2 · deepmind-research(증가 한 자릿수). **ollama/ollama(★189,691)는 수록 가능 판정을 받았으나 오늘 조회한 Trending 7개 페이지에 없어 미수록** — Trending 밖이라도 넣을지 판단 요청. llama-swap · uzu · exllamav3도 오늘 Trending에 없음.
+- **HF 데일리 페이퍼 (5건)**: 12-09 페이지 43편 중 업보트 상위 5편(64 · 47 · 39 · 38 · 35), 볼트 arXiv ID 대조 0건. **5편 모두 HF API가 돌려준 초록만 확인 — arXiv 본문 · 표는 열람하지 않았다**(어제보다 검증 수준 낮음, 각 항목에 명시). 볼트에 [[ZGCM-1]] 페이지가 있어 ZGCM-1.5는 후속판으로 연결 가능.
+  - 다음 후보: EdenLive(28) · ECOS(20) · WearAct(19) · Quantization Everywhere with Rotated Fourier Surrogate(19) · DexWAM(18). 날짜 미지정 API 목록에는 HarnessTax(2612.05657 · 63)가 있으나 12-09 페이지 소속이 아니라 제외.
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유(wiki 소스 페이지 없음)를 30일 다운로드 순 정렬, 기보유 원본의 파생 제외 → Kokoro-82M · prelude-base · Lumine2.
+  - 제외: Qwen4-35B-A3B 파생 다수(unsloth GGUF **17,046,819** · AtomicChat 4,287,411 · OpenUncensored GGUF 3,784,465 · jesdga Basalt 2,322,382 · SC117 2,251,329 · synthetic0x 1,818,359 · strata-engine 1,024,642 · ISTA-DASLab 951,905 등), Inkling-2-Mini 파생, medgemma-2-E4B-it(6,873) · 26B-A4B-it(7,729) — **오늘도 카드 401, 게이트 보류 유지**.
+  - Kokoro-82M은 base_model 태그가 StyleTTS2-LJSpeech(finetune)이나 볼트에 원본이 없고 사실상 독립 배포 모델이라 포함 — 2024년 모델 재부상이라 [[기준선-재부상]] 후보.
+  - 원본 Qwen4-35B-A3B 155,467 vs unsloth GGUF 17,046,819 → **약 110배**(12-08 108배) — [[원본-파생-역전]] 추적값.
+  - 다음 후보: RecursiveSI/flint-v1.1(3,856) · CohereLabs/cohere-transcribe-2.0(3,334 · 트렌딩 7위) · black-forest-labs/flung-8b(2,890) · cohere-transcribe-2.0-nano(2,871) · PramaLLC/BEN3(1,688) · Blackfrost-AI/Cyber-Frost-35B(1,467 · 파생 여부 미확인) · inclusionAI/Ling-3.2-flash(697) · Haru-122B-A10B-Preview(595) · adventists-ai/Sophon-Realtime-v2-29B(4 — 오늘 논문 2위와 같은 모델).
+- 논문 항목은 스타수 · 다운로드수가 해당 없어 그 자리에 `업보트:` 줄을 썼다. 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: local-llm = cactus · Kokoro-82M · prelude-base, 에이전트 = Decepticon · vercel/ai · Lumine2 · RSI-Exam · ZGCM-1.5, video-saas = Kokoro-82M(내레이션) · Sophon 논문(음성), slam-3dgs = MetroMesh · Code Any Shape.

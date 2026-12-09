@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, bigtech, naver, korea, video-understanding, research]
 created: 2026-07-10
-updated: 2026-12-05
-sources: [Compositional-Action-Shortcuts.md, Video-Oasis.md, LaLa-World.md, Seoul-World-Model-2.md]
+updated: 2026-12-09
+sources: [Compositional-Action-Shortcuts.md, Video-Oasis.md, LaLa-World.md, Seoul-World-Model-2.md, Seoul-Drive-Model.md, MetroMesh.md]
 reliability: high
 ---
 
@@ -36,3 +36,7 @@ reliability: high
 
 ## 🔄 2026-12-08
 - 🆕 [[Seoul-Drive-Model]] (arXiv 2612.11222 · 업보트 84 · 12-08 페이지 2위 · 게재 12-07 — 볼트 arXiv XML 실측 일치) — NAVER AI Lab · 서울 차선 지도·신호·교통량 공공데이터 기반 **주행 월드모델**. 자연어 가정 질문("구급차 접근 시 차량들이 어떻게 비키나") → LLM 서버 에이전트(Claude Opus)가 실행 프로그램으로 변환·수정, 주변 차량은 클라이언트 에이전트(Gemma-4-31B)가 운전, 생성기(Cosmos3-Nano · H100 16장 · 2만 스텝)가 임의 차량 시점으로 렌더, Consensus Cache로 시점 간 외형 일관성(제거 시 FID 23.68→31.10). 표 3: 통과율 0.781/0.762/0.633 vs 최고 베이스라인 0.529/0.594/0.383. 🏆 [[자기제한-명시]] 긍정 후보(한계 절 — 차선 지도·신호·거리뷰 있는 도시에서만 가능 · 3D 박스 검출 오류로 차량 갑작 등장·소실) · 자체 벤치(Seoul-Request-Bench) + LLM 출제→VLM 채점 구조 주의. 📌 [[Seoul-World-Model-2]]와 3일 간격 쌍둥이 — 같은 조직이 "관광/지리 시뮬"와 "주행 월드" 두 축을 동시 진출 · 볼트 사용자(서울) 직결 4번째 소스.
+
+## 🔄 2026-12-09
+- 🆕 [[MetroMesh]] (arXiv 2612.13005 · 업보트 35 · 게재 12-08 — 볼트 arXiv XML 실측 일치 · GitHub ★13 실측) — NAVER AI Lab · 소수 항공 사진에서 **장면별 최적화 없이** 미터 스케일 도시 메시 생성: 겹치는 청크 단위 복셀 점유 → 텍스처 메시 이어붙임 · **마스크된 복셀 토큰 복원 학습으로 고층 건물 뒤 미관측 영역 채움**. 초록 수치: 학습에 없던 3개 도시 극소 시점에서 도시별 최고 기준선 대비 Chamfer 26–66% 감소 · 증류판은 2DGS 대비 1.2–2.0배 빠름. 🔴 초록만 확인 · 미관측 영역 채움은 "생성"이지 "관측"이 아님(볼트 경계 주의).
+- 🎯 같은 조직 **5번째 소스** — LaLa-World(잠재 월드모델) → Seoul-World-Model-2(실도시 시뮬) → Seoul-Drive-Model(주행 월드) → **MetroMesh(항공 도시 재구성)**: 축이 "생성·시뮬"에서 "관측→재구성"으로 확장. 서울 전용이 아니라 **미학습 도시 일반화**가 첫 정량 대상이라는 점에서 이전 4건과 축이 다름 — 도시 스케일 3D 재구성 신규 진출, 볼트 [[slam-3dgs]] 도메인 소스.

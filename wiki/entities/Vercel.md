@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, company, frontend, agent-infra, agent-skill, registry]
 created: 2026-09-11
-updated: 2026-09-11
-sources: [vercel-skills.md]
+updated: 2026-12-09
+sources: [vercel-skills.md, vercel-ai.md]
 reliability: high
 ---
 
@@ -25,9 +25,11 @@ reliability: high
 > [!note] 볼트 추적 이력
 > - **2026-04-23**: [[vercel-skills]] 최초 인제스트, ⭐15,695 — *"공식 레지스트리"* 로 기록
 > - **2026-09-11**: ⭐**31,337**(2.0배), 성격이 **패키지 매니저**로 변화. 🔴 이 배치에서 raw가 **중복을 못 잡아** 신규 소스로 올린 건 → 볼트가 탐지해 갱신 처리
+> - **2026-12-09**: [[vercel-ai]] — **AI SDK 본체**(vercel/ai · ★28,463 볼트 실측 · 2023-05 생성). 🎯 배급 층의 양단을 동시 보유하게 됨: "모델 호출 SDK"(vercel/ai · 제공자별 `@ai-sdk/*` 패키지)와 "스킬 레지스트리"([[vercel-skills]]). 기능 주장은 README 미판독으로 전부 미기재 · 라이선스 NOASSERTION(⚠️ 직접 확인 필요) · 2023년 레포라 신규 급상승 아님 — "★1,000 미보유" 선발 기준 유입([[기준선-재부상]] "도구형" 후보)
 
 ## 관련 페이지
 - [[vercel-skills]]
+- [[vercel-ai]]
 - [[에이전트-스킬]]
 - [[Anthropic]]
 - [[OpenAI]]
