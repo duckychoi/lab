@@ -6409,3 +6409,7 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - 🔜 HF논문: EdenLive(28) · ECOS(20) · WearAct(19) · Quantization Everywhere with Rotated Fourier Surrogate(19) · DexWAM(18) — HarnessTax(2612.05657 · 63)는 12-09 페이지 소속 아님(수집기 제외)
 - 🔜 HF모델: RecursiveSI/flint-v1.1(3,856) · CohereLabs/cohere-transcribe-2.0(3,334) + nano(2,871) · black-forest-labs/flung-8b(2,890) · PramaLLC/BEN3(1,688) · **Blackfrost-AI/Cyber-Frost-35B(1,467 — 조건부 수록: base_model 확인 후)** · inclusionAI/Ling-3.2-flash(697) · Haru-122B-A10B-Preview(595) · adventists-ai/Sophon-Realtime-v2-29B(4 — 12-09 논문 2위와 동일 모델)
 - 🔜 medgemma-2 게이트 모델 2종 — 오늘도 카드 401 · 보류 유지
+
+## [2026-12-10 09:12:58] ingest | 대기 항목 없음
+
+<!-- logged at 2026-12-10 09:12:58 -->
