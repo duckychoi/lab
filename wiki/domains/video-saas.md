@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-07
+updated: 2026-12-12
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md, awesome-design-md.md, Editkin.md, instagram-agent-skill.md, DnA.md, figma-mcp-server-guide.md, CodeV.md, Zoooo-WM.md, PokéWorld.md]
 ---
 
@@ -754,3 +754,7 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 
 ## 2026-12-09 배치 (12-09 자동수집 13 중 video-saas 1)
 - 🆕 **[[Sophon-Realtime]]** (arXiv 2612.12517 · 업보트 47 · **HF 데일리 12-09 2위** · [[adventists-ai]] · 코드 ★765 볼트 12-09 실측 — 수집기 757 · 가중치 Sophon-Realtime-v2-29B Apache-2.0) — 전이중 음성 모델의 **앵커-프로듀서 아키텍처**: 발화 역할(앵커)과 비공개 추론 역할(프로듀서)을 하나의 모델이 동시 수행, **확약 정책** — 추론이 뒷받침하기 전에는 결론·숫자를 말하지 않음. Big Bench Audio 1,000문항: 확약 정책만으로 83.1→**97.6%** · 발화 철회 11.6→**2.2%** · **첫 소리 지연 +0.34초 병기**(이득과 비용을 같은 초록에 — [[자기제한-명시]] 긍정). 직접 답변 대비 52.7→97.6% · VoiceBench BBH 68.0→88.5 · MMSU 59.2→82.3 · 공개 29B 시스템은 실제 발화 음성 기준 97.1%. 🔴 **"GPU 1장" 기종 미기재**([[한정어-탈락]] 판정 대기 — [[Lumine2]] 완전기재와 대조) · 전건 자체 평가 · 초록만 확인. 실시간 음성 인터페이스 축 — [[Zoooo-WM]] 저지 스트리밍 영상과 나란히.
+
+## 2026-12-12 배치 (12-12 자동수집 13 중 video-saas 2)
+- 🆕 **[[Object-Anchor]]** (arXiv 2612.14777 · 업보트 89 · 12-11 페이지 2위 · [[GenuX]] · 저자 6 · 코드 GenuX-Tech/ObjectAnchor ★10) — 거친 3D 렌더 → 사실적 영상 변환에서 **객체마다 고정 앵커**: InstRoPE — 회전 위치 임베딩에 인스턴스 ID·카메라→앵커 6자유도를 넣어 어텐션이 **객체 중심 좌표**에서 관측을 연결. HyperScene(아티스트 제작 실내 씬 · 인스턴스 메시 주석 · 5–15초/1–2분 · 물리 시뮬 운동) 구축 · [[MiniMax-H3]]·Wan2.1-I2V-14B 위에서 검증. ✅ "PROWBench에서 **오픈소스 모델 중** SOTA" — 비교 집합 한정어 보존([[한정어-탈락]] 정방향) · 🔴 **초록 수치 0개** · 초록만 확인. [[DriveBlox]] 인스턴스 KV 캐시와 같은 "인스턴스 단위" 발상의 렌더판.
+- 🆕 **[[cohere-transcribe-2.0]]** ([[CohereLabs]] · dl30 18,559 · ♥884 · 트렌딩 6위 · Apache-2.0 · 2.15B · 형제 nano 450M dl 14,929) — FastConformer 인코더+경량 디코더 2B ASR: 10ms 단어 타임스탬프(같은 인코더 패스) · 자동 언어 감지 · verbatim/clean · 강제 정렬. WER: 영어 9세트 **4.97**(Nano 5.77 · 이전 6.72) · Far-field 8.13 · FLEURS 14언어 2.99 · 코드스위칭 7.05 · **HushBench 0.00%(이전 48.71%)** · vLLM H100 1장 4,310 RTFx. 주장: 출시 시점 Open ASR 오픈 1위(전체 3위). 🔴 **네이티브 스트리밍 없음**(VAD 분할만) · **타임스탬프는 영·불·네덜란드어만 평가** — 한국어는 자체 검증 필요(actionable) · 4초 미만 감지 오류율 상승 · 🏆 [[자기제한-명시]] 한계 목록 공개. [[Sophon-Realtime]](실시간 음성 인터페이스)과 나란히 자막 파이프라인 축 도착.

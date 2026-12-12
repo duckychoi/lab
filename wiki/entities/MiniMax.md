@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, entity, minimax, china, video-generation, omni-modal, hailuo, partial-open-source]
 created: 2026-08-29
-updated: 2026-12-07
-sources: [MiniMax-H3-Image.md, P-H3-Image-Comfy.md, MiniMax-H3.md, MiniMax-M2.7.md, MiniMax-M3.md, MiniMax-Sparse-Attention.md, MiniMax-H3-Turbo-Lora.md, MiniMax-H3-Physical-Reasoning.md, FreeVideo.md, MSA2.md]
+updated: 2026-12-12
+sources: [MiniMax-H3-Image.md, P-H3-Image-Comfy.md, MiniMax-H3.md, MiniMax-M2.7.md, MiniMax-M3.md, MiniMax-Sparse-Attention.md, MiniMax-H3-Turbo-Lora.md, MiniMax-H3-Physical-Reasoning.md, FreeVideo.md, MSA2.md, minimax-code.md]
 reliability: medium
 ---
 
@@ -36,6 +36,7 @@ reliability: medium
 - **대체 관계**: [[Seedance]]·[[LTX-2]] 등 영상 생성 백본과 경쟁. 편집 축([[InfinityEdit]])과는 보완.
 - **허와 실**: **실** = 33B 옴니 아키텍처와 입출력 스펙이 카드에 상세히 공개돼 있다(이 정도 투명도는 드물다). **허** = *"오픈소스"* 표기와 달리 **품질 결정 모듈이 빠져 있고 벤치가 없다.**
 - **액션**: 768p full-attention 4GPU 전제로 **비용 모델 산출** 후, 내 레퍼런스 캐릭터 3~5장으로 `Ref2VA` 일관성 스팟체크.
+- **코딩 에이전트 축 (12-12 추가)**: 🆕 [[minimax-code]](MIT · PTC 하네스) — 영상·텍스트에 이은 **에이전트 하네스 축**. 상세는 말미 🔄 2026-12-12 블록.
 
 
 > [!note] 🆕 2026-09-19 — H3 외부 평가 1건(SR 41.97%, NUS·Fudan·Tencent) → [[MiniMax-H3-Physical-Reasoning]]. 벤더 자체 정량 벤치는 0건 유지.
@@ -80,3 +81,8 @@ reliability: medium
 
 ## 🔄 2026-12-07
 - 🆕 **[[MSA2]]** (arXiv 2612.07395 · 업보트 33 · 12-04 게재 · 23 저자) — MiniMax-M4 전 층에 적용된 하드웨어 맞춤 희소 어텐션: MQA + 쿼리 헤드·헤드 차원 확장으로 연산 밀도 ↑, lookahead 점수로 디코딩 중 KV 캐시 전체 CPU 강등. 주장: KV 캐시 M3 대비 1/4 · TFLOP/s FP8 prefill 4.48배. 볼트 등재 첫 **아키텍처 논문** 축. 🟡 "품질 희생 거의 없음"은 대형 직접 비교표 미확인 — [[한정어-탈락]] 판정 보류.
+
+## 🔄 2026-12-12 — 🆕 에이전트 하네스 축: [[minimax-code]]
+- 🆕 [[minimax-code]] (★3,429 · MIT · 2026-06-01 생성 · v0.8.5) — 터미널 코딩 에이전트+로컬 런타임(`mcode`). 핵심은 **PTC(Programmatic Tool Calling)** — 턴마다 도구를 하나씩 부르는 대신 내장 QuickJS WASM 샌드박스에서 JS를 작성해 read·grep·glob·web_fetch를 병렬로 묶고 결과를 걸러 컨텍스트에 넣음(기본 켜짐 · `--no-ptc`로 끔). TUI·헤드리스·SDK·ACP·서브에이전트·장기 조정자 Bunny(Preview, SQLite 원장).
+- 🏆 **영상 벤더가 코딩 에이전트 하네스를 직접 출시** — H3(영상)·M2.7/M3(텍스트)·MSA2(M4 아키텍처)에 이어 **제품→하네스로 축이 4번째로 확장**. 자사 보고서(arXiv:2612.13801, 볼트 미열람) 주장: 같은 M4 체크포인트를 8개 하네스·230과제에 돌리면 상위권 점수는 수렴하나 과제당 토큰 비용은 약 3배 차이 — MiniMax Code는 Claude Code와 같은 품질을 **토큰 57% 적게** 달성. 🟡 **자사 보고서 자사 측정 · 자사 모델(M4) 기준 — 제3자 재현 0건**.
+- ⚖️ 기존 [!warning] "부분 공개" 패턴과 **대조**: H3는 품질 결정 모듈(`H3-Context-IR`) 비공개+커뮤니티 라이선스(한국 제외)인 반면, minimax-code는 **MIT 전면 공개**(단, 벤치에 쓰인 M4 가중치는 별도 Token Plan/BYOK — 하네스 공개 ≠ 모델 공개). [[라이선스-지역-제외]] 미적용(라이선스 MIT 확인).

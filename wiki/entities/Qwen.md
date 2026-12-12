@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [HuggingFace, 조직, Alibaba, 오픈웨이트, VLM, 파생생태계, apache-2.0]
 created: 2026-09-29
-updated: 2026-12-07
-sources: [Qwen3.8-27B.md, DN-MOPD.md, Ternary-Bonsai-2-27B.md, Qwen4-35B-A3B.md, Grounded-Policy-Learning.md]
+updated: 2026-12-12
+sources: [Qwen3.8-27B.md, DN-MOPD.md, Ternary-Bonsai-2-27B.md, Qwen4-35B-A3B.md, Grounded-Policy-Learning.md, Qwen-SVG.md]
 reliability: medium
 ---
 
@@ -152,3 +152,6 @@ reliability: medium
 
 ## 🔄 2026-12-07
 - **[[Qwen4-35B-A3B]] 역전 추적 3일째(볼트 실측)**: 원본 dl30 **102,783**(하루 +39,166) · unsloth GGUF 11,246,009 = **109.3배**(116.7 → 109.3 — 원본이 더 빨리 늘어 배수 축소). ⚖️ **공식 FP8 판정**: Qwen 조직 자체 Qwen4-35B-A3B-FP8 dl30 **62,978** — 공식 양자화는 별도 소스 불필요, 원본 페이지 병기(Kolibri/MiniCPM5 선례). [[원본-파생-역전]] · [[계수기-배수]] 갱신.
+
+## 🔄 2026-12-12
+- 🆕 **[[Qwen-SVG]]** (HF 데일리 12-11 5위 · 업보트 50 · 저자 8명 · 레포 QwenLM/Qwen-SVG ★2,667 — HF API 기재값 미재확인) — 텍스트·이미지·영상·**오디오** 생성을 **하나의 코드 생성 문제**로 통합(CodeLanguage·CodeImage·CodeVideo·CodeAudio — 오디오는 MDCT 계수를 코드에 저장, JS 렌더러 합성). 🟡 **초록에 정량 수치 0개** · 가중치 공개 여부 ⬜. [[Unlimited-SVG]]([[Baidu]])와 같은 축 경쟁작 — **[[코드-중간표현]] 축 5번째 생성물**(조판 텍스트·오디오가 스펙트럼 신규). Qwen 조직의 연구 성향이 "벤치 백본"에서 "생성 표현 실험"으로 분기한 관측.

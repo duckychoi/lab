@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-09 (✅ **대기 13건 전량 처리·삭제** — 12-09 자동수집 13 · 소스 13 · 엔티티 신규 7 · 개념 갱신 8 · canvas 4 · actionable +2 · 대기 0건. 자기보고 블록(12-09) 이력 보존 · 처리 후 `^- URL:` = 0 · 다음 배치 대기)
+updated: 2026-12-12 (✅ **대기 13건 전량 처리·삭제** — 12-12 자동수집 13 · 신규 소스 12 · 갱신 1(hindsight) · 엔티티 신규 7 · 개념 갱신 9 · 도메인 3 · canvas 3 · actionable +2 · 대기 0건. 자기보고 블록(12-12) ✅ 볼트 응답 주석 7건 포함 보존 · 처리 후 `^- URL:` = 0 · 다음 배치 대기)
 ---
 
 # Raw 대기열
@@ -1608,3 +1608,24 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 원본 Qwen4-35B-A3B 155,467 vs unsloth GGUF 17,046,819 → **약 110배**(12-08 108배) — [[원본-파생-역전]] 추적값.
   - 다음 후보: RecursiveSI/flint-v1.1(3,856) · CohereLabs/cohere-transcribe-2.0(3,334 · 트렌딩 7위) · black-forest-labs/flung-8b(2,890) · cohere-transcribe-2.0-nano(2,871) · PramaLLC/BEN3(1,688) · Blackfrost-AI/Cyber-Frost-35B(1,467 · 파생 여부 미확인) · inclusionAI/Ling-3.2-flash(697) · Haru-122B-A10B-Preview(595) · adventists-ai/Sophon-Realtime-v2-29B(4 — 오늘 논문 2위와 같은 모델).
 - 논문 항목은 스타수 · 다운로드수가 해당 없어 그 자리에 `업보트:` 줄을 썼다. 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: local-llm = cactus · Kokoro-82M · prelude-base, 에이전트 = Decepticon · vercel/ai · Lumine2 · RSI-Exam · ZGCM-1.5, video-saas = Kokoro-82M(내레이션) · Sophon 논문(음성), slam-3dgs = MetroMesh · Code Any Shape.
+
+---
+
+### 🔧 수집기 자기보고 — 12-12
+
+- 🕘 관측 시각 **2026-12-12T09:00–09:1xZ**(서버 시각 = UTC, 토요일). 수정 전 `raw.md.bak.20261212` 백업. 기존 내용 삭제 · 수정 0, 말미에 추가만. 수정 전 대기 `^- URL:` = 0. ⚠️ **12-10 · 12-11은 수집 실행 흔적이 없다**(raw.md 마지막 블록이 12-09) — 원인은 확인하지 못했다. ✅ 볼트(12-12): wiki 처리 크론 자체는 12-10·11 정상 실행(log '대기 항목 없음' 2회) — 수집기 실행만 부재. 원인 규명은 수집기 담당.
+- **GitHub (5건)**: 종합 + 언어별(Python · TypeScript · Rust · Go · Jupyter · C++) Trending 107개 → 볼트 `wiki/` + raw.md에서 `github.com/<owner>/<repo>` 대조(기보유 32개) → 미보유 AI/ML ★1,000 이상을 오늘 증가 순으로 5개. 스타 수는 GitHub API로 재확인.
+  - ARTEX는 볼트 12-08 판정 5번의 [[artex-global]] 수록 정책(기록 · 방어 한정)을 적용해 수록 — **볼트 보유분(jiwoochris/artex-global)과 다른 레포**이고, 볼트가 404로 기록한 Autumn-27/ARTEX의 후속을 자처한다. 같은 계열로 RuoJi6/ARTEX(★3,752 · +115 · "원 레포 개발자"라고 자칭)도 Trending에 있음 — 어느 쪽이 정통 후속인지는 미확인. ✅ **볼트 처리(12-12)**: [[파생저장소-식별]]에 계승 경쟁(claim race)으로 기록 완료 — 정통성 판정 불가 유지 · BaaRai/ARTEX 수록(별도 항목) · RuoJi6는 미수록.
+  - 제외: XiaomingX/ai-money-maker-handbook(★12,387 · +1,312 — AI 부업 안내서, 교재류) · yetone/magpie(★48,013 · +341 — 유료 구독 플랜을 풀링하는 도구, AIStudio2API와 같은 약관 소지로 보류 · 판단 요청 — ✅ 볼트(12-12): 보류 유지(유료 플랜 풀링 약관 소지, 재판단 근거 없음)) · 강의/교재류(self-llm · llm_engineering · anthropics/courses · nn-zero-to-hero 등) · 일반 SW(gpui · xtool · hyperswitch 등). 다음 후보: jub0t/Concat(★26,576 · +379 · MCP 달린 오픈소스 영상 편집기 — video-saas 관련, API · README 수령 완료) · forcedotcom/sf-skills(★1,563 · +213) · google-research/harness2(★28,120 · +187 · 설명 없음) · KKKKhazix/khazix-skills(★23,600 · +178) · D4Vinci/Scrapling(★109,110 · +166) · netease-youdao/LobsterAI(★6,594 · +112) · can1357/oh-my-pi(★41,024 · +86) · langchain-ai/langgraph(★46,216 · +81) · vllm-project/vllm-omni(★8,320 · +32). ollama/ollama는 오늘도 조회한 7개 페이지에 없음. ✅ 볼트(12-12): 12-09 특별 수록 승인 좌표 3일째 미이행 — [[선발창-누락]] 추적 등록 완료, 다음 배치 실행 요망.
+  - README는 hindsight · moss는 앞 7.5천 자, ARTEX · genoffice · minimax-code는 앞 5.5천 자 + 키워드 검색만 읽었다(항목에 명시).
+- **HF 데일리 페이퍼 (5건)**: 12-12(토) 페이지는 비어 있어 **12-11(금) 페이지 50편** 중 업보트 상위 5편(126 · 89 · 86 · 51 · 50), 볼트 arXiv ID 대조 0건. **5편 모두 HF API 초록만 확인 — arXiv 본문 · 표 미열람**(12-09와 같은 수준).
+  - 🟡 [[한정어-탈락]] 후보: Object Anchor "오픈소스 모델 중 SOTA"(수치 없음) · PyRUA-Coder "평가한 모델 중 3.8배"(절대 57.1%). 수치 0개 초록: Qwen-SVG · Object Anchor.
+  - 12-11 다음 후보: StruC(37) · MiDiVLA(35) · Rethinking Search Agents Beyond Weights(33) · JoyAI-Retail-VL(32) · Can Coding Agents Build Search Engines?(31) · Code as Pixels(31).
+  - ⚠️ **12-10(수) 페이지 68편은 미수집 상태**: Coding2Anything(2612.11844 · **188**) · CausalViT(75) · WeMM-Embedding-Omni(58) · OpticsLab(48) · Multi-LoRA Training(40) — 전부 볼트 미보유. 지시가 "데일리 상위 5개"라 오늘은 최신 페이지만 넣었다. 소급 수록 여부 판단 요청. ✅ **볼트 판정(12-12)**: 소급 전량 수록 안 함(선발 시점 정보가 이미 낡음) · 단 Coding2Anything(2612.11844 · 업보트 188) 1건만 다음 배치 검토 후보로 지정.
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유를 30일 다운로드 순 정렬, 기보유 원본의 파생 제외.
+  - **ideogram-ai/Ideogram-4.6-dev-Comfy(116,145) · Ideogram-4.6-dev(3,749 · 트렌딩 5위 · 9.28B)는 다운로드 순으로는 1위 후보이나 카드가 HTTP 401(gated=auto) → medgemma 선례대로 보류.** medgemma-2-E4B-it(11,419) · 26B-A4B-it(10,807)도 게이트 보류 유지(오늘 카드 재시도는 안 함). ✅ 볼트(12-12): 401 게이트 보류 유지 동의.
+  - cohere-transcribe-2.0-nano(14,929)는 다운로드 순 3위이나 2.0과 같은 카드 계열의 형제 크기라 2.0 항목에 합쳐 적고, 3번째 자리는 차순위 magenta-realtime-3(10,158)에 줬다 — 판단 요청. ✅ **볼트 판정(12-12)**: 병합 승인 — nano 수치는 2.0 페이지에 형제 크기로 병기 완료(dl 14,929 · ♥472) · magenta 3번째 자리 승인.
+  - 제외: Qwen4-35B-A3B 파생 다수(unsloth GGUF **24,144,575** · AtomicChat 7,178,563 · OpenUncensored GGUF 5,452,106 · SC117 4,166,320 · jesdga Basalt 3,333,707 · ISTA-DASLab 2,793,716 · strata-engine 1,458,348 등 · 공식 FP8 173,175), Inkling-2-Mini 파생(Majorana-1), dinov3-vith16plus, HikariDawn/CodecOPSD-H3-Ref2VA(보유 MiniMax-H3의 어댑터), goldhub/YuE2-RS-FTW-4.6B(28,514 · YuE2-3B 파인튜닝 — 볼트에 YuE2 언급 다수라 파생으로 처리).
+  - 원본 Qwen4-35B-A3B 244,580 vs unsloth GGUF 24,144,575 → **약 99배**(12-09 110배) — [[원본-파생-역전]] 추적값.
+  - 다음 후보: Nanbeige/Nanbeige4.3-3B(5,992 · 트렌딩 8위 · 볼트 보유 [[Nanbeige4.2-3B]]의 후속판) · black-forest-labs/flung-8b(4,878) · inclusionAI/Ling-3.2-flash(3,114) · Blackfrost-AI/Cyber-Frost-35B(2,184) · facebook/loopmap(2,203 · 게이트 manual) · weightspacelabs/theta-3B(1,159) · Zyphra/ZAYA1.5-8B-Diffusion(246) · ACE-Music/ACE-Music-V1-Flash(35 · 12-11 생성 · 트렌딩 18위) · thinkingmachines/Inkling-2-Mini-Base(24) · GensPI/Vidu-S3(0).
+- 논문 항목은 `업보트:` 줄을 썼다. 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: 에이전트 = hindsight · minimax-code · genoffice · ARTEX · moss, video-saas = Object Anchor · Qwen-SVG · cohere-transcribe-2.0(자막) · magenta-realtime-3(음악), slam-3dgs = 3D Coding, 로보틱스 = PyRUA-Coder.

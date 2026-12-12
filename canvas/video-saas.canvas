@@ -1939,6 +1939,36 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1212-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-12 배치 video-saas 2 — Object-Anchor(객체 앵커 InstRoPE · '오픈소스 모델 중' SOTA 한정어 보존 · 초록 수치 0) · cohere-transcribe-2.0(Apache-2.0 2B ASR · 영어 WER 4.97 · HushBench 0.00% · 🔴 한국어 타임스탬프 미평가 — actionable)",
+      "x": 60,
+      "y": 26960,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1212-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/Object-Anchor.md",
+      "x": 60,
+      "y": 27180,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-video-saas-2",
+      "type": "file",
+      "file": "wiki/sources/cohere-transcribe-2.0.md",
+      "x": 500,
+      "y": 27180,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -3069,6 +3099,16 @@
       "id": "b1209-video-saas-h1",
       "fromNode": "b1209-video-saas-hdr",
       "toNode": "b1209-video-saas-1"
+    },
+    {
+      "id": "b1212-video-saas-h1",
+      "fromNode": "b1212-video-saas-hdr",
+      "toNode": "b1212-video-saas-1"
+    },
+    {
+      "id": "b1212-video-saas-h2",
+      "fromNode": "b1212-video-saas-hdr",
+      "toNode": "b1212-video-saas-2"
     }
   ]
 }

@@ -10078,6 +10078,96 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-12 배치 ai-news 8 — ARTEX(보안 · ★38.4k · artex-global 정책 계열 — 후속 3계열 계승 경쟁) · moss(SDK만 오픈 · CALLM 1위 · TTFT 242ms) · genoffice(AI 오피스 · CLI/MCP · hwp 열기 전용) · minimax-code(PTC 하네스 · 토큰 57% 절감 자사 주장) · Latent-Knowledge(잠재 지식 서베이) · Qwen-SVG(코드 = 오디오까지 · 코드-중간표현) · universal-brain-base(뇌 5기록 인코더 · base만 공개 · 데이터 겹침 자인) · magenta-realtime-3(실시간 반주 생성 · 정량 벤치 0) — 갱신: hindsight(★71.1k · org 개명으로 중복검사 누락 — 정규명-우선-중복검사) · 파생저장소-식별 계승 경쟁(claim race) 신설",
+      "x": 60,
+      "y": 75600,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1212-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/ARTEX.md",
+      "x": 60,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/moss.md",
+      "x": 500,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/genoffice.md",
+      "x": 940,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/minimax-code.md",
+      "x": 1380,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/Latent-Knowledge.md",
+      "x": 1820,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/Qwen-SVG.md",
+      "x": 2260,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-7",
+      "type": "file",
+      "file": "wiki/sources/universal-brain-base.md",
+      "x": 2700,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-ai-news-8",
+      "type": "file",
+      "file": "wiki/sources/magenta-realtime-3.md",
+      "x": 3140,
+      "y": 75820,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -18278,6 +18368,46 @@
       "id": "b1209-ai-news-h7",
       "fromNode": "b1209-ai-news-hdr",
       "toNode": "b1209-ai-news-7"
+    },
+    {
+      "id": "b1212-ai-news-h1",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-1"
+    },
+    {
+      "id": "b1212-ai-news-h2",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-2"
+    },
+    {
+      "id": "b1212-ai-news-h3",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-3"
+    },
+    {
+      "id": "b1212-ai-news-h4",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-4"
+    },
+    {
+      "id": "b1212-ai-news-h5",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-5"
+    },
+    {
+      "id": "b1212-ai-news-h6",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-6"
+    },
+    {
+      "id": "b1212-ai-news-h7",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-7"
+    },
+    {
+      "id": "b1212-ai-news-h8",
+      "fromNode": "b1212-ai-news-hdr",
+      "toNode": "b1212-ai-news-8"
     }
   ]
 }

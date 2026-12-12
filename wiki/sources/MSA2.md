@@ -4,7 +4,7 @@ type: source
 domain: local-llm
 tags: [local-llm, sparse-attention, kv-cache, long-context, serving, mqa, lookahead, arxiv]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-12
 sources: [https://huggingface.co/papers/2612.07395]
 reliability: medium
 ---
@@ -40,3 +40,6 @@ reliability: medium
 - 검증: 볼트 arXiv XML 실측 2026-12-07 — 제목·게재일(2026-12-04)·저자 23명 수집기 일치 확인. 본문 표 1 수치는 수집기 HTML 판독 인용
 - 신뢰도: ⭐⭐ (본문 직접 판독 미실시 · 대형 모델 품질 비교표 미확인 · MSA 전작 대비 배수는 자체 주장)
 - 한계: M4 실측 KV/TFLOPs 수치 재현 불가 — "주장 수치"로만 기록
+
+## 🔄 2026-12-12 — 같은 계열 후속: [[minimax-code]]
+- [[MiniMax]]의 터미널 코딩 에이전트 하네스(★3,429 · MIT · 12-12 배치). 자사 기술 보고서(arXiv:2612.13801)가 "같은 **M4 체크포인트**를 8개 하네스·230과제에" — 이 페이지(12-07 등재)가 서술한 MiniMax-M4 희소 어텐션 아키텍처와 같은 모델 계열로 보인다. ⬜ 보고서 본문 미열람 — "M4" 지칭이 이 아키텍처 논문과 동일 대상인지는 볼트 미검증. 🏆 볼트가 12-07에 기록한 "아키텍처 논문 축"이 5일 만에 **하네스 제품**으로 이어지는 관측 — [[하네스-설계-축]]과 교차.

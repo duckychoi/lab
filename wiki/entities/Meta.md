@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, entity, meta, facebook, design-system, speech, multilingual, big-tech]
 created: 2026-07-09
-updated: 2026-11-19
-sources: [astryx.md, mms-300m.md]
+updated: 2026-12-12
+sources: [astryx.md, mms-300m.md, universal-brain-base.md]
 reliability: high
 ---
 
@@ -47,3 +47,6 @@ reliability: high
 
 ## 2026-11-19 갱신
 - [[Meta-Llama-3-8B-Instruct]] — 2024-04 기준선 모델이 trendingScore 50.5 로 재부상(30일 dl 42.3만 · 누적 4,922만 · gated). 원인 미확인. 후속 [[Llama-3.1-8B-Instruct]] 대비 30일 dl 약 1/13.
+
+## 🔄 2026-12-12
+- 🆕 **[[universal-brain-base]]** (facebook org 명의 게시 확인 · dl30 **19,657** · ♥316 · CC-BY-NC-4.0 **비상업** · 비게이트 · created 2026-12-02 · params 130,386,368 — 볼트 HF API 실측, 수집기와 **전부 정확 일치**) — EEG·MEG·iEEG·fMRI·fNIRS **다섯 종 뇌 기록** 11.3만 시간을 한 마스크드 오토인코더에(뇌 토큰 75% 마스킹 + 자극 특징 예측). **인코더 전용 배포**(디코더 미포함) — [[mms-300m]]과 같은 **"남이 그 위에 만들라고 내놓은 바닥 + 비상업 라이선스"** 패턴의 뇌 버전. 🏆 카드의 벤치 서술은 **large 버전 기준이고 base 점수가 아니며 수치도 없다** — 버전 한정을 카드가 직접 명시한 [[자기제한-명시]]/[[한정어-탈락]] 양면 사례. Meta의 볼트 축: 디자인([[astryx]]) → 음성([[mms-300m]]) → **뇌**.

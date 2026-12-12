@@ -1599,6 +1599,36 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1212-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-12 배치 slam-3dgs 2 — 3D-Coding(코드형 3D 서베이 · 벤치 71 · 비교 불가 요인 4 · 코드-중간표현 정리본) · PyRUA-Coder(행동 코드 · 토큰 18–45배 · 시뮬 전용 · PyRUA-Lean 재판정 — 관계 미확인)",
+      "x": 60,
+      "y": 23465,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1212-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/3D-Coding.md",
+      "x": 60,
+      "y": 23685,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1212-slam-3dgs-2",
+      "type": "file",
+      "file": "wiki/sources/PyRUA-Coder.md",
+      "x": 500,
+      "y": 23685,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -2596,6 +2626,16 @@
       "id": "b1209-slam-3dgs-h2",
       "fromNode": "b1209-slam-3dgs-hdr",
       "toNode": "b1209-slam-3dgs-2"
+    },
+    {
+      "id": "b1212-slam-3dgs-h1",
+      "fromNode": "b1212-slam-3dgs-hdr",
+      "toNode": "b1212-slam-3dgs-1"
+    },
+    {
+      "id": "b1212-slam-3dgs-h2",
+      "fromNode": "b1212-slam-3dgs-hdr",
+      "toNode": "b1212-slam-3dgs-2"
     }
   ]
 }

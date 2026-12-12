@@ -4,8 +4,8 @@ type: entity
 domain: video-saas
 tags: [entity, research-group, pku, image-generation, video-generation]
 created: 2026-11-14
-updated: 2026-11-16
-sources: [G-STAR.md, PhysLoop.md]
+updated: 2026-12-12
+sources: [G-STAR.md, PhysLoop.md, PyRUA-Coder.md]
 reliability: medium
 ---
 
@@ -26,5 +26,10 @@ reliability: medium
 ## 🔄 2026-11-16
 - 3번째 논문 [[Criteria-Exposure]] 는 앞 2편(생성 효율 · 데이터)과 달리 **평가 타당성** 논문이고, 역시 초록 정량 수치 0건 — 이 그룹 초록 3편 연속 "수치 없음". 🔴 소속("PKU") 미확인은 그대로(조직 필드는 HF 조직명일 뿐).
 
+## 🔄 2026-12-12
+- 4번째 논문 🆕 **[[PyRUA-Coder]]**(arXiv 2612.17172 · 업보트 51 · 12-11 페이지 4위 · 게재 2026-12-10 — 볼트 arXiv XML 실측 일치) — [[PyRUA-Lean]](2610.01939 · 10-02 수록)에 이어 **PyRUA 계열 2번째 소스**. 로봇 사용 에이전트(행동을 코드로 · 토큰 18–45배 절감 · RoboTwin 2.0 57.1%) — 앞 3편(영상 생성 효율 · 데이터 · 평가)과 달리 **도메인이 로봇으로 이동**(볼트 분류 slam-3dgs · [[임바디드-AI]]). 볼트 엔티티 page domain은 video-saas 유지, 본 소스만 slam-3dgs.
+- 🔴 **HF API에 연결 레포 없음** — 가중치 · 코드 공개 여부 ⬜ 미확인(이 그룹 논문 중 처음). PyRUA-Lean과의 관계(같은 그룹 후속인지)도 ⬜ 미확인 — "PyRUA" 접두어 · RoboTwin 2.0 벤치 공통만 확인.
+- 🎯 **초록 4편 연속 "수치 없음" 기록은 여기서 깨졌다** — PyRUA-Coder는 초록에 수치 4종(토큰 18–45배 · 턴당 약 1초 · +6.6/+12.1%p · 57.1%)을 명시.
+
 ## 관련 페이지
-- [[Criteria-Exposure]] · [[G-STAR]] · [[PhysLoop]] · [[AI-영상-생성-2026]] · [[video-saas]]
+- [[Criteria-Exposure]] · [[G-STAR]] · [[PhysLoop]] · [[PyRUA-Coder]] · [[PyRUA-Lean]] · [[AI-영상-생성-2026]] · [[video-saas]] · [[임바디드-AI]]

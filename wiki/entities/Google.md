@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, bigtech, ai-agent, gemini, google-cloud]
 created: 2026-07-02
-updated: 2026-12-07
-sources: [agents-cli.md, gemini-cli.md, cellgemma-e4b.md]
+updated: 2026-12-12
+sources: [agents-cli.md, gemini-cli.md, cellgemma-e4b.md, magenta-realtime-3.md]
 reliability: high
 ---
 
@@ -68,3 +68,6 @@ reliability: high
 
 ## 🔄 2026-12-07
 - 🆕 **[[cellgemma-e4b]]** (dl30 14,517 볼트 실측 · ♥672 · Apache-2.0) — Gemma 4 E4B를 단일세포 RNA로 특화(유전자 2만 개를 단일 토큰으로 어휘 282K 확장). 도메인 토큰 확장 사례로 참고 — 볼트 관심 영역 밖(계산생물학), ai-news 유지 판정. 카드의 비교 대상이 평균 이동 기준선 하나뿐임을 명시([[자기제한-명시]] 긍정).
+
+## 🔄 2026-12-12
+- 🆕 **[[magenta-realtime-3]]** (Google DeepMind · dl30 **10,158** · ♥386 · 가중치 CC-BY-4.0/코드 Apache-2.0 · 비게이트 · created 2026-12-07 — 볼트 HF API 실측, 수집기와 **정확 일치**; 2.3B는 카드 표기) — 음악 생성이 "스타일 프롬프트 구동"(이전 Magenta RealTime 1·2 — **볼트 미보유 ⬜**)에서 **실시간 오디오 입력을 듣고 동기화된 반주 생성**으로 이동. SpectroStream(48kHz 스테레오) + MusicCoCa 스타일 임베딩 + 2.3B 스트리밍 인코더-디코더. 역할 지정(bass/drums/other) 인터페이스. 🟡 **정량 벤치·지연 수치 0건** — "온디바이스 실시간" 주장의 기기 사양 미기재([[한정어-탈락]] 판정 대기). 라이브 잼 용도 — BGM 일괄 생성과는 성격 다름. 같은 배치 오디오 축: [[cohere-transcribe-2.0]](STT) · [[Kokoro-82M]](TTS).
