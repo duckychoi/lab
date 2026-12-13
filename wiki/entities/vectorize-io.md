@@ -4,7 +4,7 @@ type: entity
 domain: local-llm
 tags: [local-llm, agent-memory, 오픈코어, github, 조직]
 created: 2026-09-26
-updated: 2026-12-12
+updated: 2026-12-13
 sources: [hindsight.md]
 reliability: medium
 ---
@@ -36,3 +36,6 @@ reliability: medium
 > [!update] 2026-12-12 — 🏆 **회사명 변경 공식 확인: Vectorize → Hindsight AI**
 > GitHub org가 hindsightai/hindsight 로 이동(npm · Go 패키지 경로는 여전히 vectorize-io). 수집기 12-12가 새 org만 검색해 "미보유"로 분류 — 볼트는 기보유 **갱신**으로 처리 → [[정규명-우선-중복검사]].
 > 볼트 실측(12-12 GitHub API): [[hindsight]] ⭐**71,091**(수집기 71,085 +6 드리프트) · fork 8,787 · MIT · created 2025-10-30 일치 · pushed 2026-12-11 — 09-30 43,350 대비 **+27,741(약 2.5개월)**. README 벤치 수치는 **여전히 이미지 봉인**([[벤치마크-이미지-봉인]]). 신기능: hindsight-litellm 래퍼 · Helm 차트 · hindsight-all 서버리스 임베디드 · MCP·코딩 에이전트 연동 · LLM 25개 이상 제공자(로컬 포함) · 저장소 PostgreSQL(내장 pg0 또는 외부). 상세는 [[hindsight]] 12-12 갱신 블록.
+
+> [!update] 2026-12-13 — 🏆 **리다이렉트 공식 확인 — 이전 확정 · [[hindsight]] ★72,148(+1,057/일)**
+> 볼트(12-13 GitHub API): 구 org `vectorize-io/hindsight` 조회 → **`full_name: hindsightai/hindsight`** · ★**72,148**(12-12 71,091 대비 +1,057 · 수집기 +1,058 · 드리프트 1) — 12-12 수집기 자기보고 *"이전 여부는 확인하지 않았다"* 를 볼트가 해소. **GitHub API 수준 1:1 리다이렉트 = 개명(이전) 확정.** 소스·엔티티·index의 URL/조직명을 hindsightai 기준으로 갱신. npm·Go 패키지 경로는 아직 vectorize-io — 패키지명 이동은 미관측.

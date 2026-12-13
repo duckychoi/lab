@@ -1,11 +1,11 @@
 ---
-title: inclusionAI
+title: inclusionAI — Ling 계열 대형 오픈 MoE 조직 (RL/에이전트 · T2I · 멀티모달)
 type: entity
 domain: video-saas
-tags: [entity, huggingface, organization, t2i, design, china]
+tags: [entity, huggingface, organization, moe, multimodal, agent, t2i, design, china]
 created: 2026-12-02
-updated: 2026-12-02
-sources: [Ming-Image-0.2-Design.md]
+updated: 2026-12-13
+sources: [Ming-Image-0.2-Design.md, Ling-3.2-flash.md]
 reliability: medium
 ---
 
@@ -21,6 +21,10 @@ reliability: medium
 ## 관련 페이지
 - [[Duo]] · [[Ring-Zero]] · [[Intrinsic-Distribution-Matching]] — 기존 수록(Ling 계열) · [[Ming-Image-0.2-Design]] — 신설 트리거
 - [[Comfy-Org]] — 재포장 관문 · [[원본-파생-역전]] · [[video-saas]]
+
+> [!update] 🔄 **2026-12-13 — [[Ling-3.2-flash]] 편입: Ling 계열이 "560B/활성 25B 멀티모달 하이브리드-리니어 MoE"로 상단 확장**
+> 조직의 Ling 계열 기존 수록이 RL/에이전트 모델(Duo · Ring-Zero) 중심이었는데, 3.2-flash(12-07 생성 · MIT · dl 3,786)로 **총량 560B · 활성 25B · 512 전문가(활성 8) · 1M 컨텍스트 · 텍스트/이미지/영상 입력**까지 커버가 이어졌다. 카드 개선 축(DeepSWE · Terminal-Bench-Science · GDP.pdf)은 전부 에이전트·문서 처리 — 조직 차원에서도 에이전트 축 밀도가 높아지는 중. 🏆 AA-Briefcase Elo 비교 축에 볼트 기보유 **[[GLM-5.3-Flash]](1,448)** 가 등장(1,534 대비) — 타사 카드가 볼트 기보유 모델을 벤치마킹한 첫 좌표.
+> ⚖️ 이번엔 12-02 Ming-Image와 달리 **원본 직배포**(Comfy 관문 경유 없음) · 권장 하드웨어 8×141GB로 개인 로컬 실행 밖.
 
 ## 원본
 - 조직: inclusionAI — HF 조직명

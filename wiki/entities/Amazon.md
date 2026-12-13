@@ -4,7 +4,7 @@ type: entity
 domain: local-llm
 tags: [entity, 기업, 빅테크, diffusion-lm, usa]
 created: 2026-10-03
-updated: 2026-12-06
+updated: 2026-12-13
 sources: [HC-DLM.md, Ergo.md]
 reliability: high
 ---
@@ -37,3 +37,6 @@ reliability: high
 ## 🔄 2026-12-06
 - 🆕 [[Ergo]] — Amazon 첫 오픈 가중치 코딩·에이전트 모델(1.1T MoE · 활성 55B · MXFP4 626GB · 12-01 공개). "1위"는 자체 벤치 FMR-Bench(65.4) 한정 — 공개 벤치 다수에서 Kimi K3.1 Pro에 짐을 표에 명시 + 한계 절("첫 시도 정확도는 최강 폐쇄 모델에 뒤짐") 자인. 라이선스 신구간: 상업·재배포 허용 + **MaaS 사업자 연매출 $2천만 초과 시 별도 계약**(지역 제외 없음 · 원문 확인) — Bedrock $1/$3 per 1M 병행.
 - [[HC-DLM]](2610.02193)에 이어 소스 2건째 — 아마존 모델 공개가 연구 논문에서 오픈 가중치 제품으로 확대되는 전환점 기록.
+
+> [!update] 2026-12-13 — 🆕 [[StruC]] 소속 확정(수집기 표기 → 프로젝트 페이지 실측)
+> 볼트 프로젝트 페이지 열람(12-13): StruC(arXiv 2612.15910) 저자 4명 — Mingrui Zhao(1저자)·Pengkai Zhu **Simon Fraser University(1저자 인턴십)+Amazon** 소속 실측 확정. 🔴 프로젝트 페이지 **수치 표 0건**(정성 평가만) · 코드 "Code pending approval" 미공개([[선언된-구현체-공백]] 후보). Amazon 소속의 이미지·그래픽 표현 연구는 볼트 좌표 처음([[Qwen-SVG]]는 Alibaba).

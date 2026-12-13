@@ -1969,6 +1969,36 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1213-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-13 배치 video-saas 2 — Concat(AGPL 영상 편집 엔진 → MCP 약 40 도구 · docs/MCP.md 볼트 전문 확보 · live mode 미구현 자인) · EditAnimate(reference shortcut 진단 → instruction contrast · UNC+Adobe+UMD · 코드 미공개)",
+      "x": 60,
+      "y": 27220,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1213-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/Concat.md",
+      "x": 60,
+      "y": 27440,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1213-video-saas-2",
+      "type": "file",
+      "file": "wiki/sources/EditAnimate.md",
+      "x": 500,
+      "y": 27440,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -3109,6 +3139,16 @@
       "id": "b1212-video-saas-h2",
       "fromNode": "b1212-video-saas-hdr",
       "toNode": "b1212-video-saas-2"
+    },
+    {
+      "id": "b1213-video-saas-h1",
+      "fromNode": "b1213-video-saas-hdr",
+      "toNode": "b1213-video-saas-1"
+    },
+    {
+      "id": "b1213-video-saas-h2",
+      "fromNode": "b1213-video-saas-hdr",
+      "toNode": "b1213-video-saas-2"
     }
   ]
 }

@@ -1629,6 +1629,26 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1213-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-13 배치 slam-3dgs 1 — MiDiVLA(라벨 없는 인터넷 영상 → 잠재 행동 의사 라벨 · S1 스케일 동역학 집중 · SimplerEnv 52.1→64.6% · HIT 주도)",
+      "x": 60,
+      "y": 23725,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1213-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/MiDiVLA.md",
+      "x": 60,
+      "y": 23945,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -2636,6 +2656,11 @@
       "id": "b1212-slam-3dgs-h2",
       "fromNode": "b1212-slam-3dgs-hdr",
       "toNode": "b1212-slam-3dgs-2"
+    },
+    {
+      "id": "b1213-slam-3dgs-h1",
+      "fromNode": "b1213-slam-3dgs-hdr",
+      "toNode": "b1213-slam-3dgs-1"
     }
   ]
 }

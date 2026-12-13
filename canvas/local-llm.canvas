@@ -2649,6 +2649,36 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1213-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-13 배치 local-llm 2 — ollama(★190,040 · 볼트 소스 2위 · 12-09 승인 4일 만에 좌표 실행 — 선발창 간극 해소 · 채널 미노출 지속) · Nanbeige4.3-3B(SFT→OPD→RL 카드 명시 · 온폴리시-증류 제품화 1번째 · 공식 GGUF = 원본 10.05배)",
+      "x": 60,
+      "y": 32790,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1213-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/ollama.md",
+      "x": 60,
+      "y": 33010,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1213-local-llm-2",
+      "type": "file",
+      "file": "wiki/sources/Nanbeige4.3-3B.md",
+      "x": 500,
+      "y": 33010,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -4266,6 +4296,16 @@
       "id": "b1209-local-llm-h3",
       "fromNode": "b1209-local-llm-hdr",
       "toNode": "b1209-local-llm-3"
+    },
+    {
+      "id": "b1213-local-llm-h1",
+      "fromNode": "b1213-local-llm-hdr",
+      "toNode": "b1213-local-llm-1"
+    },
+    {
+      "id": "b1213-local-llm-h2",
+      "fromNode": "b1213-local-llm-hdr",
+      "toNode": "b1213-local-llm-2"
     }
   ]
 }

@@ -1,11 +1,11 @@
 ---
-title: Black Forest Labs (BFL) — FLUX 이미지 생성 모델 개발사
+title: Black Forest Labs (BFL) — FLUX 이미지 생성 모델 개발사 (텍스트 flow 모델로 확장)
 type: entity
 domain: video-saas
-tags: [entity, company, image-generation, flux, bfl, 게이트배포]
+tags: [entity, company, image-generation, flux, bfl, 게이트배포, flow-matching]
 created: 2026-10-17
-updated: 2026-11-04
-sources: [flux-3-image-klein.md, flux-3-image-klein-comfy.md]
+updated: 2026-12-13
+sources: [flux-3-image-klein.md, flux-3-image-klein-comfy.md, flung-8b.md]
 reliability: medium
 ---
 
@@ -64,3 +64,7 @@ reliability: medium
 - 🔄 **2026-10-24**: [[flux-3-image-klein-comfy]] **534,837** dl / [[flux-3-image-klein]] **105,768** / 🆕 klein-base **106,650** / klein-pup **43,391** (10-24T09:06Z 실측) · 라이선스 **`flux-kommunity-license`**(비상업 + Qualifying User 상업 출력 예외 · 정의 미확인) · 🔴 comfy:원본 5.06배는 계수 단위 차이(diffusion-single-file vs diffusers) → [[계수기-배수]] · 미해결 ③ "Base 레포 미확인" **해소**
 
 - 🔄 **2026-11-04**: [[flux-3-image-klein-comfy]] **1,032,077**(11-01 대비 +11.5% · 일평균 2구간 연속 감소) / [[flux-3-image-klein]] 159,405 / klein-base 120,013 / klein-pup 63,992 · 4레포 `lastModified` 11-02T23:49Z 일괄 갱신(내용은 게이트로 미확인) · 라이선스 Qualifying User = **연매출 US$5M 미만(계열사 포함)** 카드 문장 확인 → 10-24 미해결 해소
+
+> [!update] 🔄 **2026-12-13 — 분류 갱신: 이미지 생성 모델 개발사 → 텍스트 flow 모델로 축 확장([[flung-8b]])**
+> [[flung-8b]](dl 5,898 · ♥594 · **CC BY-NC 4.0** · created 12-04) — 카드 첫 문장 *"our **first step into language modeling**. It brings the flow models behind FLUX to text."* **FLUX의 flow 인프라를 텍스트에 이식**하는 공식 선언. 128토큰 블록 병렬 정제 · 패스당 4.8~6.5토큰 · 논문 arXiv 2612.06003(Abdessaied et al., BFL, 2026).
+> ⚖️ **배포 정책이 FLUX와 정반대**: FLUX 계열은 gated auto + 상용 조건부(Qualifying User)였으나, flung은 **비게이트(gated False) + CC BY-NC 상용 금지** — "연구 아티팩트"로 명시. 이미지(상용 제품)와 텍스트(연구 실험)에서 **게이트·라이선스 전략을 분리**한다. ⬜ 향후 텍스트 쪽 상용 등급 모델 여부 미확인.

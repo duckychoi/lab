@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, bigtech, education, open-source]
 created: 2026-07-02
-updated: 2026-12-02
-sources: [AI-For-Beginners.md, SkillOpt.md, agent-lightning.md, Freehand.md, EnvOpt.md, EvalOpt.md]
+updated: 2026-12-13
+sources: [AI-For-Beginners.md, SkillOpt.md, agent-lightning.md, Freehand.md, EnvOpt.md, EvalOpt.md, TokenEconomizer.md]
 reliability: high
 ---
 
@@ -63,3 +63,10 @@ reliability: high
 > - [[EnvOpt]](업보트 59 · ★10) — 에이전트 환경 자동 구축: Qwen3-4B **22.08 → 38.30(+16.22)** · Codex-Vanilla는 오히려 하락.
 > - [[EvalOpt]](업보트 46 · ★11) — 평가기 프로그램 진화: **69.6%** · 19개 도메인 전부 최고(Seed 61.5 · GEPA 64.1).
 > 🎯 하네스→환경→평가기 = 에이전트 스택의 3층을 하나의 조직이 층별로 각각 논문화했다. ⚠️ 동일 그룹 3편 편중은 수집기 편향 가능성 — 이월 시 그룹 다변화 필요.
+
+---
+
+## 🔄 2026-12-13 — [[TokenEconomizer]]: 하네스의 **비용 층**(★8,999 · MIT · UC Berkeley·Microsoft 저자)
+
+> [!update] 12-02 논문 3편(하네스 · 환경 · 평가기)에 이어 **코드로 등장한 네 번째 층**
+> 에이전트 본체(모델·가중치·코드) 무변경으로 3낭비(저장소 재학습 · 미사용 도구 · 실패 루프)를 준다 — 마이크로 스킬(3세션 반복 확인 게이트)·도구 가지치기·실패 루프 리다이렉트. SWE-Bench 277과제 5조합 비용 **18.4–30.9% 감소**(저자 측정 · 캐시 요금·자체 호출비 포함) · Pass@1 4/5 상승(Opus 4.8만 −1.0). 🔴 pushed 2026-12-01 **12일 정지** + 지원이 하네스 패치 버전 구간에 묶임. Hermes Agent 실험 지원(0.22.5) → [[에이전트-메모리-레이어]] · [[하네스-설계-축]].

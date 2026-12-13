@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [entity, research-lab, salesforce, inference, agent]
 created: 2026-09-04
-updated: 2026-09-04
-sources: [Random-Attention.md, DarwinX.md, StateAct.md]
+updated: 2026-12-13
+sources: [Random-Attention.md, DarwinX.md, StateAct.md, sf-skills.md]
 reliability: high
 ---
 
@@ -25,3 +25,10 @@ reliability: high
 
 ## 원본
 - HF org: https://huggingface.co/Salesforce
+
+---
+
+## 🔄 2026-12-13 — [[sf-skills]]: 플랫폼 벤더의 **공식 에이전트 스킬 저장소**(GitHub org `forcedotcom` · ★1,593 · Apache-2.0)
+
+> [!update] 연구소와 별개의 새 축 — **자사 개발 영역을 스킬로 배포**
+> 기존 등장([[Random-Attention]] · [[StateAct]] · [[DarwinX]])은 전부 HF 연구물이었다. 이번엔 **GitHub org `forcedotcom`** 이 Apex · Flow · SOQL · LWC · Agentforce의 공식 스킬 + builder 플러그인(스킬에 에이전트 · 훅 · 명령 · MCP 서버 묶음)을 운영한다. README가 *"스킬·플러그인은 릴리스 사이에 이름 변경·구조 변경·삭제될 수 있다 — GA 플랫폼 API와 같은 안정성 보장을 따르지 않는다"*고 **스스로 공표** → [[에이전트-스킬]] · [[자기제한-명시]]. 볼트 관측상 **SaaS 플랫폼 회사가 자사 SDK를 스킬 형식으로 배포하는 첫 사례 좌표**.

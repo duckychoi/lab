@@ -4,12 +4,16 @@ type: source
 domain: local-llm
 tags: [local-llm, ai-news, github-trending, agent-memory, longmemeval, mcp, 벤치마크-이미지-봉인, 자기제한-명시]
 created: 2026-09-26
-updated: 2026-12-12
+updated: 2026-12-13
 sources: []
 reliability: medium
 ---
 
 # vectorize-io/hindsight
+
+> [!update] 2026-12-13 — 🏆 **org 이전(리다이렉트) 공식 확인 — 12-12 "확인 안 됨" 해소** · ⭐**72,148**
+> 볼트 실측(12-13 GitHub API): `api.github.com/repos/vectorize-io/hindsight` → **full_name `hindsightai/hindsight`** · ⭐**72,148**(12-12 71,091 → **+1,057/일** · 수집기 +1,058 · 드리프트 1) — 수집기 트렌딩 관측 기준 **당일 증가 1위**였다. 🔴 **구 org 경로가 API 수준에서 새 org로 1:1 리다이렉트** — 12-12 수집기 자기보고의 *"이전(리다이렉트) 여부는 확인하지 않았다"* 를 볼트가 확인. **이전 = 개명 확정** → URL·조직명 표기를 hindsightai 기준으로 갱신([[vectorize-io]] 12-13 블록). npm·Go 패키지 경로는 여전히 vectorize-io(수집기·볼트 관측 일치). README 벤치 수치 이미지 봉인([[벤치마크-이미지-봉인]])은 확인한 범위에서 변화 없음.
+
 
 > [!update] 2026-12-12 갱신 — ⭐**71,091** · 🔴 **수집기가 "미보유"로 분류했으나 볼트 기보유다 — org명 바뀐 저장소의 중복검사 누락 사례**
 > 12-12 자동수집에서 재등장(수집기 분류: 미보유 · GitHub 5건 중 1). 그러나 이 페이지는 **2026-09-26 생성** — 수집기 중복검사가 **새 org명(`hindsightai/hindsight`)만 검색**해 구 org(`vectorize-io/hindsight`) 시절 페이지를 못 찾은 누락이다. **URL이 바뀐 기보유 저장소는 레포명 검색으로 병행해야 한다** → [[정규명-우선-중복검사]] · [[거짓-이월]] 아님(누락의 원인은 수집기 측 검색 범위).

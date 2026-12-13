@@ -4,7 +4,7 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-07
+updated: 2026-12-13
 sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md, Qwen4-35B-A3B.md, MiniCPM5-15B-A2.5B.md, agent-beacon.md, Strata.md, PaddleOCR-VL-1.8.md, granite-docling-v2-2b.md, basalt.md, MSA2.md, mirage.md, granite-docling-v2-500m.md, VisionPsy2-850M-GGUF.md, locally-uncensored.md]
 ---
 
@@ -1011,3 +1011,8 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 - 🆕 **[[cactus]]** (★15,302 볼트 12-09 실측 — 수집기 정확 일치 · +66/일 · Apache-2.0 · 2026-02 · [[Cactus-Compute]] 조직 2번째 소스) — 온디바이스 추론 파이썬 패키지(`pip install cactus-compute`): 도구 호출 · 구조화 추출(Needle 3) · **7개 언어 전사 + 단어 타임스탬프(Whistle)** · 이미지 설명(**[[mirage]] — 볼트 보유 모델이 번들 기능으로 기재**) · Apple Silicon은 `cactus-mlx`(Nemotron-H CQ + OpenAI 호환 서버). 🎯 12-07 mirage dl 번들 가설의 **구조적 토지 확인**(제품 문서가 내장 기능으로 명시 — 계수 귀속은 여전히 미확정). 🔴 "Sub-50mb"는 설명 문구뿐 수치 없음(미검증) · **익명 텔레메트리 기본 수집**(`CACTUS_TELEMETRY=0` 해제 — 온디바이스 제품의 트레이드오프).
 - 🆕 **[[Kokoro-82M]]** (dl30 **13,760,582** · ♥7,448 볼트 실측 정확 일치 · 2024-12 · Apache-2.0 · 카드 lastMod 2025-04 · [[hexgrad]]) — 82M **디코더 전용** TTS(StyleTTS 2 + ISTFTNet · 확산 없음 · 8개 언어 · 54음성 · 24kHz). 🏆 총 학습 비용 약 $1,000(A100 80GB 1,000시간) 카드 공개 — 소형 TTS가 취미 예산에 진입한 좌표 · API 시세 100만 자당 $1 미만(2025-04 기준). 🏆 **dl:♥ 1,847:1 — 볼트 관측 신기록**([[계수기-배수]] · mirage 256:1의 7.2배) · 2년차 재부상([[기준선-재부상]]). 🔴 음질 벤치는 별도 EVAL.md(볼트 미열람) · v1.0 8개 언어의 한국어 포함 여부 미판독 — [[Libra-TTS]](0.3B · 한국어 WER 2.08%)와 TTS 축 나란히.
 - 🆕 **[[prelude-base]]** (dl30 5,830 · ♥196 볼트 실측 정확 일치 · 2026-07 · 12-07 갱신 · Apache-2.0 · [[OpenEuroLLM]]) — EU 컨소시엄 9B 베이스: Leonardo(CINECA) **256노드 · GPU 1,024장 · 약 10조 토큰** 처음부터 학습 · 35개 유럽 언어(데이터 80% 영어·수학·코드). 🏆 **[[Qwen]]3 구조 호환**(36층 · 은닉 4096 · 시퀀스 262,144 · 자체 262k 토크나이저) — 주권 AI가 독자 구조 대신 생태계 표준에 합류하는 견인력 관측 · **중간 체크포인트·학습 데이터·설정·W&B 로그 전면 공개** — 파운데이션 모델 공개 범위 상한선. 🔴 **completions 전용**(instruct 작업 중 — 미완성 고지) · 평가 결과는 그림만, 수치 미추출. dl 5,830 = 초기 — "주권 AI 실사용량" 계수기 추적 시작.
+
+## 2026-12-13 배치 (12-13 자동수집 14 중 local-llm 2 — 볼트 재판정, 수집기 제안 채택)
+🎯 **축**: **"가장 오래된 미결"의 해소와 "가장 새로운 축"의 도착** — [[ollama]](★190,040 · 볼트 소스 2위)가 12-09 승인 4일 만에 수록돼 [[선발창-누락]] "승인-실행 간극"을 닫았고(채널 미노출은 지속), [[Nanbeige4.3-3B]]는 [[온폴리시-증류]]를 제품 카드로 가져온 첫 사례.
+- 🆕 **[[ollama]]** (★190,040 볼트 실측 · 수집기 190,038 · 드리프트 2) — local-llm 기본 런타임이 수집기 관측 Trending 7페이지 전부 부재 상태로 들어온 **좌표 실행 이벤트**(12-09 승인 → 12-13 실행, 4일 — Decepticon 1일 대조, 같은 사이클이 1~4일로 흔들림). 🏆 README 무게중심이 "모델 실행"→**"에이전트 연결"**(`ollama launch` 통합 6종)으로 이동. ⬜ 법인 구조·클라우드 요금제 미확인. ★190,040짜리가 채널에 안 걸리면 [[선발창-누락]] 채널형의 최대 사례(openclaw ★391,087 다음)가 된다.
+- 🆕 **[[Nanbeige4.3-3B]]** (dl 8,899 · ♥510 · 3B-A3.2B · Nanbeige) — SFT → **OPD(33B 교사)** → RL 배치를 카드가 명시 — [[온폴리시-증류]]가 논문 15건 계보에서 **제품 카드로 넘어온 첫 사례**("RL 이전 격차 축소 초기화"). OPD 구성: 판정자 필터링+교사 참조 캐싱 / 토큰별 역방향-KL+응답 가중. 41 벤치 평균 50.67 vs SparkX2.6-4B 39.25(자체 측정 · 독립 검증 없음). 🏆 **공식 GGUF(dl 89,357) = 원본의 10.05배** — 자사 배포가 역전 주체인 첫 표본([[원본-파생-역전]]) · 🔴 TB 2.1 68.57 vs TB 4.1 12.15 버전 격차 공개 · 15B 패배 축 표기 유지([[자기제한-명시]]).

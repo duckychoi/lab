@@ -4,7 +4,7 @@ type: source
 domain: ai-news
 tags: [ai-news, hf-model, glm, zhipu-ai, fp8, mit-license, trending, local-llm]
 created: 2026-08-28
-updated: 2026-10-24
+updated: 2026-12-13
 sources: []
 reliability: medium
 ---
@@ -93,3 +93,4 @@ reliability: medium
 - 수집: 2026-08-28 아침 자동수집 (HF 트렌딩 2위)
 
 - 2026-10-24 — [[IQuest-Q1]](320B/15B) 비교표에서 **Terminal-Bench 2.1/3.0/4.0 세 판 모두 GLM-5.3-Flash 우위**(84.3/30.0*/32.8 vs 83.2/17.9/22.7). 코딩 13칸 합계는 IQuest 8승 5패. [[OpenDS-World]] 딥서치에서는 23.5%(12모델 중 7위).
+- 2026-12-13 — [[Ling-3.2-flash]](inclusionAI · 560B-A10B · 볼트 12-13 신규) 카드의 **AA-Briefcase Elo 비교 축에 등장**: 본 모델 **1,448** vs Ling-3.2-flash **1,534**(+86). 🏆 볼트 기보유 모델이 타사 신규 카드에 벤치마킹된 좌표 — 상대 분모가 전부 자사 전작인 Ling 카드에서 유일한 외부 대조군. 비교 단위(AA-Briefcase)·측정 조건은 Ling-3.2-flash 카드 표기 그대로 인용(독립 재현 없음 · [[비매칭-비교]] 주의).

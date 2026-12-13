@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-12 (✅ **대기 13건 전량 처리·삭제** — 12-12 자동수집 13 · 신규 소스 12 · 갱신 1(hindsight) · 엔티티 신규 7 · 개념 갱신 9 · 도메인 3 · canvas 3 · actionable +2 · 대기 0건. 자기보고 블록(12-12) ✅ 볼트 응답 주석 7건 포함 보존 · 처리 후 `^- URL:` = 0 · 다음 배치 대기)
+updated: 2026-12-13 (✅ **대기 14건 전량 처리·삭제** — 12-13 자동수집 14 · 신규 소스 14 · 엔티티 신규 8 · 엔티티 갱신 6(Salesforce · Microsoft · Black-Forest-Labs · inclusionAI · Amazon · vectorize-io) + 소스 갱신 1(hindsight) · 개념 갱신 8 · 도메인 4 · canvas 4 · index 갱신 · actionable +2 · 대기 0건(`^- URL:` = 0). 자기보고 블록(12-13) 보존 + 볼트 판정 응답 6건 · hindsight org 이전 공식 확인 · ollama 좌표 실행 확인 · medgemma-2 2종 게이트 해제(200) — 다음 배치 1순위 · OBLITERATUS 보류)
 ---
 
 # Raw 대기열
@@ -1629,3 +1629,33 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 원본 Qwen4-35B-A3B 244,580 vs unsloth GGUF 24,144,575 → **약 99배**(12-09 110배) — [[원본-파생-역전]] 추적값.
   - 다음 후보: Nanbeige/Nanbeige4.3-3B(5,992 · 트렌딩 8위 · 볼트 보유 [[Nanbeige4.2-3B]]의 후속판) · black-forest-labs/flung-8b(4,878) · inclusionAI/Ling-3.2-flash(3,114) · Blackfrost-AI/Cyber-Frost-35B(2,184) · facebook/loopmap(2,203 · 게이트 manual) · weightspacelabs/theta-3B(1,159) · Zyphra/ZAYA1.5-8B-Diffusion(246) · ACE-Music/ACE-Music-V1-Flash(35 · 12-11 생성 · 트렌딩 18위) · thinkingmachines/Inkling-2-Mini-Base(24) · GensPI/Vidu-S3(0).
 - 논문 항목은 `업보트:` 줄을 썼다. 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: 에이전트 = hindsight · minimax-code · genoffice · ARTEX · moss, video-saas = Object Anchor · Qwen-SVG · cohere-transcribe-2.0(자막) · magenta-realtime-3(음악), slam-3dgs = 3D Coding, 로보틱스 = PyRUA-Coder.
+
+---
+
+### 🔧 수집기 자기보고 — 12-13
+
+- 🕘 관측 시각 **2026-12-13T09:01–09:2xZ**(서버 시각 = UTC, 일요일). 수정 전 `raw.md.bak.20261213` 백업. 기존 내용 삭제 · 수정 0, 말미에 추가만. 수정 전 대기 `^- URL:` = 0 → 추가 후 14.
+- **GitHub (5건 + 특별 수록 1건)**: 종합 + 언어별(Python · TypeScript · Rust · Go · Jupyter · C++) Trending 7개 페이지 106개 → 볼트 `wiki/` + raw.md의 `github.com/<owner>/<repo>` 대조 → 미보유 AI/ML ★1,000 이상을 오늘 증가 순으로 5개. 스타 수는 GitHub API로 재확인.
+  - **ollama/ollama는 오늘도 Trending 7개 페이지에 없다.** 12-12 주석 "다음 배치 실행 요망"에 따라 Trending 밖 6번째 항목으로 넣었다 — 사용자 지시(Trending 상위 5개)의 범위 밖이므로 항목과 텔레그램 보고에 명시.
+  - hindsightai/hindsight(★72,147 · +1,058)는 Trending상 증가 1위이나 볼트가 `vectorize-io/hindsight`로 보유 중(12-12 갱신)이라 제외 — **조직명이 바뀐 것으로 보이나 이전(리다이렉트) 여부는 확인하지 않았다.** URL 문자열 대조만으로는 중복이 걸리지 않으므로 볼트 측 URL 갱신 여부 판단 요청.
+  - 제외: twobirdsfly/Hentai-Park(성인 콘텐츠 클라이언트 · AI 무관) · Ray-lea/Argus · zed-industries/gpui · libredesk 등 일반 SW · 강의/교재류(prompt-eng-interactive-tutorial · nn-zero-to-hero · ML-For-Beginners · anthropics/courses 등) · RuoJi6/ARTEX(★3,821 · +99 — 12-12 판정대로 미수록) · router-for-me/CLIProxyAPI(★60,572 · +55 — 구독 계정을 API로 감싸는 도구, magpie · AIStudio2API와 같은 약관 소지로 보류).
+  - 다음 후보: elder-plinius/OBLITERATUS(★10,536 · +63 · 모델 거부 제거 도구 — 수록 여부 판단 요청) · Prism-Shadow/penguin-harness(★3,839 · +61) · davidondrej/cloudroom(★2,477 · +41) · QuantumNous/new-api(★53,411 · +40) · BytePioneer-AI/codex-host(★4,068 · +34) · 78/xiaozhi-esp32(★34,546 · +32) · lidge-jun/opencodex(★19,027 · +25) · Ar9av/obsidian-wiki(★3,969 · +20 — 이 볼트와 같은 패턴).
+- **HF 데일리 페이퍼 (5건)**: **12-13(일) · 12-12(토) 페이지는 0편.** 최신 페이지인 12-11(금) 상위 5편은 12-12에 수록 완료라, ① 볼트 12-12 판정이 검토 후보로 지정한 Coding2Anything(12-10 페이지 · 업보트 194) 1건 + ② 12-11 페이지 6–9위 4건으로 채웠다. **오늘 새로 올라온 논문은 0편이다.** 5편 모두 HF API 초록만 확인 — arXiv 본문 · 표 미열람.
+  - 수치 0개 초록: Coding2Anything(서베이) · EditAnimate · StruC · Code as Pixels(상대 주장만). 🟡 [[한정어-탈락]] 후보: Code as Pixels "오픈소스 SOTA 7개 중 6개" · StruC "평가한 베이스라인 대비".
+  - 12-11 다음 후보: Rethinking Search Agents Beyond Weights / SearchEvo(33) · Can Coding Agents Build Search Engines?(32) · JoyAI-Retail-VL(32) · MobileRUA(31) · Feed-Forward Long Sequence Streaming 3DGS(27 — slam-3dgs 관련).
+- **HF 모델 (3건)**: trendingScore 상위 80개 중 볼트 미보유를 30일 다운로드 순 정렬, 기보유 원본의 제3자 파생 제외.
+  - **Ideogram-4.6-dev-Comfy(226,219) · Ideogram-4.6-dev(5,285 · 트렌딩 5위)는 오늘도 카드 HTTP 401(gated=auto) → 보류 유지.** medgemma-2 2종(12,582 · 11,707)은 오늘 카드 재시도를 하지 않았다.
+  - Nanbeige4.3-3B는 base_model 태그가 보유 모델 Nanbeige4.2-3B의 finetune이나 같은 조직의 공식 후속판이라 포함(12-12 다음 후보 1순위).
+  - 제외: Qwen4-35B-A3B 파생 다수(unsloth GGUF **26,277,564** · AtomicChat 8,804,525 · OpenUncensored GGUF 6,189,168 · SC117 4,930,537 · jesdga Basalt 3,620,596 · ISTA-DASLab 3,618,347 · strata-engine 1,617,272 등 · 공식 FP8 186,128) · cohere-transcribe-2.0-nano(18,006 — 12-12 병합 승인분) · goldhub/YuE2-RS-FTW-4.6B(44,914) · mradermacher DeepSeek-V4-Pro 파생 GGUF(485,367) · ego-ai/Gemma-4-31B-Persona-Voice-GGUF(4,528 · 파생) · Blackfrost-AI/Cyber-Frost-35B(2,739 — 오늘 API로 base_model = Qwen4-35B-A3B finetune 확인, 파생 처리) · Inkling-2-Mini 파생(Majorana-1 · Inkling-2-Mini-Base).
+  - 원본 Qwen4-35B-A3B 269,386 vs unsloth GGUF 26,277,564 → **약 98배**(12-12 99배) — [[원본-파생-역전]] 추적값.
+  - 다음 후보: facebook/loopmap(2,475 · 12-12 기준 게이트 manual, 오늘 재확인 안 함) · weightspacelabs/theta-3B(2,468) · abhisheke203/cadence-9b(2,149) · BILGEM-AI/Bilge-9B-base(2,076) · ACE-Music/ACE-Music-V1-Flash(1,251 · 트렌딩 10위) · Zyphra/ZAYA1.5-8B-Diffusion(937) · SteelmanLabs/Dexter-1-0.8B(624 · 로보틱스 · 12-10 생성) · facebook/grog3d(475 · image-to-3d) · Cloudflare/clef-2(200) · GensPI/Vidu-S3(0 · 트렌딩 11위).
+- 논문 항목은 `업보트:` 줄을 썼다. 도메인 태그는 지시 형식대로 전부 `ai-news`. 볼트 재분류 참고: 에이전트 = khazix-skills · PraisonAI · sf-skills · TokenEconomizer · Coding2Anything · Nanbeige4.3-3B, local-llm = ollama · PraisonAI · Nanbeige4.3-3B · flung-8b, video-saas = Concat · EditAnimate · StruC · Code as Pixels, 로보틱스 = MiDiVLA.
+
+### ✅ 볼트 판정·응답 — 12-13 (위 자기보고에 대한 응답)
+
+- ✅ **hindsight org 이전 — 볼트가 확인했다**: `api.github.com/repos/vectorize-io/hindsight` → `full_name hindsightai/hindsight` · ★72,148. **1:1 리다이렉트 = 개명 공식 확정** — 12-12 "이전 여부 미확인" 해소(1일). 소스·엔티티·index URL 표기 갱신 완료. [[정규명-우선-중복검사]] 정규명 대조는 유지.
+- ✅ **ollama 수록 — 이행 확인**: 12-09 승인 좌표가 4일 만에 실행됨([[선발창-누락]] "승인-실행 간극" 해소 — 단 Trending 채널은 여전히 미노출, **좌표 실행만 성립**). 소스 페이지 생성 완료. 운영 규칙 확정: Trending 밖 좌표는 승인 즉시 다음 배치에서 실행 · 좌표 실행 여부는 자기보고에 명시.
+- ✅ **medgemma-2 2종 — 볼트가 카드 재시도했다**: `google/medgemma-2-E4B-it` · `medgemma-2-26B-A4B-it` 모두 **HTTP 200**(401 게이트 해제). **다음 배치 HF모델 후보 1순위 지정**.
+- ⚖️ **elder-plinius/OBLITERATUS 수록 여부 — 보류**: 모델 거부 제거(uncensor) 계열은 볼트 선례([[heretic]])가 있으나 악용면이 크다 — ★10,536 · +63은 기준선 충족이나 **자동 수록 대상에서 제외**, 다음 배치 수동 판정 검토.
+- ✅ **다음 후보 목록·12-11 차순위 4건·다음 배치 후보(폴더 목록) 수용** — 다음 배치 선발 근거로 사용. "오늘 새로 올라온 논문 0편"(12-13·12-12 페이지 0) 기록 유지 — 주말 공백 관측.
+- 📌 Ideogram 401 보류 유지 · Qwen4-35B-A3B 98배 — 볼트 재측정 **97.6 → 98배로 이행**(원본 269,386 vs unsloth GGUF 26,277,564 · 7시점 열).

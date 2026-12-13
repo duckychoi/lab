@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-12
+updated: 2026-12-13
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md, awesome-design-md.md, Editkin.md, instagram-agent-skill.md, DnA.md, figma-mcp-server-guide.md, CodeV.md, Zoooo-WM.md, PokéWorld.md]
 ---
 
@@ -758,3 +758,8 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 ## 2026-12-12 배치 (12-12 자동수집 13 중 video-saas 2)
 - 🆕 **[[Object-Anchor]]** (arXiv 2612.14777 · 업보트 89 · 12-11 페이지 2위 · [[GenuX]] · 저자 6 · 코드 GenuX-Tech/ObjectAnchor ★10) — 거친 3D 렌더 → 사실적 영상 변환에서 **객체마다 고정 앵커**: InstRoPE — 회전 위치 임베딩에 인스턴스 ID·카메라→앵커 6자유도를 넣어 어텐션이 **객체 중심 좌표**에서 관측을 연결. HyperScene(아티스트 제작 실내 씬 · 인스턴스 메시 주석 · 5–15초/1–2분 · 물리 시뮬 운동) 구축 · [[MiniMax-H3]]·Wan2.1-I2V-14B 위에서 검증. ✅ "PROWBench에서 **오픈소스 모델 중** SOTA" — 비교 집합 한정어 보존([[한정어-탈락]] 정방향) · 🔴 **초록 수치 0개** · 초록만 확인. [[DriveBlox]] 인스턴스 KV 캐시와 같은 "인스턴스 단위" 발상의 렌더판.
 - 🆕 **[[cohere-transcribe-2.0]]** ([[CohereLabs]] · dl30 18,559 · ♥884 · 트렌딩 6위 · Apache-2.0 · 2.15B · 형제 nano 450M dl 14,929) — FastConformer 인코더+경량 디코더 2B ASR: 10ms 단어 타임스탬프(같은 인코더 패스) · 자동 언어 감지 · verbatim/clean · 강제 정렬. WER: 영어 9세트 **4.97**(Nano 5.77 · 이전 6.72) · Far-field 8.13 · FLEURS 14언어 2.99 · 코드스위칭 7.05 · **HushBench 0.00%(이전 48.71%)** · vLLM H100 1장 4,310 RTFx. 주장: 출시 시점 Open ASR 오픈 1위(전체 3위). 🔴 **네이티브 스트리밍 없음**(VAD 분할만) · **타임스탬프는 영·불·네덜란드어만 평가** — 한국어는 자체 검증 필요(actionable) · 4초 미만 감지 오류율 상승 · 🏆 [[자기제한-명시]] 한계 목록 공개. [[Sophon-Realtime]](실시간 음성 인터페이스)과 나란히 자막 파이프라인 축 도착.
+
+## 2026-12-13 배치 (12-13 자동수집 14 중 video-saas 2 — 볼트 재판정, 수집기 제안 채택)
+🎯 **축**: **편집 단계의 에이전트화 2건 동시 도착** — [[Concat]]은 AGPL 데스크톱 엔진을 MCP 서버로 노출(도구 약 40개 · 11영역), [[EditAnimate]]는 참조 영상+텍스트 지시로 캐릭터 애니메이션 편집. 공통: **"편집 지시를 에이전트가 수행"** — [[VoiceStudio]]([[하네스-설계-축]])·[[Code-Any-Shape]]([[코드-중간표현]]) 계열의 video-saas 확장.
+- 🆕 **[[Concat]]** (★27,044 볼트 실측 · AGPL-3.0 · jub0t) — FFmpeg 위 영상 편집 엔진을 **MCP 서버로 노출**. 볼트가 `docs/MCP.md` 전문 확보(수집기 미열람 구간 해소): 도구 약 40개·11영역 · `edit_apply` 캐치올(여러 명령=1 undo 스텝) · `preview_frame` 에이전트 피드백 루프 · 도구 스키마가 엔진 타입에서 자동 생성 · window/headless 이중 모드 + concat.lock 프로젝트 잠금. 🔴 live mode는 #337 **미구현 자인** · AGPL 서비스 내장 시 라이선스 검토 필요 자인([[자기제한-명시]]).
+- 🆕 **[[EditAnimate]]** (arXiv 2612.15464 · 업보트 42 · UNC+Adobe+UMD · published 12-09) — 정지 캐릭터를 참조 영상 동작대로 움직이되 이동 방향·팔다리 자세 등 일부 속성만 텍스트 지시로 변경. 🏆 **"reference shortcut" 기제 진단**("입력이 정답의 대부분을 결정해 지시가 loss에서 견제받지 않는다") → flow-matching에 **instruction contrast 항** 추가로 완화. 렌더링 영상만으로 학습, 실사·만화·동물 일반화 주장. 🔴 **코드 공개 안 됨**(프로젝트 페이지 실측 — 수집기 "미확인" 부분 해소) · 초록 수치 0([[한정어-탈락]] 후보). 기능 벤치마킹: 참조 영상+텍스트 지시는 파이프라인의 **모션 전이 단계** — [[VoiceStudio]] 편집 단계 후보.
