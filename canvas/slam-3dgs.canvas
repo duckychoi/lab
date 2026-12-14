@@ -1649,6 +1649,56 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1214-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-14 배치 slam-3dgs 4 — Lento-1.0(Min ARI 인터페이스 축소 · 무수치 초록) · CollaParte(정지=분포 밖 · 출발 동작 누출 · 회복 아님 완화) · Echo-RoboWorld(헤드캠 월드모델 데이터 생산 · 혼합 비율 비단조) · OpenSauce(경험→스킬 이식 · 적응 시간 −33.5~46.5%)",
+      "x": 60,
+      "y": 23985,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1214-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/Lento-1.0.md",
+      "x": 60,
+      "y": 24205,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-slam-3dgs-2",
+      "type": "file",
+      "file": "wiki/sources/OpenSauce.md",
+      "x": 500,
+      "y": 24205,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-slam-3dgs-3",
+      "type": "file",
+      "file": "wiki/sources/CollaParte.md",
+      "x": 940,
+      "y": 24205,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-slam-3dgs-4",
+      "type": "file",
+      "file": "wiki/sources/Echo-RoboWorld.md",
+      "x": 1380,
+      "y": 24205,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -2661,6 +2711,26 @@
       "id": "b1213-slam-3dgs-h1",
       "fromNode": "b1213-slam-3dgs-hdr",
       "toNode": "b1213-slam-3dgs-1"
+    },
+    {
+      "id": "b1214-slam-3dgs-h1",
+      "fromNode": "b1214-slam-3dgs-hdr",
+      "toNode": "b1214-slam-3dgs-1"
+    },
+    {
+      "id": "b1214-slam-3dgs-h2",
+      "fromNode": "b1214-slam-3dgs-hdr",
+      "toNode": "b1214-slam-3dgs-2"
+    },
+    {
+      "id": "b1214-slam-3dgs-h3",
+      "fromNode": "b1214-slam-3dgs-hdr",
+      "toNode": "b1214-slam-3dgs-3"
+    },
+    {
+      "id": "b1214-slam-3dgs-h4",
+      "fromNode": "b1214-slam-3dgs-hdr",
+      "toNode": "b1214-slam-3dgs-4"
     }
   ]
 }

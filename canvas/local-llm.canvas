@@ -2679,6 +2679,26 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1214-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-14 배치 local-llm 2 — medgemma-2(E4B ~8B any-to-any + 26B-A4B MoE 쌍 · Health AI Developer Foundations · gated auto · 401 카드 미판독 — 판정→수집 이행 2번째 완주 · 의료 Gemma 크기 래더)",
+      "x": 60,
+      "y": 33050,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1214-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/medgemma-2.md",
+      "x": 60,
+      "y": 33270,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -4306,6 +4326,11 @@
       "id": "b1213-local-llm-h2",
       "fromNode": "b1213-local-llm-hdr",
       "toNode": "b1213-local-llm-2"
+    },
+    {
+      "id": "b1214-local-llm-h1",
+      "fromNode": "b1214-local-llm-hdr",
+      "toNode": "b1214-local-llm-1"
     }
   ]
 }

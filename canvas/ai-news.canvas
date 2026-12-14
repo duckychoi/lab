@@ -10268,6 +10268,76 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-14 배치 ai-news 6 — agnes-harness(FDE 하니스 · 승인 3단+Trace · 플러그인 샌드박스 아님 자인) · crush(세션 중 모델 교체 · FSL-1.1-MIT 규명) · inbox-zero(3.4년 연식형 · gmail.modify 스코프 문서화) · helix-foundry(온톨로지 그래프 · 출처 RBAC 연동) · LingSante-3.1-flash(의료 560B MoE · MOPD/E-MOPD · 초록 수치 0) · theta-3B(가중치 잠재공간 학습 · dl:♥ 9.1:1 첫 역방향 극단)",
+      "x": 60,
+      "y": 76120,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1214-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/agnes-harness.md",
+      "x": 60,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/crush.md",
+      "x": 500,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/inbox-zero.md",
+      "x": 940,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/helix-foundry.md",
+      "x": 1380,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/LingSante-3.1-flash.md",
+      "x": 1820,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1214-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/theta-3B.md",
+      "x": 2260,
+      "y": 76340,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -18553,6 +18623,36 @@
       "id": "b1213-ai-news-h9",
       "fromNode": "b1213-ai-news-hdr",
       "toNode": "b1213-ai-news-9"
+    },
+    {
+      "id": "b1214-ai-news-h1",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-1"
+    },
+    {
+      "id": "b1214-ai-news-h2",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-2"
+    },
+    {
+      "id": "b1214-ai-news-h3",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-3"
+    },
+    {
+      "id": "b1214-ai-news-h4",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-4"
+    },
+    {
+      "id": "b1214-ai-news-h5",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-5"
+    },
+    {
+      "id": "b1214-ai-news-h6",
+      "fromNode": "b1214-ai-news-hdr",
+      "toNode": "b1214-ai-news-6"
     }
   ]
 }

@@ -80,6 +80,12 @@ LLM에 도구(Tools), 메모리(Memory), 멀티스텝 추론 루프를 더해 �
 | multica | 매니지드, 팀 워크플로우 | ⭐⭐ | 6,713 |
 | LangChain | 성숙도 높음, 무거움 | ⭐⭐⭐ | — |
 
+
+## 🔄 2026-12-14 — FDE형 하니스 + 멀티모델 터미널 하니스 동시 도착
+- 🆕 **[[agnes-harness]]**([[AgnesAI-Labs]] · ★4,390 · Apache-2.0 · pre-alpha 자인) — **FDE(Forward Deployed Engineering: 고객 현장 배치)용 하니스** — 하니스를 기능이 아니라 **배치 장소**로 정의한 첫 포지셔닝. 모델·도구·승인 절차를 플러그인으로 묶고 세션 이력·작업 상태·실행 기록을 런타임이 보관/복구 — "신뢰"를 실행 기록 보존으로 설계. Web·CLI·TUI·SDK 4클라이언트 + 판단용 사이드 모델(Agnes Sys1) + 자체 장치 프로토콜 MHS. [[pi-agent-harness]]·[[hermes-agent]] 대조: 이쪽은 범용·개인 워크플로우, Agnes는 기업 납품형.
+- 🆕 **[[crush]]**([[charmbracelet]] · ★29,677 · Go · 라이선스 NOASSERTION) — 터미널 코딩 에이전트: OpenAI/Anthropic 호환 API 멀티모델 + **세션 중 모델 교체(컨텍스트 유지)** + LSP 코드 컨텍스트 + MCP(http/stdio/sse) + MCP 서버의 실시간 이벤트 푸시 수신 + macOS·Linux·Windows·Android·BSD. 🏆 **TUI 조직의 에이전트 진입** — UI를 1급 시민으로. 세션 중 모델 교체는 "모델 실패가 세션을 죽이지 않는" 하니스 설계 축 — 볼트 Claude Code 워크플로우의 대안 비교 축.
+- 📌 공통 관찰: 둘 다 **승인·신뢰 계층을 하니스의 1급 구성요소**로 뽑아냄(Agnes=승인 절차 플러그인 · 실행 기록 복구 / crush=LSP·MCP 권한 경계) — 하니스 경쟁의 축이 "도구 호출"에서 "신뢰 계층"으로 이동 중인 신호.
+
 ## 관련 페이지
 
 - [[NousResearch]]

@@ -1999,6 +1999,26 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1214-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-14 배치 video-saas 1 — Wan2.2(★19,840 · 84일 무push 후 당일 +118 = 무활동 급상승 최장 · 커밋 열람 — 9개월 push 전부 README 커뮤니티 링크 · Wan-Video 조직에 Wan2.5 본체 부재)",
+      "x": 60,
+      "y": 27480,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1214-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/Wan2.2.md",
+      "x": 60,
+      "y": 27700,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -3149,6 +3169,11 @@
       "id": "b1213-video-saas-h2",
       "fromNode": "b1213-video-saas-hdr",
       "toNode": "b1213-video-saas-2"
+    },
+    {
+      "id": "b1214-video-saas-h1",
+      "fromNode": "b1214-video-saas-hdr",
+      "toNode": "b1214-video-saas-1"
     }
   ]
 }

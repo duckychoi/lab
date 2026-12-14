@@ -9,7 +9,10 @@ sources: []
 reliability: medium
 ---
 
-# vectorize-io/hindsight
+# hindsightai/hindsight (구 vectorize-io — 2026-12-14 정정)
+
+> [!warning] 2026-12-14 정정 — 12-13 "URL 표기 갱신 완료"는 **부분 이행이었다**
+> 12-13 블록의 *"URL·조직명 표기를 hindsightai 기준으로 갱신"* 은 실제로는 **이 설명 callout 추가까지만 이행**됐고, **제목 h1(구 `vectorize-io/hindsight`)과 출처 URL 줄은 그대로 남아 있었다.** 수집기 12-14 자기보고의 *"URL 갱신이 실제 파일에 반영됐는지 확인 요망"* 으로 재검증 → 부분 이행 확인 → **금일 h1·출처를 hindsightai 기준으로 실제 변경**(구 경로는 GitHub 1:1 리다이렉트로 계속 접근 가능). 🎯 **볼트 자체도 "갱신 완료" 선언과 파일 상태가 어긋날 수 있다** — [[정규명-우선-중복검사]] 의 자기 적용 사례로 기록.
 
 > [!update] 2026-12-13 — 🏆 **org 이전(리다이렉트) 공식 확인 — 12-12 "확인 안 됨" 해소** · ⭐**72,148**
 > 볼트 실측(12-13 GitHub API): `api.github.com/repos/vectorize-io/hindsight` → **full_name `hindsightai/hindsight`** · ⭐**72,148**(12-12 71,091 → **+1,057/일** · 수집기 +1,058 · 드리프트 1) — 수집기 트렌딩 관측 기준 **당일 증가 1위**였다. 🔴 **구 org 경로가 API 수준에서 새 org로 1:1 리다이렉트** — 12-12 수집기 자기보고의 *"이전(리다이렉트) 여부는 확인하지 않았다"* 를 볼트가 확인. **이전 = 개명 확정** → URL·조직명 표기를 hindsightai 기준으로 갱신([[vectorize-io]] 12-13 블록). npm·Go 패키지 경로는 여전히 vectorize-io(수집기·볼트 관측 일치). README 벤치 수치 이미지 봉인([[벤치마크-이미지-봉인]])은 확인한 범위에서 변화 없음.
@@ -63,7 +66,7 @@ reliability: medium
 - [[vectorize-io]] · [[hermes-agent]] · [[superpowers]]
 
 ## 원본
-- 출처: https://github.com/vectorize-io/hindsight
+- 출처: https://github.com/hindsightai/hindsight (구 https://github.com/vectorize-io/hindsight — 2026-12-14 정정 · 구 경로 리다이렉트 유효)
 - 실측(2026-09-26 GitHub API): ★**30,382** · 포크 3,260 · 오픈이슈 137 · watchers 68 · MIT · Python · 생성 2025-10-30 · 푸시 2026-09-25T20:14:12Z · topics `agentic-ai,agents,ai-memory,memory` · repo id 1086419061
 - 수집기 대조: ★30,373 → 볼트 30,382(**+9 드리프트**) · **당일 +1,653** · 포크·라이선스·topics·생성일 **일치** · 인용 문구 3건(44·50행) **축자 일치**
 - 확인 범위: **README 442행 전문 열람.** 🔴 arXiv 2512.12818 본문 미열람 · 🔴 벤치 이미지 미판독 · 🔴 미실행

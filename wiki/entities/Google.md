@@ -71,3 +71,8 @@ reliability: high
 
 ## 🔄 2026-12-12
 - 🆕 **[[magenta-realtime-3]]** (Google DeepMind · dl30 **10,158** · ♥386 · 가중치 CC-BY-4.0/코드 Apache-2.0 · 비게이트 · created 2026-12-07 — 볼트 HF API 실측, 수집기와 **정확 일치**; 2.3B는 카드 표기) — 음악 생성이 "스타일 프롬프트 구동"(이전 Magenta RealTime 1·2 — **볼트 미보유 ⬜**)에서 **실시간 오디오 입력을 듣고 동기화된 반주 생성**으로 이동. SpectroStream(48kHz 스테레오) + MusicCoCa 스타일 임베딩 + 2.3B 스트리밍 인코더-디코더. 역할 지정(bass/drums/other) 인터페이스. 🟡 **정량 벤치·지연 수치 0건** — "온디바이스 실시간" 주장의 기기 사양 미기재([[한정어-탈락]] 판정 대기). 라이브 잼 용도 — BGM 일괄 생성과는 성격 다름. 같은 배치 오디오 축: [[cohere-transcribe-2.0]](STT) · [[Kokoro-82M]](TTS).
+
+## 🔄 2026-12-14 — [[medgemma-2]] 2종 수록: 의료 도메인 Gemma 크기 래더
+- 🆕 **[[medgemma-2]]** (E4B-it dl30 13,744 · ♥840 / 26B-A4B-it dl30 12,527 · ♥924 — 볼트 HF API 실측, 수집기와 전부 정확 일치) — 의료 특화 Gemma 4 계열 **소형(E4B ~8B) + MoE 대형(26B/활성 4B 추정) 쌍 동시 공개**. 라이선스 Health AI Developer Foundations(비표준) · 게이트=auto.
+- 📌 [[cellgemma-e4b]](12-07 · 단일세포 RNA)에 이은 **의료 도메인 특화 Gemma 3번째·4번째** — Google이 도메인 특화를 "1개 특화 모델"이 아니라 **크기 래더(소형 온디바이스→대형 MoE)**로 출시하는 패턴 관측. 같은 배치 [[LingSante-3.1-flash]](inclusionAI · 560B 의료 MoE)와 산업 전체의 "의료 특화 오픈웨이트" 동시 도착.
+- 게이트 경위: 12-12까지 카드 401 보류 → 12-13 볼트 HTTP 200 확인 → "다음 배치 1순위" 지정 → 12-14 수록(판정→수집 이행 2번째 완주).
