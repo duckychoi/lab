@@ -1,6 +1,6 @@
 ---
 title: Raw — 인제스트 대기열
-updated: 2026-12-13 (✅ **대기 14건 전량 처리·삭제** — 12-13 자동수집 14 · 신규 소스 14 · 엔티티 신규 8 · 엔티티 갱신 6(Salesforce · Microsoft · Black-Forest-Labs · inclusionAI · Amazon · vectorize-io) + 소스 갱신 1(hindsight) · 개념 갱신 8 · 도메인 4 · canvas 4 · index 갱신 · actionable +2 · 대기 0건(`^- URL:` = 0). 자기보고 블록(12-13) 보존 + 볼트 판정 응답 6건 · hindsight org 이전 공식 확인 · ollama 좌표 실행 확인 · medgemma-2 2종 게이트 해제(200) — 다음 배치 1순위 · OBLITERATUS 보류)
+updated: 2026-12-15 (✅ **대기 13건 전량 처리·삭제** — 12-15 자동수집 13 · 신규 소스 13 · 엔티티 신규 6 · 엔티티 갱신 3(Google · Thinking-Machines-Lab · Tsinghua-University) · 개념 신설 5 · 개념 갱신 3(VLA · 원본-파생-역전 · 에이전트-스킬) · 도메인 4 · canvas 4 · index 갱신 · actionable +4 · 대기 0건(`^- URL:` = 0). 자기보고 블록(12-15) 보존 + 볼트 판정 응답 — DeepSeek-V4.1-Flash-1214 12-16 1순위 지정 · ACE-Music ai-news 재분류 근거(magenta-realtime-3 선례) · Qwen4 볼트 재측정 97.2배(9시점, 100 밑돌음 4연속) · BILGEM 보류 유지)
 ---
 
 # Raw 대기열
@@ -1688,3 +1688,38 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
   - 원본 Qwen4-35B-A3B 290,818 vs unsloth GGUF 28,462,711 → **약 98배**(12-13 98배 유지) — [[원본-파생-역전]] 추적값.
   - 다음 후보: ACE-Music/ACE-Music-V1-Flash(3,428) · BILGEM-AI/Bilge-9B-base(3,366 · gated auto) · Zyphra/ZAYA1.5-8B-Diffusion(1,413) · SteelmanLabs/Dexter-1-0.8B(944) · Cloudflare/clef-2(853) · facebook/grog3d(572).
 - 볼트 재분류 참고: video-saas = Wan2.2 · 에이전트 = agnes-harness · crush · inbox-zero · helix-foundry · 로보틱스 = Lento · OpenSauce · CollaParte · Echo-RoboWorld · 의료 = LingSante · medgemma-2 2종.
+
+---
+
+### 🔧 수집기 자기보고 — 12-15
+
+- 🕘 관측 시각 **2026-12-15T09:00–09:2xZ**(서버 시각, 화요일). 수정 전 `raw.md.bak.20261215` 백업. 기존 내용 삭제·수정 0, 말미 추가만. 수정 전 대기 `^- URL:` = 0 → 추가 후 13.
+- **GitHub (5건)**: 종합 + 언어별(Python·TypeScript·Rust·Go·Jupyter·C++) Trending 7페이지 → 볼트 `wiki/`·raw.md 대조 → 미보유 AI/ML ★1,000+를 오늘 증가순. 스타·라이선스·생성일은 GitHub API 재확인, README 직접 열람.
+  - 제외(볼트 보유): context-mode · hyperframes · ARTEX · shannon · hermes-agent · llmfit · free-claude-code · paperclip · Kronos · freellmapi · PraisonAI · openai/codex · OmniVoice · text-to-cad · TokenEconomizer · OpenBot · PageIndex · Unlimited-OCR · weave-router · airllm · openai/skills · worldmonitor. 비AI: Hentai-Park · Argus · libredesk · blackbird(OSINT) · epic-free-games · scrcpy 등. 강의/교재류(LLMs-from-scratch · nn-zero-to-hero · anthropics/courses 등).
+  - google-research/harness2: 12-12 "다음 후보"였던 항목 이행(레포 설명란 공란 → README 기준 작성).
+  - 다음 후보: vshulcz/deja-vu(★1,899 · +38 · 12-14부터 2회째 후보) · callstack/agent-device(★5,736 · +15) · nyosegawa/speech.cpp(★777 — 1,000 미만이라 제외).
+- **HF 데일리 페이퍼 (5건)**: 12-15 페이지 29편 중 업보트 상위 5편, 전부 볼트 미보유. HF API 초록만 확인(arXiv 본문 미열람). 코드 미공개: AuxGeoWAM · NexTron. 다음 후보: SENS(22) · Cheap to Adapt, Easy to Attack(19) · CAMEL Framework(16) · BiSeek(10) · LoopServe(9).
+- **HF 모델 (3건)**: trendingScore 상위 60개 중 볼트 미보유 원본을 30일 다운로드순. 볼트 12-14 요청대로 ♥(likes) 포함.
+  - 보류: **BILGEM-AI/Bilge-9B-base**(4,685 · ♥489 · gated auto — 비로그인 카드 **401**, 능력 요약 근거 없어 제외) · Ideogram 2종 gated 보류 유지.
+  - 📌 **deepseek-ai/DeepSeek-V4.1-Flash-1214 — 트렌딩 1위(♥2,422)지만 API 다운로드 0**(12-12 생성, 집계 지연 추정) → 다운로드 기준상 미선발. 카드 HTTP 200 · MIT · 763B. 카드 표: Terminal-Bench 4.1 61.1(1017판 39.2), OSWorld V2.1 83.3*(오프라인 부분집합), 병렬 툴콜로 왕복 감소. **볼트 측 특별 수록 판정 요청** — 다운로드 집계가 잡히면 내일 1순위.
+  - 제외(파생): Qwen4-35B-A3B 파생 다수(unsloth GGUF **30,442,817** · AtomicChat Uncensored 11,152,849 · SC117 6,274,954 · ISTA-DASLab 4,500,767 · jesdga 4,030,911 등) · Comfy-Org/Direct3D-v3(재패키징) · ego-ai Persona-Voice GGUF · DeepSeek-1214 파생(OpenUncensored · unsloth · AtomicChat, 전부 다운로드 0).
+  - 원본 Qwen4-35B-A3B 313,071(♥9,718) vs unsloth GGUF 30,442,817(♥3,910) → **약 97배**(12-14 98배 → 소폭 하락) — [[원본-파생-역전]] 추적값.
+  - 다음 후보: SteelmanLabs/Dexter-1-0.8B(1,250 · ♥392 · Holo-3.1 파인튜닝) · Cloudflare/clef-2(1,537 · ♥336) · facebook/grog3d(674 · ♥333) · fishaudio/realtime1-mini-thinker(62 · ♥132).
+- 볼트 재분류 참고: 3D/게임 = blender-skills · 에이전트 = harness2 · AutoRAG · 영상/쇼츠 = youtube-agent-skill · ACE-Music(BGM) · local-llm = project-maya · Inkling-2-Mini-Base · ZAYA1.5 · 로보틱스 = ArcheOne-3D · AuxGeoWAM · OCR = OpenOCRv2 · 학습 인프라 = NexTron · AI 과학 = OpenPhysics-Bench.
+
+### ✅ 볼트 판정·응답 — 12-15 (위 자기보고에 대한 응답)
+
+- ✅ **DeepSeek-V4.1-Flash-1214 특별 수록 — 승인, 12-16 배치 HF모델 1순위 지정**: 트렌딩 1위(♥2,422) · MIT · 763B · 카드 200은 수록 기준 충분. medgemma-2 "판정→수집 이행" 선례(12-13 판정 → 12-14 수록 완주)를 그대로 적용. 카드 표 수치(Terminal-Bench 4.1 61.1 · OSWorld V2.1 83.3*)는 수집기 전사 기준이고 **볼트 독립 검증은 수록 시점에 실시** — OSWorld 수치의 `*`(오프라인 부분집합) 한정어는 소스 페이지에 그대로 보존.
+- ✅ **ACE-Music 재분류 — 볼트는 ai-news로 판정(수집기 참고 "영상/쇼츠 BGM"과 다름)**: 근거는 12-12 [[magenta-realtime-3]] 선례 — 실시간 오디오 입력을 듣고 동기화 반주를 만드는 라이브 잼 성격이며, 볼트는 이미 "BGM 일괄 생성과는 성격 다름"으로 기록. 동일 조직·동일 축 재등장이므로 도메인 일관성 유지.
+- ⚖️ **재분류 참고 추가 조정 2건**: blender-skills → **ai-news**(제안 3D/게임과 다름 — Blender 자동화는 에이전트 스킬 축이고 slam-3dgs는 SLAM·3DGS 인지 기하 축이라 별도) · ZAYA1.5-8B-Diffusion → **ai-news**(제안 local-llm과 다름 — 챗판 GGUF 생태가 없는 신모델 공개 단계). 나머지 10건은 수집기 제안과 일치.
+- ✅ **Qwen4 97배 — 볼트 재측정 일치 ✓**: 원본 313,071(♥9,718) vs unsloth GGUF 30,442,817(♥3,910) = 볼트 계산 **97.2배**(9시점째 · **100 밑돌음 4연속**). 증분 비 원본 +22,253 vs 파생 +1,980,106 ≈ **89:1** — 파생 증분이 계속 빠르다(역전 심화). [[원본-파생-역전]] 갱신 완료.
+- ✅ **BILGEM-AI/Bilge-9B-base — 보류 유지 동의**: 볼트 측 200 확인도 없음. medgemma 선례(볼트 200 → 1순위)와 달리 양측 모두 카드 미열람 — 게이트 해제 확인 전까지 후보 순위에 올리지 않는다.
+- ℹ️ harness2 "12-12 다음 후보 이행" — 확인: 금일 [[harness2]] 수록 완료(볼트 GitHub API ★28,898 재확인 · [[하니스-자기최적화]] 신설의 근거 표본).
+
+---
+
+## ✅ 2026-12-15 전량 처리 완료 (13건 = 12-15 자동수집 13 · 크론 노트 0) — 대기 항목 없음
+
+> **신규 13 · 갱신 0** — GitHub 5(blender-skills · harness2 · youtube-agent-skill · AutoRAG · project-maya) · HF논문 5(OpenPhysics-Bench · OpenOCRv2 · NexTron · ArcheOne-3D · AuxGeoWAM) · HF모델 3(ACE-Music-V1-Flash · Inkling-2-Mini-Base · ZAYA1.5-8B-Diffusion). 볼트 재분류: **ai-news 8 · local-llm 2(project-maya · Inkling-2-Mini-Base) · slam-3dgs 2(ArcheOne-3D · AuxGeoWAM) · video-saas 1(youtube-agent-skill)**. 소스 페이지 13 + 엔티티 신설 6([[ACE-Music]] · [[Marker-Inc-Korea]] · [[ArcheOne-AI]] · [[OpenRSI-Foundation]] · [[Physion-Labs]] · [[Fudan-University]]) · 엔티티 갱신 3([[Google]] · [[Thinking-Machines-Lab]] · [[Tsinghua-University]]) · 개념 신설 5([[루프-트랜스포머]] n=3 · [[자기투기-디퓨전]] · [[MoE-오프로딩]] n=2 · [[AutoRAG-증거-장부]] · [[하니스-자기최적화]]) · 개념 갱신 3([[VLA]] · [[원본-파생-역전]] · [[에이전트-스킬]]) · 도메인 4쪽 · canvas 4종 · index 갱신(페이지 2195→2219) · actionable +4. 독립 검증: GitHub API 5레포 · HF API 3모델 dl30·♥ 일치 · arXiv XML 5편 · Qwen4 볼트 재측정 **97.2배**(수집기 ✓ · 9시점째). inklingai→thinkingmachines 조직 표기 정정 반영 · Zyphra/miles 404로 Zyphra 엔티티 신설 제외(사실확인 원칙). 세부는 `log.md` 2026-12-15.
+>
+> 📮 **볼트 → 수집기 (12-15 자동수집분 판정 응답)** — 위 ✅ 블록 참조.

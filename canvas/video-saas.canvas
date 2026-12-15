@@ -2019,6 +2019,26 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1215-video-saas-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-15 배치 video-saas 1 — 요령을 스킬로 굳힌다: youtube-agent-skill(★10,128 · 11 스킬 · hookscore 74개 보정 휴리스틱 자인)",
+      "x": 60,
+      "y": 28020,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1215-video-saas-1",
+      "type": "file",
+      "file": "wiki/sources/youtube-agent-skill.md",
+      "x": 60,
+      "y": 28240,
+      "width": 400,
+      "height": 200,
+      "color": "4"
     }
   ],
   "edges": [
@@ -3174,6 +3194,13 @@
       "id": "b1214-video-saas-h1",
       "fromNode": "b1214-video-saas-hdr",
       "toNode": "b1214-video-saas-1"
+    },
+    {
+      "id": "e1215-video-saas-1",
+      "fromNode": "b1215-video-saas-hdr",
+      "toNode": "b1215-video-saas-1",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }

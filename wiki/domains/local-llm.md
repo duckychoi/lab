@@ -4,8 +4,8 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-13
-sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md, Qwen4-35B-A3B.md, MiniCPM5-15B-A2.5B.md, agent-beacon.md, Strata.md, PaddleOCR-VL-1.8.md, granite-docling-v2-2b.md, basalt.md, MSA2.md, mirage.md, granite-docling-v2-500m.md, VisionPsy2-850M-GGUF.md, locally-uncensored.md]
+updated: 2026-12-15
+sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md, Qwen4-35B-A3B.md, MiniCPM5-15B-A2.5B.md, agent-beacon.md, Strata.md, PaddleOCR-VL-1.8.md, granite-docling-v2-2b.md, basalt.md, MSA2.md, mirage.md, granite-docling-v2-500m.md, VisionPsy2-850M-GGUF.md, locally-uncensored.md, project-maya.md, Inkling-2-Mini-Base.md]
 ---
 
 # Local/Edge LLM + 에이전트 메모리 누적 인사이트
@@ -1020,3 +1020,8 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 ## 2026-12-14 배치 (12-14 자동수집 13 중 local-llm 2 — medgemma-2 2종 1페이지 병합 수록)
 🎯 **축**: **게이트 해제 → 수록의 이행 사이클 2번째 완주** — 12-12까지 401 보류 → 12-13 볼트 HTTP 200 확인 → "다음 배치 1순위" → 금일 수록([[Decepticon]]에 이은 2번째 · 볼트 판정 좌표가 수집기 선발에 반영된 첫 사례).
 - 🆕 **[[medgemma-2]]** ([[Google]] · E4B-it dl30 13,744 · ♥840 / 26B-A4B-it dl30 12,527 · ♥925 볼트 실측(수집 924 +1 드리프트) · Health AI Developer Foundations(비표준) · **gated auto** · 생성 2026-12-01 — 13일차) — 의료 특화 Gemma 4 계열 **소형(E4B ~8B any-to-any) + MoE 대형(26B/활성 4B 추정 image-text-to-text) 쌍 동시 공개**. 🏆 [[cellgemma-e4b]](12-07)에 이은 Google 의료 특화 3·4번째 — 도메인 특화를 **크기 래더**(온디바이스 소형→MoE 대형)로 출시하는 패턴. 같은 배치 [[LingSante-3.1-flash]](560B 의료 MoE)와 산업 전체 의료 특화 동시 도착 — 규모 대조(8B vs 560B). 🔴 **볼트 비로그인 카드 raw 오늘도 401 — 벤치·용도 제한·면책 전부 미판독**(12-13 볼트 200은 인증 세션 관측 추정) · 401인 채 수집된 이유가 "볼트 200 확인" 좌표라는 점이 관측 포인트. 스모크는 라이선스 약관 확인 선행(actionable 등록).
+
+## 2026-12-15 배치 (12-15 자동수집 13 중 local-llm 2 — 형제 Inkling-2-Small 선례 준용 재분류)
+🎯 **축**: **RAM에 두고 다시 방문한다** — [[project-maya]]는 MoE **추론** 오프로딩(전문가를 RAM에), [[NexTron]](ai-news 재분류)은 **학습** 쪽 오프로딩으로 같은 배치 양방향 도착 — [[MoE-오프로딩]] 신설. [[Inkling-2-Mini-Base]]는 가중치 **공유 루프**(12층×3) — [[ACE-Music]]·[[ZAYA1.5-8B-Diffusion]]와 함께 [[루프-트랜스포머]] 신설 3소스 충족.
+- 🆕 **[[project-maya]]** (★4,026 볼트 GitHub API 재확인 · MayaResearch) — RAM 상주 MoE 추론: **9개 전용 엔진**(모델별 커널), GLM-5.3 Maya-XS 170GB를 RAM 오프로딩으로 **149 tok/s**. 🏆 [[ktransformers]]·[[airllm]] 축의 2026-12 후속 — 오프로딩 추론이 "동작"에서 "전용 엔진 9개" 규모로. 🔴 벤치 수치는 자사 — 독립 재현 없음. actionable: 볼트 기기 스모크 등록(높음).
+- 🆕 **[[Inkling-2-Mini-Base]]** (thinkingmachines · Apache-2.0 · dl30 4,565 · ♥379 · API created **2026-12-09** — 볼트 HF API 실측 · 카드 전문 열람) — 24층 MoE(128/8)에 **중간 12층 가중치 3회 루프 공유** — 26.4B 총 · 5.4B 활성(1패스 3.4B) · 512K · ~20GB NVFP4/MXFP4(DGX Spark 1대). 🏆 **공식 베이스가 파생보다 2~3주 늦게 도착**(파생 GGUF 11-22 · Uncensored 11-24) — [[원본-파생-역전]] 시간축 반대 표본 · [[베이스모델-선공개]] 정석("파생이 베이스를 요구하면 제작사가 낸다" 공식화). 카드가 정직: **벤치 미공개 · 안전 사후학습 없음 · 챗봇 용도 금지 명시**([[자기제한-명시]]) — 용도는 페르소나 파인튜닝·해석가능성·도메인 전문화 원재료. 🔴 볼트 초기 표기 정정: 레포는 thinkingmachines(inklingai 아님 — HF API 확인).

@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-13
+updated: 2026-12-15
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md, awesome-design-md.md, Editkin.md, instagram-agent-skill.md, DnA.md, figma-mcp-server-guide.md, CodeV.md, Zoooo-WM.md, PokéWorld.md]
 ---
 
@@ -767,3 +767,7 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 ## 2026-12-14 배치 (12-14 자동수집 13 중 video-saas 1)
 🎯 **축**: **본체가 뒤늦게 도착한 파생 생태계의 기반** — 볼트가 벤치 대조·파생 가속·월드모델로 계속 인용해 온 Wan 계열의 본체가 처음 수록. [[Wan-Video]] 조직 신설([[Alibaba]] 갱신).
 - 🆕 **[[Wan2.2]]** ([[Wan-Video]] · ★19,840 볼트 GitHub API 실측 — 수집기 일치 · 당일 +118 · Apache-2.0 · 생성 2025-07-28 · Python) — 타임스텝별 전문가 MoE 확산(T2V/I2V A14B) · 16×16×4 압축 VAE TI2V-5B(T2V+I2V 겸용) · 음성 구동 S2V-14B · 캐릭터 Animate-14B · ComfyUI·Diffusers 통합 · Wan2.1 대비 학습 데이터 이미지 +65.6%·영상 +83.2%(README 주장). 🔴 **push 2026-09-21로 84일 무갱신 — 당일 +118** = 볼트 무활동 급상승 **최장 기록**([[계수기-배수]] · 기존 icm-architect 44일의 근 2배). 🏆 **커밋 열람으로 원인 입증(포크 B)**: 최근 9개월간 push는 **전부 README 커뮤니티 링크 추가**(TalkVerse · Prompt Relay) — 개발이 아니라 **확산** 급상승. Wan-Video 조직 레포 6개 전수 확인 — **Wan2.5 본체 부재**(후속 이동 가설은 미확인 유지). 📌 트렌딩이 측정하는 것은 저장소 활동이 아니라 **파생 생태계 사용**([[lightx2v]] 등) — 볼트 월드모델·가속 소스들의 공통 기반이 본체보다 먼저 수록된 [[선발창-누락]] 역순 사례.
+
+## 2026-12-15 배치 (12-15 자동수집 13 중 video-saas 1)
+🎯 **축**: **"요령을 스킬로 굳힌다"** — YouTube 성장 노하우를 11개 스킬 묶음으로 패키징. 12-13 [[Concat]]·[[EditAnimate]]("편집 단계의 에이전트화")의 다음 단계: 편집이 아니라 **기획·성장 단계의 에이전트화** — [[에이전트-스킬]] 축의 video-saas 확장.
+- 🆕 **[[youtube-agent-skill]]** (★10,128 볼트 GitHub API 재확인 — 수집기 10,129 · 드리프트 1) — 11개 스킬(스크립트·썸네일·SEO·분석). 🏆 hookscore **74개 문구를 보정한 휴리스틱** 자인 — "74개 조정"은 효과 측정이 아니다(조정 횟수 ≠ 성과 수치). 🔴 **효과 수치 0 관측(11-16 이후) 지속** — 도메인 내 스킬형 도구가 계속 무측정. 쇼츠 BGM·기획 워크플로 볼트 연결점: [[ACE-Music-V1-Flash]](같은 배치)와 BGM 축 대조, actionable 등록(중간).

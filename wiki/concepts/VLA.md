@@ -4,8 +4,8 @@ type: concept
 domain: slam-3dgs
 tags: [concept, vla, robotics, humanoid, slam, embodied-ai, manipulation, 로봇제어]
 created: 2026-10-17
-updated: 2026-11-11
-sources: [RoboScript.md, DexForesight.md, MJev-Spatial.md, 리서치.md, 리서치-2026년-휴머노이드-로봇-SLAMVLA로컬LLM-제어-최신-동향.md, 리서치-휴머노이드-로봇의-SLAMVLA로컬LLM-기반-제어-기술-2026년-실사용-단계-진입.md]
+updated: 2026-12-15
+sources: [RoboScript.md, DexForesight.md, MJev-Spatial.md, 리서치.md, 리서치-2026년-휴머노이드-로봇-SLAMVLA로컬LLM-제어-최신-동향.md, 리서치-휴머노이드-로봇의-SLAMVLA로컬LLM-기반-제어-기술-2026년-실사용-단계-진입.md, ArcheOne-3D.md, AuxGeoWAM.md]
 reliability: low
 ---
 
@@ -75,3 +75,8 @@ reliability: low
 - 🆕 **[[CollaParte]]**(maum-ai · 업보트 34 · arXiv 2612.17541 · 코드 worv-ai/collaparte) — 양팔 데모에서 **오른팔을 독립 파트너**로 두고 타이밍(정지·감속·가속)만 바꾸는 벤치마크. π0.5가 핸드오버 중 긴 정지에서 **성공률 46%→10% 급락** — 원인을 액션 청킹의 **"출발 동작 누출"**로 규명. 해결책 Fermata 3종(대기 자세 치환·손실 마스킹·대기 감지기)으로 10%→27~34% · 실로봇 8초 정지 22%→50%. 📌 **"정지"가 분포 밖 행동**이라는 발견 — 청킹 학습이 "움직임의 연속"만 봤음을 노출. 파트너 비협조성(비제어 외부인) 견디성 = 인간-로봇 협동의 실측 좌표([[RoboSPA]]와 같은 "어디서 깨지는가" 축).
 - 🆕 **[[Echo-RoboWorld]]**(HKU · 업보트 28 · arXiv 2612.18985) — 행동 조건부 비디오 월드모델을 헤드캠 시점에 맞춰 양팔 엔드이펙터 목표를 투영해 **로봇 학습 데이터를 생성**하는 플랫폼(성공 라벨 없음 명시). ERWBench Overall 75.32 vs DreamDojo 58.79 · RoboTwin에서 시뮬 헤드뷰 **20% 대체 시 clean Elo +52, 그 이상은 하락**. 📌 **혼합 비율 비단조** — 실데이터를 시뮬 데이터로 대체할 때 최적점이 존재. [[Diffusion-월드모델]]·[[world-models-2026-11]]의 "월드모델=데이터 생산 공장" 축 연장.
 - 📌 배치 축: 인터페이스 축소(Lento) → 분포 밖 견디성(CollaParte) → 데이터 생산(Echo-RoboWorld) — 같은 배치가 **학습 인터페이스·평가·데이터** 3축을 동시에 다룸. 🔴 4건(OpenSauce 포함) 전부 arXiv 본문·표 미판독 — 수치는 초록 인용([[한정어-탈락]] 무수치형: Lento "근접" · LingSante "strong performance" 별도).
+
+## 🔄 2026-12-15 — 기하 보조 축 2건: 인식(ArcheOne-3D)과 감독(AuxGeoWAM)이 양쪽에서 도착
+- 🆕 **[[ArcheOne-3D]]**(ArcheOne-AI · 업보트 38 · arXiv 2612.19038 · 코드 공개) — 이미지+지시 → **3D 바운딩박스 직출력** 3D 네이티브 MLLM(깊이맵 선택). 데이터셋 858K장/4.69M 박스/8.50M 지시쌍. 이 그라운딩을 하위 계층으로 쓴 VLA가 **RoboTwin2.0 +4.2%** — 인식의 3D 좌표화가 조작 성공률로 이어지는 체인. 📌 [[OpenSpatial]] 계열과 같은 방향, [[3DGS]]의 "생성-굽기"와 반대편(인식의 좌표화).
+- 🆕 **[[AuxGeoWAM]]**(Tsinghua · 업보트 30 · arXiv 2612.21728 · **코드 미공개**) — WAM에 **XYZ 포인트맵 디노이징 보조 DiT 브랜치**를 학습 감독으로만 붙이고 추론 시 제거. 핵심 장치는 **비대칭 어텐션으로 정책이 기하 토큰을 읽지 못하게** 막는 것 — 보조 신호가 배포 인터페이스를 오염하지 않음. LIBERO 99.25% · RoboTwin 2.0 93.17% · LIBERO-Plus **+6.35%p(무적응)** · 실로봇 75.0%(베이스라인 +22.5%p). 📌 11-10 [[DexForesight]]("3D 월드모델은 학습 때만, 배포는 RGB 정책만")의 **정확한 동형 구조** — 학습 장치는 제품에 남지 않는다. 같은 배치 2건이 **인식 입력 쪽(ArcheOne)**과 **감독 신호 쪽(AuxGeoWAM)**에서 독립적으로 "3D 기하를 VLA에 끌어온다" — 12-14 배치의 이어짐.
+- 🔴 AuxGeoWAM 수치는 전부 초록 인용(코드 미공개 — 재현 불가 상태), ArcheOne-3D는 코드 공개·벤치 표 미판독.

@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, organization, bigtech, ai-agent, gemini, google-cloud]
 created: 2026-07-02
-updated: 2026-12-12
-sources: [agents-cli.md, gemini-cli.md, cellgemma-e4b.md, magenta-realtime-3.md]
+updated: 2026-12-15
+sources: [agents-cli.md, gemini-cli.md, cellgemma-e4b.md, magenta-realtime-3.md, harness2.md]
 reliability: high
 ---
 
@@ -76,3 +76,6 @@ reliability: high
 - 🆕 **[[medgemma-2]]** (E4B-it dl30 13,744 · ♥840 / 26B-A4B-it dl30 12,527 · ♥924 — 볼트 HF API 실측, 수집기와 전부 정확 일치) — 의료 특화 Gemma 4 계열 **소형(E4B ~8B) + MoE 대형(26B/활성 4B 추정) 쌍 동시 공개**. 라이선스 Health AI Developer Foundations(비표준) · 게이트=auto.
 - 📌 [[cellgemma-e4b]](12-07 · 단일세포 RNA)에 이은 **의료 도메인 특화 Gemma 3번째·4번째** — Google이 도메인 특화를 "1개 특화 모델"이 아니라 **크기 래더(소형 온디바이스→대형 MoE)**로 출시하는 패턴 관측. 같은 배치 [[LingSante-3.1-flash]](inclusionAI · 560B 의료 MoE)와 산업 전체의 "의료 특화 오픈웨이트" 동시 도착.
 - 게이트 경위: 12-12까지 카드 401 보류 → 12-13 볼트 HTTP 200 확인 → "다음 배치 1순위" 지정 → 12-14 수록(판정→수집 이행 2번째 완주).
+
+## 🔄 2026-12-15 — [[harness2]]: Google Research의 하니스 자기최적화 (★28,898)
+- 🆕 **[[harness2]]** (Google Research · ★28,898 볼트 GitHub API 재확인 · Apache-2.0) — 에이전트 하니스(프롬프트·툴·제어 코드)를 편집 가능 컴포넌트 8개로 공개하고, **정답 피드백 없이 변형 간 대비 측정**만으로 최적화하는 Propose–Probe–Compose. WorkBuddy +11.5 · JobBench +4.5 · LAB +11.8%p(자사 벤치). 무인증 로컬 데모(`harness2-demo --k 2`) 제공 — 볼트에서 **즉시 실행 가능**. "Public benchmark rubrics may be accessible online" 자인([[자기제한-명시]]). 📌 [[하니스-자기최적화]] 신설의 근거 표본 — [[paper-orchestra]](11-16 · 연구 에이전트)에 이은 Google Research의 에이전트 인프라 연구 2연속. 볼트 보유 Google 레포 중 ★ 기준 TimesFM(30,397) 다음 2위. 🔴 벤치 수치는 자사 벤치 — 제3자 재현 없음.

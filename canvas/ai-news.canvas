@@ -10338,6 +10338,186 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-15 배치 ai-news 8 — 큰 것을 다시 만들지 않고 다시 방문한다: harness2(★28,898 Google Research 하니스 자기최적화) · NexTron(MoE 학습 RAM 상주 MFU 54.9%) · ACE-Music(루프 10분 48kHz) · ZAYA1.5(자기투기 2.1배) + 검증 2종(AutoRAG EvidenceLedger · OpenPhysics-Bench 절차 앞 검증)",
+      "x": 60,
+      "y": 76660,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/harness2.md",
+      "x": 60,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/blender-skills.md",
+      "x": 500,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/AutoRAG.md",
+      "x": 940,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/OpenPhysics-Bench.md",
+      "x": 1380,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/OpenOCRv2.md",
+      "x": 1820,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/NexTron.md",
+      "x": 2260,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-7",
+      "type": "file",
+      "file": "wiki/sources/ACE-Music-V1-Flash.md",
+      "x": 2700,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-8",
+      "type": "file",
+      "file": "wiki/sources/ZAYA1.5-8B-Diffusion.md",
+      "x": 3140,
+      "y": 76880,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-ai-news-e1",
+      "type": "file",
+      "file": "wiki/entities/ACE-Music.md",
+      "x": 60,
+      "y": 77100,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-e2",
+      "type": "file",
+      "file": "wiki/entities/Marker-Inc-Korea.md",
+      "x": 500,
+      "y": 77100,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-e3",
+      "type": "file",
+      "file": "wiki/entities/OpenRSI-Foundation.md",
+      "x": 940,
+      "y": 77100,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-e4",
+      "type": "file",
+      "file": "wiki/entities/Physion-Labs.md",
+      "x": 1380,
+      "y": 77100,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-e5",
+      "type": "file",
+      "file": "wiki/entities/Fudan-University.md",
+      "x": 1820,
+      "y": 77100,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1215-ai-news-c1",
+      "type": "file",
+      "file": "wiki/concepts/루프-트랜스포머.md",
+      "x": 60,
+      "y": 77320,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1215-ai-news-c2",
+      "type": "file",
+      "file": "wiki/concepts/자기투기-디퓨전.md",
+      "x": 500,
+      "y": 77320,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1215-ai-news-c3",
+      "type": "file",
+      "file": "wiki/concepts/AutoRAG-증거-장부.md",
+      "x": 940,
+      "y": 77320,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1215-ai-news-c4",
+      "type": "file",
+      "file": "wiki/concepts/하니스-자기최적화.md",
+      "x": 1380,
+      "y": 77320,
+      "width": 400,
+      "height": 200,
+      "color": "6"
     }
   ],
   "edges": [
@@ -18653,6 +18833,125 @@
       "id": "b1214-ai-news-h6",
       "fromNode": "b1214-ai-news-hdr",
       "toNode": "b1214-ai-news-6"
+    },
+    {
+      "id": "e1215-ai-news-1",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-2",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-3",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-4",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-5",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-6",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-6",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-7",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-7",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-8",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-8",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-e1",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-e2",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-e2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-e3",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-e3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-e4",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-e4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-e5",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-e5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-c1",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-c1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-c2",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-c2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-c3",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-c3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-ai-news-c4",
+      "fromNode": "b1215-ai-news-hdr",
+      "toNode": "b1215-ai-news-c4",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }

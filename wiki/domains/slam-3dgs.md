@@ -4,8 +4,8 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-12-13
-sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md, Active-Perception.md, AirViewCars.md]
+updated: 2026-12-15
+sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md, Active-Perception.md, AirViewCars.md, ArcheOne-3D.md, AuxGeoWAM.md]
 ---
 
 # 로봇 SLAM / 3DGS / 카메라 누적 인사이트
@@ -686,3 +686,8 @@ _소스 ingest 시 자동 누적_
 - 🆕 **[[CollaParte]]** (arXiv 2612.17541 · 업보트 34 · [[maum-ai]] + worv-ai/collaparte · 게재 12-10 일치) — 양팔 데모에서 **오른팔을 독립 파트너**로 두고 타이밍(정지 1/2/8/16초 · 속도 0.5/1.5배)만 바꾸는 벤치마크. π0.5가 핸드오버 중 긴 정지에서 **성공률 46%→10%** — 원인을 액션 청킹의 **"출발 동작 누출"**로 규명. Fermata 3종(hold/mask/gate)이 10%→27~34% · 실로봇 8초 정지 22%→50%. 🏆 README 판독(포크 C) — 소속 5곳(maum.ai·서울과기대·KAIST·ETH·SNU) · Apache-2.0 · HF 데이터·체크포인트 공개 · 수집기 카드와 모순 0. 🔴 **"회복이 아니라 완화"**(개선 후에도 붕괴 전 46%의 7할). 📌 **"정지"가 분포 밖 행동** — 청킹 학습이 움직임의 연속만 봤음을 노출. 파트너 비협조성 견디성 = 인간-로봇 협동 실측 좌표([[RoboSPA]]의 "어디서 깨지는가" 축).
 - 🆕 **[[Echo-RoboWorld]]** (arXiv 2612.18985 · 업보트 28 · [[University-of-Hong-Kong]] · 코드 WayneJin0918/Echo-RoboWorld · 게재 12-11 일치) — 행동 조건부 비디오 월드모델을 **헤드캠 시점**에 맞춰 양팔 엔드이펙터 목표를 투영해 로봇 학습 데이터를 생성하는 플랫폼. ERWBench Overall 75.32 vs DreamDojo 58.79 · 학습 윈도 10k→982k 확대 시 held-out 행동 손실 0.02561→0.00781 · RoboTwin에서 시뮬 헤드뷰 **20% 대체 시 clean Elo +52, 그 이상은 하락** — **혼합 비율 비단조**(더 센다고 좋아지지 않는다). 🏆 README 판독: "성공 라벨 명시적 미부여" 원문 확인([[자기제한-명시]] 긍정 — 데이터 플랫폼이 평가를 오버랩하지 않은 경계 선언) · randomized는 60%까지 +223Elo — **clean(20% 최적)/randomized(60%까지) 갈림** 교차 기록 · PSNR +1.36dB·SSIM +0.1088(FL2VA 대비). 🔴 **추론 코드만 공개(학습 코드 추후) · 가중치 Restricted**. [[Diffusion-월드모델]]·[[world-models-2026-11]]의 "월드모델=데이터 생산 공장" 축 연장.
 - 🆕 **[[OpenSauce]]** (arXiv 2612.17072**v2** · 업보트 45(수집 44 +1) · 게재 12-10 일치) — 코딩 에이전트가 로봇 개발 경험을 **플랫폼 무관 "스킬"로 증류**, 플랫폼별 조작법은 환경 MCP로 분리. 재학습·신규 데이터 없이 이식 시 적응 시간 −33.5~46.5% · 토큰 −29.8~47.7% · 성공률 sim→sim 41.1→93.3% · sim→real 30.0→89.4% · real→real 30.0→94.4% · VLA/월드액션 대비 교차 플랫폼 100% vs 61.3% · 적응 비용 0.88 vs 192. 🏆 [[에이전트-스킬]] 개념의 **로봇 확장** — 스킬(불변)/환경(가변) MCP 분리 = [[AI-에이전트-프레임워크]] 하니스 분리 원칙과 동형. 🔴 레포 미기재로 코드 미확인 · 수치는 전부 초록 인용(본문·표 미판독 — 수집기·볼트 공통).
+
+## 2026-12-15 배치 (12-15 자동수집 13 중 slam-3dgs 2 — 로보틱스 2일 연속 유입)
+🎯 **축**: **3D 기하를 VLA에 끌어온다 — 인식 입력 쪽과 감독 신호 쪽에서 독립 동시 도착** — [[ArcheOne-3D]]는 인식의 3D 좌표화(그라운딩 하위 계층), [[AuxGeoWAM]]는 학습 감독(추론 시 제거). 12-14 배치(인터페이스·견디성·데이터·스킬 4축)의 이어짐. 학습 장치는 제품에 남지 않는다 — 11-10 [[DexForesight]]의 동형 구조 재확인([[VLA]] 갱신).
+- 🆕 **[[ArcheOne-3D]]** (arXiv 2612.19038 · 업보트 38 · ArcheOne-AI · 코드 공개) — 이미지+지시 → **3D 바운딩박스 직출력** 3D 네이티브 MLLM(깊이맵 선택 경로). 데이터셋 **858K 장면 · 4.69M 박스 · 8.50M 지시쌍**. 이 그라운딩을 하위 계층으로 쓴 VLA가 RoboTwin2.0 **+4.2%** — 인식 좌표화가 조작 성공률로 이어지는 체인. [[OpenSpatial]] 계열 방향, [[3DGS]] "생성-굽기"의 반대편(인식 좌표화). 🔴 벤치 표 미판독(초록 인용).
+- 🆕 **[[AuxGeoWAM]]** (arXiv 2612.21728 · 업보트 30 · Tsinghua · **코드·가중치 미공개**) — WAM에 **XYZ 포인트맵 디노이징 보조 DiT 브랜치**를 학습 감독으로만 부착 후 추론 제거. 핵심 장치: **비대칭 어텐션으로 정책이 기하 토큰을 읽지 못하게 차단** — 보조 신호가 배포 인터페이스를 오염하지 않음. LIBERO 99.25% · RoboTwin 2.0 93.17% · LIBERO-Plus **+6.35%p(무적응)** · 실로봇 75.0%(베이스라인 +22.5%p) — 전부 초록 인용. 🏆 12-08 [[Vidu-S3]](기업이 코드 보유)와 정반대 공개 경로 — [[Tsinghua-University]] 갱신. 🔴 재현 불가 상태 — [[한정어-탈락]] 무수치형 아닌 "수치 있음·검증 불가"형.

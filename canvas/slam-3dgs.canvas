@@ -1699,6 +1699,46 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1215-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-15 배치 slam-3dgs 2 — 3D 기하를 VLA에 끌어온다: ArcheOne-3D(인식 좌표화 · 858K/4.69M/8.50M · RoboTwin2.0 +4.2%) · AuxGeoWAM(감독 전용 · 추론 제거 · LIBERO 99.25%) — 학습 장치는 제품에 남지 않는다",
+      "x": 60,
+      "y": 24525,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1215-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/ArcheOne-3D.md",
+      "x": 60,
+      "y": 24745,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-slam-3dgs-2",
+      "type": "file",
+      "file": "wiki/sources/AuxGeoWAM.md",
+      "x": 500,
+      "y": 24745,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-slam-3dgs-e1",
+      "type": "file",
+      "file": "wiki/entities/ArcheOne-AI.md",
+      "x": 60,
+      "y": 24965,
+      "width": 400,
+      "height": 200,
+      "color": "5"
     }
   ],
   "edges": [
@@ -2731,6 +2771,27 @@
       "id": "b1214-slam-3dgs-h4",
       "fromNode": "b1214-slam-3dgs-hdr",
       "toNode": "b1214-slam-3dgs-4"
+    },
+    {
+      "id": "e1215-slam-3dgs-1",
+      "fromNode": "b1215-slam-3dgs-hdr",
+      "toNode": "b1215-slam-3dgs-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-slam-3dgs-2",
+      "fromNode": "b1215-slam-3dgs-hdr",
+      "toNode": "b1215-slam-3dgs-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-slam-3dgs-e1",
+      "fromNode": "b1215-slam-3dgs-hdr",
+      "toNode": "b1215-slam-3dgs-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }

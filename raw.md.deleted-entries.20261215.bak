@@ -1,0 +1,79 @@
+# 2026-12-15 인제스트로 삭제된 13건 원문 (세션 트랜스크립트 복구 · 원본 raw.md 행 1694-1771)
+
+## [2026-12-15] 자동수집 | arjun988/blender-skills
+- URL: https://github.com/arjun988/blender-skills
+- 도메인: ai-news
+- 스타수: ★7,932 (오늘 +328 · TypeScript · MIT · 2026-07-05 생성)
+- 한줄요약: Cursor·Claude Code·Kiro·Codex용 Blender 스킬 95종 — blender-director가 요청을 분석해 하드서피스→UV→머티리얼→최적화→엔진 익스포트(Unity/Unreal/Godot) 순으로 스킬을 자동 연결하고, BlenderMCP 애드온을 통해 Blender 안에서 직접 실행. 참조 이미지 매칭(카메라 매칭→형상→재질→조명→스크린샷 비교 루프), 리토폴로지·LOD·콜리전 프록시 등 파이프라인 스킬 포함. 실용성: 게임 에셋 블록아웃 자동화 실험용으로 바로 설치 가능, 결과 품질은 스킬 프롬프트·MCP 조작 정확도에 좌우.
+
+## [2026-12-15] 자동수집 | google-research/harness2
+- URL: https://github.com/google-research/harness2
+- 도메인: ai-news
+- 스타수: ★28,898 (오늘 +310 · Python · Apache-2.0 · 2026-10-06 생성 · 레포 설명란 비어 있음)
+- 한줄요약: Harness² — 모델 가중치는 고정한 채 에이전트 하니스(시스템 프롬프트·가드레일·메모리·도구 안내·서브에이전트·스킬·스크립트·플러그인 8개 구성요소)를 재귀적으로 최적화하는 프레임워크. 과제 단위에서 Propose–Probe–Compose(편집 제안→같은 과제에 시험 실행→실행 간 차이로 합성, 정답 피드백 없이)와, 과제 간 교훈을 누적하는 개선 하니스 2단 구조. README 주장: 1스텝으로 GLM-5·Gemini 3.5 Flash가 WorkBuddy-Bench +11.5점, JobBench +4.5점, LAB 부분통과율 +11.8%p. OpenCode·Codex 실행기 지원(arXiv 2610.14224). 실용성: 하니스 자동 튜닝 연구·재현용, 벤치 실행은 Vertex AI 비용 발생.
+
+## [2026-12-15] 자동수집 | Jakeschincariol/youtube-agent-skill
+- URL: https://github.com/Jakeschincariol/youtube-agent-skill
+- 도메인: ai-news
+- 스타수: ★10,128 (오늘 +175 · Python · MIT · 2026-09-16 생성)
+- 한줄요약: YouTube 채널 운영용 Claude 스킬 11종 + 의존성 없는 Python 도구 6종 — 훅 공식 21개 기반 대본·훅 점수화, 제목+썸네일 쌍 린트, 자막(SRT)에서 무음·필러·재촬영 구간 편집결정목록(EDL), 시청 지속률 CSV에서 이탈 지점 분석, 롱폼에서 Shorts 후보 추출, 챕터 생성(YouTube 규칙 검증), 니치 내 채널 중앙값 대비 아웃라이어 탐색. 업로드는 하지 않음. hookscore는 숏폼 훅 74개로 보정한 휴리스틱이라고 README가 명시. 실용성: 쇼츠/유튜브 제작 파이프라인에 그대로 붙일 만함(특히 deadair·retention 도구).
+
+## [2026-12-15] 자동수집 | Marker-Inc-Korea/AutoRAG
+- URL: https://github.com/Marker-Inc-Korea/AutoRAG
+- 도메인: ai-news
+- 스타수: ★7,016 (오늘 +148 · TypeScript · Apache-2.0 · 2024-01-10 생성)
+- 한줄요약: AutoRAG 2.0 — 기존 RAG AutoML 도구(Python, legacy/로 이전·유지보수 모드)를 로컬 우선 "개인 사서" 에이전트형 RAG 하니스로 전면 재작성. 로컬 EmbeddingGemma 2(768차원)+SPLADE 하이브리드 검색·리랭커, 답변 후 근거 청크로 주장 재검증(EvidenceLedger), 중복 파일 탐지(final/v3/(1) 묶기), HWP/HWPX 미리보기, Slack·카카오톡·메일·코딩 에이전트 세션까지 검색. CLI·MCP 서버·TS SDK(@autorag/librarian), 모델 없이 쓰는 Lite 모드. 데스크톱 앱 Dazzi로도 배포. 실용성: 한국 문서(HWP) 포함 로컬 파일 RAG를 MCP로 에이전트에 붙이기 좋음.
+
+## [2026-12-15] 자동수집 | mw00/project-maya
+- URL: https://github.com/mw00/project-maya
+- 도메인: ai-news
+- 스타수: ★4,026 (오늘 +64 · C++ · MIT(Qwen4 엔진은 별도 Project Maya Attribution License) · 2026-10-06 생성)
+- 한줄요약: 초대형 MoE(GLM-5.3 744B · DeepSeek-V4.1-Flash 748B · Inkling 2 Small 594B · MiniMax-M3.1-Flash 428B 등 9종)를 개인 GPU(8GB VRAM부터, NVIDIA·AMD·Intel Arc)에서 돌리는 모델별 전용 추론 엔진 — 자주 쓰는 전문가는 GPU, 다음은 RAM, 나머지는 NVMe에 두고 대화 중 이동. 자체 양자화(GLM-5.3-Flash Maya 퀀트가 FP8 대비 제로샷 정확도 97.7–99.2% 유지, DeepSeek Maya-S 다음토큰 일치 92.6% — README 주장), 사용자 측정 디코드 최대 149 tok/s(RTX 5090×2+4090). OpenAI·Anthropic 호환 API, 동시 요청 최대 8. 실용성: 홈랩에서 수백B급 MoE 로컬 구동의 가장 구체적인 선택지, 단 RAM+VRAM 합계 요구량(수십~수백 GB) 확인 필수.
+
+## [2026-12-15] 자동수집 | OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
+- URL: https://huggingface.co/papers/2612.18501
+- 도메인: ai-news
+- 스타수: — (HF 업보트 72 · OpenRSI-Physics · 코드 github.com/OpenRSI-Foundation/openphysics-bench)
+- 한줄요약: 물리 7개 하위분야 연구과제 50개(미해결 문제 41개) 벤치마크 — 문헌 기준치를 두고 프로그램 검증기로 "기준을 넘었는지" 측정. 20개 모델-하니스 조합 × 1,200회 자율 연구(과제당 6시간). 에이전트가 미해결 41개 중 30개에서 기준치 초과, 독립 검증된 신규 결과 35건(양자 오류정정 코드표 7개 항목 최적거리 확정, 주기적 삼체 궤도 존재 증명, 맥스웰 추측보다 평형점이 많은 양전하 5개 배치). 새 구성·최적화보다 엄밀 증명·검증 계산에서 더 성공적.
+
+## [2026-12-15] 자동수집 | ArcheOne-3D: Grounding Any 3D Object in the Wild
+- URL: https://huggingface.co/papers/2612.19038
+- 도메인: ai-news
+- 스타수: — (HF 업보트 38 · ArcheOne-AI · 코드 github.com/ArcheOne-AI/ArcheOne-3D)
+- 한줄요약: 이미지+자연어 지시를 받아 해당 객체의 3D 바운딩박스를 직접 출력하는 3D 네이티브 MLLM(깊이 입력도 선택 사용). 이미지·깊이맵 858K장, 3D 박스 4.69M개, 지시-응답 8.50M쌍 데이터셋 구축. 4개 그라운딩 벤치에서 단안 3D 그라운딩 전문 모델·공간이해 모델 대비 우위(초록 주장), 이를 기반으로 한 VLA가 RoboTwin2.0 성공률 +4.2%.
+
+## [2026-12-15] 자동수집 | AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models
+- URL: https://huggingface.co/papers/2612.21728
+- 도메인: ai-news
+- 스타수: — (HF 업보트 30 · Tsinghua University · 코드 링크 없음)
+- 한줄요약: 월드 액션 모델(WAM)에 현재·미래 XYZ 포인트맵을 디노이징하는 보조 기하 DiT 브랜치를 붙여 학습만 감독하고 추론 시엔 제거(비대칭 어텐션으로 정책이 기하 토큰을 읽지 못하게 해 배포 시 추가 입력 불필요). LIBERO 99.25%, RoboTwin 2.0 93.17%, LIBERO-Plus에서 Fast-WAM-Joint 대비 +6.35%p(무적응), 실로봇 집기-놓기 4과제 75.0%(최강 베이스라인 대비 +22.5%p).
+
+## [2026-12-15] 자동수집 | OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems
+- URL: https://huggingface.co/papers/2612.19433
+- 도메인: ai-news
+- 스타수: — (HF 업보트 30 · Fudan University · 코드 github.com/YesianRohn/OpenOCRv2)
+- 한줄요약: 파이프라인당 50M 파라미터 미만 범용 OCR — 9M 저랭크 윤곽 검출기 + 37M AR 인식기(또는 22M CTC). 이종 주석기 3개의 예측을 인스턴스 단위로 합의시키는 데이터 엔진으로 12M+ 이미지→인식 크롭 60M+·검출 이미지 8M+ 생성(공개 데이터 합산 90M+/9M+). 전용 OCR 8종·VLM 7종과 35개 과제(텍스트 스포팅·다국어·전체 페이지·그라운딩·카운팅) 비교에서 AR 파이프라인이 29개 과제 상위 3위. 실용성: VLM 환각 없이 엣지 배포 가능한 OCR 후보.
+
+## [2026-12-15] 자동수집 | NexTron: Next-Generation Training Engine for Frontier Models
+- URL: https://huggingface.co/papers/2612.20313
+- 도메인: ai-news
+- 스타수: — (HF 업보트 29 · Physion Labs · 코드 링크 없음)
+- 한줄요약: 모델 상태를 호스트 RAM에 상주시키고 GPU HBM엔 작업 집합만 두는 RAM 중심 학습 엔진(GPU 벤더 무관). 4B–2.8T 모델 14종·H100 8–224장에서 BF16 MFU 최대 54.9%, MoE 사전학습 224 GPU에서 선형 대비 97.5% 처리량, 2.8T Kimi-K3.1-Pro를 100만 토큰 컨텍스트로 풀파라미터 학습. Megatron Bridge 대비 GPU당 1.13–6.6배, Megatron Core·DeepSpeed ZeRO-3 대비 3.35–21.4배, MI325X×8에서 MFU 45.6%(ROCm+Megatron 대비 최대 4.44배), GRPO 반복 처리량 veRL·Miles 대비 1.3–3.3배(초록 주장, 코드 미공개).
+
+## [2026-12-15] 자동수집 | ACE-Music/ACE-Music-V1-Flash
+- URL: https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+- 도메인: ai-news
+- 다운로드수: 5,367 (30일 · ♥764 · text-to-audio · 커뮤니티 라이선스 · 2026-12-11 생성 · base Qwen3.5-2B-Base)
+- 한줄요약: Qwen3.5 2B를 루프 트랜스포머로 개조한 로컬 추론용 노래 생성 모델 — 설명+선택 가사로 최대 10분 48kHz 스테레오 곡(30개 언어 보컬 또는 연주곡), 재생보다 빠르게 스트리밍(RTX 5090 첫 오디오 4.4초, 3분40초 곡 55초 완성), 8GB GPU·Apple silicon·AMD·CPU 지원, ABC 악보로 멜로디·코드 선작성·편집, 커버 생성. WildSongBench 종합지수 83.28(오픈웨이트 최고, Mureka 9 83.94에 이어 2위), SongBench 6.582(YuE2 6.494), Q3O 4.791(카드 주장). 실용성: 쇼츠 BGM·가사곡을 로컬에서 바로 뽑을 수 있는 수준.
+
+## [2026-12-15] 자동수집 | thinkingmachines/Inkling-2-Mini-Base
+- URL: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+- 도메인: ai-news
+- 다운로드수: 4,565 (30일 · ♥379 · image-text-to-text · Apache-2.0 · 2026-12-09 생성)
+- 한줄요약: Inkling 2 Mini의 사후학습 전 멀티모달 베이스 체크포인트(텍스트+이미지 입력) — 24층 MoE(128 전문가 중 8개 라우팅), 가운데 12층을 가중치 공유로 3회 반복하는 루프 구조로 26.4B 총·5.4B 활성(1패스 3.4B), 컨텍스트 512K, NVFP4/MXFP8 혼합 약 20GB(DGX Spark 1대 또는 32GB+ VRAM). 벤치마크 미공개·안전 사후학습 없음 — 페르소나 파인튜닝·해석가능성 연구용으로 명시. 실용성: 연구/파인튜닝 출발점, 챗봇 용도는 Inkling-2-Mini 사용 권장.
+
+## [2026-12-15] 자동수집 | Zyphra/ZAYA1.5-8B-Diffusion
+- URL: https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion
+- 도메인: ai-news
+- 다운로드수: 1,973 (30일 · ♥209 · text-generation · Apache-2.0 · 2026-12-09 생성)
+- 한줄요약: 자기 투기적 디퓨전 LM(8.8B 총·1.3B 활성, 드래프트 헤드 0.67B 별도) — 한 번의 forward에서 7토큰을 마스크 디퓨전으로 초안 작성하고 동시에 자기회귀 검증, AR과 동일 분포를 유지하며 디코딩 최대 2.1배(패스당 평균 3.2토큰 확정). B200 1장 단일 요청 약 1,200 tok/s, 128 동시 25,000+ tok/s. SWE-bench Verified 61.1%, 16개 코딩·에이전트·추론 평가 평균 49.5%(Nemotron 3.5 Lightning과 동급, 1/3 크기 — 카드 주장). vLLM 전용 이미지로 day-0 지원. 실용성: 저지연 코딩 에이전트용 소형 모델 후보.

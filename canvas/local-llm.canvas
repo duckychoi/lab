@@ -2699,6 +2699,46 @@
       "width": 400,
       "height": 200,
       "color": "4"
+    },
+    {
+      "id": "b1215-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-15 배치 local-llm 2 — RAM에 두고 다시 방문한다: project-maya(★4,026 9 전용 엔진 GLM-5.3 Maya-XS 170GB 149 tok/s) · Inkling-2-Mini-Base(공식 베이스 후출 · 12층×3 루프 · 26.4B/5.4B)",
+      "x": 60,
+      "y": 33590,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1215-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/project-maya.md",
+      "x": 60,
+      "y": 33810,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-local-llm-2",
+      "type": "file",
+      "file": "wiki/sources/Inkling-2-Mini-Base.md",
+      "x": 500,
+      "y": 33810,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1215-local-llm-c1",
+      "type": "file",
+      "file": "wiki/concepts/MoE-오프로딩.md",
+      "x": 60,
+      "y": 34250,
+      "width": 400,
+      "height": 200,
+      "color": "6"
     }
   ],
   "edges": [
@@ -4331,6 +4371,27 @@
       "id": "b1214-local-llm-h1",
       "fromNode": "b1214-local-llm-hdr",
       "toNode": "b1214-local-llm-1"
+    },
+    {
+      "id": "e1215-local-llm-1",
+      "fromNode": "b1215-local-llm-hdr",
+      "toNode": "b1215-local-llm-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-local-llm-2",
+      "fromNode": "b1215-local-llm-hdr",
+      "toNode": "b1215-local-llm-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1215-local-llm-c1",
+      "fromNode": "b1215-local-llm-hdr",
+      "toNode": "b1215-local-llm-c1",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }
