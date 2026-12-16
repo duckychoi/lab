@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, local-llm, slam-3dgs, xiaomi, mimo, robotics, agentic-rl]
 created: 2026-09-27
-updated: 2026-09-27
-sources: [MiMo-V2.6-Pro-RL.md, MiMo-V2.6-RL-Livestream.md, Xiaomi-Robotics-VLA-Scaling.md, Xiaomi-Robotics-U0.md]
+updated: 2026-12-16
+sources: [MiMo-V2.6-Pro-RL.md, MiMo-V2.6-RL-Livestream.md, Xiaomi-Robotics-VLA-Scaling.md, Xiaomi-Robotics-U0.md, AV-DuplexBench.md]
 reliability: medium
 ---
 
@@ -32,9 +32,13 @@ reliability: medium
 ## 관련 페이지
 - [[MiMo-V2.6-Pro-RL]] · [[MiMo-V2.6-RL-Livestream]] — LLM·RL 축
 - [[Xiaomi-Robotics-VLA-Scaling]] · [[Xiaomi-Robotics-U0]] — 로보틱스 축
+- [[AV-DuplexBench]] — 🆕 평가·인터랙션 축(2026-12-16)
 - [[검사가능성-공사]] — 훈련 생중계의 이론축
 - [[하네스형-에이전틱-RL]] — YORO 의 하니스 전이 주장
 - [[분포내-우위]] · [[비매칭-비교]] — 자사 벤치 문제
+
+## 🔄 2026-12-16
+- 🆕 **[[AV-DuplexBench]]** (arXiv 2612.11004 · 업보트 33 · Xiaomi Research) — 기존 4소스가 "모델·훈련 인프라를 만드는 쪽"이었다면 이번엔 **"평가하는 쪽"** — 실시간 음성·영상 어시스턴트의 끼어들기·반응 판단(2×2×2 분류 · 845 클립 · 변경·유지 조화평균)을 재는 벤치. 제품(MiMo)의 실시간 대화 축과 연결될지는 미확인 — Research 단위의 독립 출하로 기록. 코드 공개 표기(SeerRay-Lab/AV-DuplexBench).
 
 ## 원본
 - 출처: https://huggingface.co/XiaomiMiMo · https://mimo.xiaomi.com

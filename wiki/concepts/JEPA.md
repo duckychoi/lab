@@ -4,8 +4,8 @@ type: concept
 domain: ai-news
 tags: [ai-news, concept, jepa, world-model, self-supervised, lecun, representation-learning]
 created: 2026-07-12
-updated: 2026-11-01
-sources: [C-JEPA.md, JEPA-월드모델-서베이-2026.md, Flow-JEPA-연구아이디어.md, LaLa-World.md]
+updated: 2026-12-16
+sources: [C-JEPA.md, JEPA-월드모델-서베이-2026.md, Flow-JEPA-연구아이디어.md, LaLa-World.md, 360-JEPA.md]
 reliability: high
 ---
 
@@ -58,3 +58,11 @@ reliability: high
 
 ## 🔄 2026-11-01
 - [[Platonic-Representation-JEPA]] — PRH를 정리로 증명 · 좋은 양성 쌍이 스케일보다 정렬에 효율적. 🔴 42배는 next-token의 이른 체크포인트를 재지 않은 비교 · 네 번째 시드 .121 · CIDEr .838은 30k 쌍으로 맞춘 사상.
+
+## 🔄 2026-12-16 — [[360-JEPA]]: 인코더를 고치지 않는 적응형 JEPA
+
+> [!insight] 회전 등변을 학습 신호로
+> - 기존 인코더 수정 없이 360° 파노라마에 적응 — "회전해도 같은 광선(같은 3D 지점)"을 유지하는 기하를 표현 예측 목표로 사용(모멘텀 교사 방식).
+> - DINOv3-L: 극지 의미 보존 2배+ · 깊이 +10점 · 16 백본 중 15개 개선 · 정립 54.98 / 회전 54.49 mIoU.
+> - 비용 규모: 85k장 · **1.5 GPU시간** — 파인튜닝이 아니라 "적응"의 비용을 보여주는 수치.
+> - 🔴 코드 미공개 표기 — 재현 경로 미확인 → [[선언된-구현체-공백]] 감시 대상.

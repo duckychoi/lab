@@ -4,8 +4,8 @@ type: entity
 domain: local-llm
 tags: [HuggingFace, 조직, Alibaba, 오픈웨이트, VLM, 파생생태계, apache-2.0]
 created: 2026-09-29
-updated: 2026-12-12
-sources: [Qwen3.8-27B.md, DN-MOPD.md, Ternary-Bonsai-2-27B.md, Qwen4-35B-A3B.md, Grounded-Policy-Learning.md, Qwen-SVG.md]
+updated: 2026-12-16
+sources: [Qwen3.8-27B.md, DN-MOPD.md, Ternary-Bonsai-2-27B.md, Qwen4-35B-A3B.md, Grounded-Policy-Learning.md, Qwen-SVG.md, InnovatorVL-v2.md, clef-2.md]
 reliability: medium
 ---
 
@@ -155,3 +155,7 @@ reliability: medium
 
 ## 🔄 2026-12-12
 - 🆕 **[[Qwen-SVG]]** (HF 데일리 12-11 5위 · 업보트 50 · 저자 8명 · 레포 QwenLM/Qwen-SVG ★2,667 — HF API 기재값 미재확인) — 텍스트·이미지·영상·**오디오** 생성을 **하나의 코드 생성 문제**로 통합(CodeLanguage·CodeImage·CodeVideo·CodeAudio — 오디오는 MDCT 계수를 코드에 저장, JS 렌더러 합성). 🟡 **초록에 정량 수치 0개** · 가중치 공개 여부 ⬜. [[Unlimited-SVG]]([[Baidu]])와 같은 축 경쟁작 — **[[코드-중간표현]] 축 5번째 생성물**(조판 텍스트·오디오가 스펙트럼 신규). Qwen 조직의 연구 성향이 "벤치 백본"에서 "생성 표현 실험"으로 분기한 관측.
+
+## 🔄 2026-12-16
+- **[[Qwen4-35B-A3B]] 파생 배수 재측정(볼트 HF API)** — 원본 dl30 **331,870** · ♥**10,019** vs unsloth/Qwen4-35B-A3B-GGUF dl30 **31,858,394** · ♥**4,069** = **96.0배**(10시점째 · **100 밑돌음 5연속** — 수집기 자기보고 "약 96배"와 일치 ✓). → [[원본-파생-역전]] 갱신.
+- 🆕 **Qwen 백본 2건 동시 도착**(외부 제품이 Qwen을 백본으로 채택): ① [[clef-2]]([[Cloudflare]] · safetensors 합계 56,823,261,843 — **Qwen4-35B-A3B 원본과 바이트 단위 동일**, 백본 표기의 직접 확인) ② [[InnovatorVL-v2]](Qwen3.5-9B-Base 파인튜닝 · 과학 벤치 +17.70 주장 — 단 가중치 미공개). "백본 인프라화"의 양방향: 기업 제품(결정 전용)과 연구 모델(과학 특화)이 같은 날 Qwen 위에 지어졌다.

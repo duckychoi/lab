@@ -4,8 +4,8 @@ type: concept
 domain: slam-3dgs
 tags: [concept, vla, robotics, humanoid, slam, embodied-ai, manipulation, 로봇제어]
 created: 2026-10-17
-updated: 2026-12-15
-sources: [RoboScript.md, DexForesight.md, MJev-Spatial.md, 리서치.md, 리서치-2026년-휴머노이드-로봇-SLAMVLA로컬LLM-제어-최신-동향.md, 리서치-휴머노이드-로봇의-SLAMVLA로컬LLM-기반-제어-기술-2026년-실사용-단계-진입.md, ArcheOne-3D.md, AuxGeoWAM.md]
+updated: 2026-12-16
+sources: [RoboScript.md, DexForesight.md, MJev-Spatial.md, 리서치.md, 리서치-2026년-휴머노이드-로봇-SLAMVLA로컬LLM-제어-최신-동향.md, 리서치-휴머노이드-로봇의-SLAMVLA로컬LLM-기반-제어-기술-2026년-실사용-단계-진입.md, ArcheOne-3D.md, AuxGeoWAM.md, Dexter-1-0.8B.md, Touch-in-the-Loop.md]
 reliability: low
 ---
 
@@ -80,3 +80,13 @@ reliability: low
 - 🆕 **[[ArcheOne-3D]]**(ArcheOne-AI · 업보트 38 · arXiv 2612.19038 · 코드 공개) — 이미지+지시 → **3D 바운딩박스 직출력** 3D 네이티브 MLLM(깊이맵 선택). 데이터셋 858K장/4.69M 박스/8.50M 지시쌍. 이 그라운딩을 하위 계층으로 쓴 VLA가 **RoboTwin2.0 +4.2%** — 인식의 3D 좌표화가 조작 성공률로 이어지는 체인. 📌 [[OpenSpatial]] 계열과 같은 방향, [[3DGS]]의 "생성-굽기"와 반대편(인식의 좌표화).
 - 🆕 **[[AuxGeoWAM]]**(Tsinghua · 업보트 30 · arXiv 2612.21728 · **코드 미공개**) — WAM에 **XYZ 포인트맵 디노이징 보조 DiT 브랜치**를 학습 감독으로만 붙이고 추론 시 제거. 핵심 장치는 **비대칭 어텐션으로 정책이 기하 토큰을 읽지 못하게** 막는 것 — 보조 신호가 배포 인터페이스를 오염하지 않음. LIBERO 99.25% · RoboTwin 2.0 93.17% · LIBERO-Plus **+6.35%p(무적응)** · 실로봇 75.0%(베이스라인 +22.5%p). 📌 11-10 [[DexForesight]]("3D 월드모델은 학습 때만, 배포는 RGB 정책만")의 **정확한 동형 구조** — 학습 장치는 제품에 남지 않는다. 같은 배치 2건이 **인식 입력 쪽(ArcheOne)**과 **감독 신호 쪽(AuxGeoWAM)**에서 독립적으로 "3D 기하를 VLA에 끌어온다" — 12-14 배치의 이어짐.
 - 🔴 AuxGeoWAM 수치는 전부 초록 인용(코드 미공개 — 재현 불가 상태), ArcheOne-3D는 코드 공개·벤치 표 미판독.
+
+## 🔄 2026-12-16 — 컴퓨터 사용 VLA + 시각-촉각 계층
+
+> [!insight] [[Dexter-1-0.8B]] — "컴퓨터 사용 VLA" 칸 (로봇↔GUI 양극)
+> - 0.8B VLA가 커서·키보드 원시연산을 직접 수행하는 **플래너의 손**. Stagehand 92.1% / $0.80 / 120초 vs Claude Code 92.0% / $1.24 / 378초 — **성공률은 동률, 차별점은 시간·비용**.
+> - 🔴 GPU 시간 비용 미포함 · Mac에서 700ms+ 지연 저하를 스스로 명시([[자기제한-명시]] 긍정).
+> - Hcompany/Holo-3.1-0.8B 파인튜닝 — 로봇 VLA 백본이 웹 액션으로 전이된 표본.
+> [!insight] [[Touch-in-the-Loop]] — 시각-촉각 계층형 제어
+> - 촉각을 3시간척도(접촉 순간 · 궤적 · 세션 학습)로 분리 — 실로봇 73.75(+23) · 사전학습 79.75. TouchAtlas 실패·복구 궤적 32,081개가 학습 분모.
+> - 공통 패턴: **시간척도 분리 계층형 제어** + "웹 액션 모델 vs 물리 액션 모델" 양극 구조.

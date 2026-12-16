@@ -4,8 +4,8 @@ type: concept
 domain: ai-news
 tags: [concept, agent-framework, tools, memory, multi-step, open-source, LLM-agent]
 created: 2026-04-10
-updated: 2026-08-26
-sources: [hermes-agent.md, Archon.md, SkillClaw.md, superpowers.md, multica.md, OpenManus.md, Graph-Engineering.md, apache-maka.md, AutoSaddler.md]
+updated: 2026-12-16
+sources: [hermes-agent.md, Archon.md, SkillClaw.md, superpowers.md, multica.md, OpenManus.md, Graph-Engineering.md, apache-maka.md, AutoSaddler.md, AiSOC.md, serena.md, deja-vu.md, Dexter-1-0.8B.md, DeepSeek-V4.1-Flash-1214.md, clef-2.md]
 reliability: high
 ---
 
@@ -100,3 +100,14 @@ LLM에 도구(Tools), 메모리(Memory), 멀티스텝 추론 루프를 더해 �
 - [[Claude-Code-워크플로우]] — Claude Code 자체가 에이전트 프레임워크
 - [[andrej-karpathy-skills]] — Claude Code 행동 최적화 지침
 - [[local-llm]] — 로컬 배포 에이전트와 교차
+
+## 🔄 2026-12-16 — 역할 분해 배치: 프레임워크가 아닌 기능 하나만 판다
+
+> [!insight] 2026-12-16 배치 6개 소스가 같은 방향 — **"한 모델(한 도구)이 다 하지 않는다"**
+> - [[AiSOC]] — 조사는 에이전트, 승인은 사람(Investigation Ledger)
+> - [[serena]] — 읽기만: LSP 심볼 원시연산(검색 · 참조 추적 · 리네임)
+> - [[deja-vu]] — 기억만: 세션 로그 색인, LLM 호출 0
+> - [[Dexter-1-0.8B]] — 손만: 0.8B VLA 커서 조작
+> - [[DeepSeek-V4.1-Flash-1214]] — 실행: 병렬 툴콜로 완료 시간 단축
+> - [[clef-2]] — 결정만: 생성 없이 forward 1회 선택지 확률 → [[결정-모델]] 신설
+> - 이 배치에서 **전체 오케스트레이션 프레임워크를 파는 제품은 없었다** — 각 제품이 프레임워크의 한 칸만 차지한다.

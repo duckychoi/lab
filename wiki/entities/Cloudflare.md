@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [entity, cloudflare, infrastructure, security, agent-skills]
 created: 2026-09-17
-updated: 2026-09-17
-sources: [security-audit-skill.md]
+updated: 2026-12-16
+sources: [security-audit-skill.md, clef-2.md]
 reliability: high
 ---
 
@@ -27,4 +27,10 @@ reliability: high
 
 ## 관련 페이지
 - [[security-audit-skill]] — 제작물 · [[oh-my-hermes]] — 같은 발명의 타 생태계 판본
+- [[clef-2]] — 🆕 결정 전용 모델(2026-12-16)
 - [[검사가능성-공사]] · [[자기제한-명시]] · [[요약자와-판정자-분리]] · [[agent-skills]] · [[ai-news]]
+
+## 🔄 2026-12-16 — "모델을 만들지 않는다" 관측의 갱신
+- 🆕 **[[clef-2]]**(dl30 2,170 · ♥424 · Apache-2.0 · 생성 12-08) — **모델을 출하했다.** 09-17 관측("AI 축에서 모델을 만들지 않고 에이전트의 판정 절차를 만든다")은 절반만 맞았다: Cloudflare가 만든 것은 계속 **"판정"** 이다 — 09-17은 사람이 쓰는 감사 절차(SKILL.md·검증기), 12-16은 **기계가 내는 결정**(생성 없이 forward 1회 선택지 확률). "판정 전문 기업"이라는 테제는 유지되고, 수행 주체만 절차 → 모델로 이동.
+- safetensors 합계 56,823,261,843이 [[Qwen4-35B-A3B]] 원본과 **바이트 단위 동일** — Qwen4 백본 표기의 직접 확인. 결정 헤드는 백본 위의 오버레이.
+- Decision Index에서 이긴 벤치(BFCL 99.4 · MMLU-Pro 91.0)와 진 벤치(SGD 44.7 · ACOS 30.4)를 나란히 공개 → [[자기제한-명시]] 긍정.

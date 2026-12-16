@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, entity, china, frontier-lab, deepseek, moe, open-weights, reasoning]
 created: 2026-08-04
-updated: 2026-11-07
-sources: [DeepSeek-V4-Flash-0731.md, DeepSeek-V4.1-Flash-Paper.md, DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF.md]
+updated: 2026-12-16
+sources: [DeepSeek-V4-Flash-0731.md, DeepSeek-V4.1-Flash-Paper.md, DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF.md, DeepSeek-V4.1-Flash-1214.md]
 reliability: high
 ---
 
@@ -52,3 +52,8 @@ reliability: high
 
 ## 🔄 2026-11-07
 - 🆕 [[DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF]] — AtomicChat 파생: ISTA [[DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF]] 샤드의 dense 텐서 3종만 교체(거부 방향 제거) · JailbreakBench 거부율 85.2%→0% · GPQA 83.3 유지 · 30일 108,162.
+
+## 🔄 2026-12-16
+- 🆕 **[[DeepSeek-V4.1-Flash-1214]]** — 1017판 개선판(MIT · safetensors 763,205,315,794 실측). 개선 축이 정확도가 아니라 **시간**: 병렬 툴콜로 왕복·대기를 접어 엔드투엔드 완료 시간 단축. TB 4.1 39.2→**61.1** · TB Science 11.3→**46.5** · OSWorld V2.1 83.3\*(인터넷 차단 오프라인 부분집합 82과제 한정 — 볼트 한정어 보존). 코딩 벤치는 Claude Code 하니스 평가 → [[하네스-설계-축]]. 카드 자인 "선두 상용모델엔 아직 뒤짐"(THU-ResearchMath 65.7 vs GPT 6.2 Sol 86.2 — 지는 행 병기) → [[자기제한-명시]].
+- 🔴 **출시 4일 만에 파생 역전** — 볼트 HF API 재측정: 원본 dl30 22,018 vs unsloth/DeepSeek-V4.1-Flash-1214-GGUF 32,508 = **1.48배**(GGUF 생성 12-14 · 출시 2일 후 등장) → [[원본-파생-역전]] 프런티어급 첫 표본.
+- 📮 12-15 볼트 승인(트렌딩 1순위 지정) → 12-16 수집기 이행 — [[medgemma-2]]·[[Decepticon]]에 이은 판정→수집 이행 사이클 3번째 완주.

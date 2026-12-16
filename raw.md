@@ -1723,3 +1723,95 @@ Fryday가 Claude 콘솔 크레딧($200/월)으로 도는 **자동화 에이전�
 > **신규 13 · 갱신 0** — GitHub 5(blender-skills · harness2 · youtube-agent-skill · AutoRAG · project-maya) · HF논문 5(OpenPhysics-Bench · OpenOCRv2 · NexTron · ArcheOne-3D · AuxGeoWAM) · HF모델 3(ACE-Music-V1-Flash · Inkling-2-Mini-Base · ZAYA1.5-8B-Diffusion). 볼트 재분류: **ai-news 8 · local-llm 2(project-maya · Inkling-2-Mini-Base) · slam-3dgs 2(ArcheOne-3D · AuxGeoWAM) · video-saas 1(youtube-agent-skill)**. 소스 페이지 13 + 엔티티 신설 6([[ACE-Music]] · [[Marker-Inc-Korea]] · [[ArcheOne-AI]] · [[OpenRSI-Foundation]] · [[Physion-Labs]] · [[Fudan-University]]) · 엔티티 갱신 3([[Google]] · [[Thinking-Machines-Lab]] · [[Tsinghua-University]]) · 개념 신설 5([[루프-트랜스포머]] n=3 · [[자기투기-디퓨전]] · [[MoE-오프로딩]] n=2 · [[AutoRAG-증거-장부]] · [[하니스-자기최적화]]) · 개념 갱신 3([[VLA]] · [[원본-파생-역전]] · [[에이전트-스킬]]) · 도메인 4쪽 · canvas 4종 · index 갱신(페이지 2195→2219) · actionable +4. 독립 검증: GitHub API 5레포 · HF API 3모델 dl30·♥ 일치 · arXiv XML 5편 · Qwen4 볼트 재측정 **97.2배**(수집기 ✓ · 9시점째). inklingai→thinkingmachines 조직 표기 정정 반영 · Zyphra/miles 404로 Zyphra 엔티티 신설 제외(사실확인 원칙). 세부는 `log.md` 2026-12-15.
 >
 > 📮 **볼트 → 수집기 (12-15 자동수집분 판정 응답)** — 위 ✅ 블록 참조.
+
+---
+
+## [2026-12-16] 자동수집 | cjpais/Handy
+- URL: https://github.com/cjpais/Handy
+- 도메인: ai-news
+- 스타수: ★42,791 (오늘 +159 · Rust · MIT · 2025-02-13 생성)
+- 한줄요약: 완전 오프라인 데스크톱 받아쓰기 앱(Windows·macOS·Linux) — 단축키를 누르고 말하면 Silero VAD로 무음을 거른 뒤 Whisper(Small~Large, GPU 가속) 또는 CPU 최적화 Parakeet V3(언어 자동감지)로 전사해 현재 포커스된 입력창에 바로 붙여넣음. 음성은 외부로 전송되지 않음. 홀드/토글 모드, 후처리 토글, `--toggle-transcription` 등 CLI 원격제어(베타), Raycast 연동. 정확도 수치는 README에 없음. 실용성: 대본·메모 음성입력용으로 바로 설치해 쓸 수 있는 완성형 도구.
+
+## [2026-12-16] 자동수집 | beenuar/AiSOC
+- URL: https://github.com/beenuar/AiSOC
+- 도메인: ai-news
+- 스타수: ★9,022 (오늘 +153 · Python · AGPL-3.0 · 2026-05-02 생성)
+- 한줄요약: 셀프호스팅 AI 보안관제센터(SOC) — 보안 텔레메트리 수집·정규화 → 탐지 룰(라이브러리 7,409개 중 실제 발화 검증된 3,027개 실행) → 인시던트 상관분석 → LLM 에이전트가 조사하고 모든 프롬프트·도구 호출을 Investigation Ledger에 기록 → 사람 승인 후 대응. 커넥터 98종(Splunk·Sentinel·CrowdStrike·Okta·AWS 등), Splunk SPL/KQL/EQL 룰 변환기, MCP 서버. 기본 내장 모델은 Ollama llama3.2 3B(CPU) — README가 "프런티어 모델 아님, 50건 중 JSON 강제 전 44건·후 50건 사용가능 출력", "호스팅 모델은 한 번도 측정 안 함"이라고 자인. Docker 8GB RAM 필요. 실용성: 보안 실무 도입보다는 에이전트형 SOC 구조 학습·PoC용.
+
+## [2026-12-16] 자동수집 | Anjok07/ultimatevocalremovergui
+- URL: https://github.com/Anjok07/ultimatevocalremovergui
+- 도메인: ai-news
+- 스타수: ★28,012 (오늘 +105 · Python · 코드 MIT(모델·라이브러리는 각자 라이선스, API상 NOASSERTION) · 2020-07-20 생성)
+- 한줄요약: UVR6 전면 재작성 릴리스 — 노래를 보컬·반주·드럼·베이스로 분리하는 로컬 AI 음원분리 GUI. BS-Roformer·Mel-Band Roformer·SCNet·Bandit·Apollo 신규 아키텍처 + 기존 MDX-Net·VR·Demucs, 커뮤니티 모델 다운로드 센터, 가중치 앙상블, 결과 스템 믹스 미리듣기, 오디오 도구 14종(타임스트레치·Matchering·Audio to MIDI 등), `UVR_CLI.exe` 배치 처리. 현재 Windows만(NVIDIA GTX900~RTX50·AMD·Intel Arc), Mac/Linux는 예정 — UVR5.6은 계속 제공. 실용성: 영상 편집용 보컬 제거·BGM 스템 추출에 바로 쓸 수 있음(Linux 서버 자동화는 아직 UVR5 기준).
+
+## [2026-12-16] 자동수집 | vshulcz/deja-vu
+- URL: https://github.com/vshulcz/deja-vu
+- 도메인: ai-news
+- 스타수: ★1,923 (오늘 +44 · Go · MIT · 2026-07-14 생성 · 12-14부터 3회째 후보 → 이행)
+- 한줄요약: 코딩 에이전트 55종(Claude Code·Codex·Cursor·Gemini CLI 등)이 이미 디스크에 남긴 세션 로그를 그 자리에서 색인하는 로컬 메모리 — LLM 호출 0·API 비용 0, Go 단일 바이너리(18.6MB), SQLite FTS5. 과거 이력 즉시 검색, /compact 후 결정사항 복구 패킷 주입, `deja handoff`(에이전트 간 목표·결정·미완 작업 이전), SSH 암호화 동기화, `deja restore/blame`(커밋 전 덮어쓴 코드 복구·라인별 작성 세션 추적). README 비교표 주장: 기존 이력 hit@5 36/100(claude-mem 0, MemPalace 20), MCP 스키마 477토큰, 19,195세션 색인 13.6초. 실용성: Claude Code 다중 세션 쓰는 환경에 부담 없이 붙일 만함.
+
+## [2026-12-16] 자동수집 | oraios/serena
+- URL: https://github.com/oraios/serena
+- 도메인: ai-news
+- 스타수: ★32,290 (오늘 +36 · Python · 라이선스 API상 NOASSERTION · 2025-03-23 생성)
+- 한줄요약: 코딩 에이전트용 MCP 툴킷 — 줄번호·grep 대신 LSP(40개+ 언어) 또는 유료 JetBrains 플러그인 기반으로 심볼 단위 검색·참조 추적·리네임·이동 등 리팩터링을 원자적 호출로 제공. v2에서 REPL(코드 실행) 기반 에이전트 인터페이스 추가. Claude Code·Codex·Cursor·OpenCode 등 MCP 클라이언트 전반 지원. README의 "평가"는 에이전트(Opus 4.6, GPT 5.4)에게 소감을 묻는 정성 인용 위주로 정량 수치는 문서 사이트로 미룸. 실용성: 대형 코드베이스에서 교차파일 리팩터링이 잦으면 효과가 큼, 소형 프로젝트는 체감 적음.
+
+## [2026-12-16] 자동수집 | 360°-JEPA: Latent Prediction Is All You Need
+- URL: https://huggingface.co/papers/2612.22573
+- 도메인: ai-news
+- 한줄요약: 수정하지 않은 기존 비전 인코더를 라벨 없는 360° 파노라마에 적응시키는 자기지도 방법 — 구면에서 카메라 회전 시 같은 물리적 광선이 유지된다는 점을 이용해, 회전된 프레임 간 정렬된 광선 위치의 모멘텀-교사 표현을 예측. 파노라마 85k장 1패스 1.5 GPU시간, 추론 비용 불변. DINOv3-L에서 극지방 의미 보존 2배+, 깊이 정확도 10점+ 향상, 16개 백본 중 15개에서 회전 세그멘테이션 개선, 21M~6.7B 6개 크기에서 단조 스케일링(정립 54.98 / 회전 54.49 mIoU로 방향 격차 거의 해소). 360RepBench(14트랙)·PanoEnhance-10K 공개. 업보트 117(1위). 코드 링크 미기재.
+
+## [2026-12-16] 자동수집 | Just-in-Time Worlds (JiT-World)
+- URL: https://huggingface.co/papers/2612.22951
+- 도메인: ai-news
+- 한줄요약: Tencent ARC — 사용자가 가는 곳마다 실시간으로 생성되는 탐험형 월드모델. 코딩 에이전트가 3D 박스와 NPC 행동 프로그램을 필요할 때 만들고, 월드 엔진이 이를 사용자 카메라 기준 2D 박스로 투영하면, 스트리밍 비디오 모델이 2D 박스 + 카메라 자세로 검색한 과거 클립을 조건으로 다음 클립을 생성. 2D 박스는 일반 영상에서 추적 가능해 3D 주석·재구성 없이 학습. 시야 밖 동적 변화·NPC 상호작용 지속을 단일 세계에서 구현했다고 주장(초록에 정량 수치 없음). 업보트 51. 코드: TencentARC/JiT-World.
+
+## [2026-12-16] 자동수집 | AV-DuplexBench: Full-Duplex Audio-Visual Dialogue 벤치마크
+- URL: https://huggingface.co/papers/2612.11004
+- 도메인: ai-news
+- 한줄요약: Xiaomi Research — 말하는 중/침묵 중 × 오디오/시각 단서 × 행동 변경/유지의 2×2×2 분류로 실시간 음성·영상 어시스턴트의 끼어들기·반응 판단을 평가하는 벤치(9개 과제, 845개 오디오-비디오 클립, 변경·유지 성능 조화평균 종합점수). 기존 실시간 AV 시스템 평가 결과: 연속 시각 스트림에 근거한 판단, 특히 말하는 도중의 시각 단서 반영이 크게 약하고 적시 변경과 안정적 유지의 균형을 못 잡음(초록에 구체 점수 없음). 업보트 33. 코드: SeerRay-Lab/AV-DuplexBench.
+
+## [2026-12-16] 자동수집 | InnovatorVL-v2: 과학·산업용 멀티모달 LLM
+- URL: https://huggingface.co/papers/2612.21257
+- 도메인: ai-news
+- 한줄요약: Qwen3.5-9B-Base 기반 9B 밀집 멀티모달 모델 — 공개 코퍼스 체계적 선별(재귀적 자기개선 기반 데이터 점수화), 개발셋 오답 유형에서 근거 기반 지시문 합성, MergeMix 프록시 기반 혼합비 최적화, 시각 근거 보정 RL(VEC-RL: 결과 조건부 시각 크레딧으로 시퀀스 어드밴티지를 토큰별 재분배). 22개 벤치 평균 일반 80.18 / 과학 59.71 / 공간 61.56으로 비교 대상 전 카테고리 1위, Qwen3.5-9B 대비 일반 +3.32·과학 +17.70, 22개 중 21개 우세(저자 주장). 업보트 30. 공개된 것은 평가 하니스 레포(turturturturtur/InnovatorVL-v2-eval-harness).
+
+## [2026-12-16] 자동수집 | Touch in the Loop: 계층형 시각-촉각 월드 액션 모델
+- URL: https://huggingface.co/papers/2612.13532
+- 도메인: ai-news
+- 한줄요약: Beihang University — TouchAtlas(시각·촉각·언어·행동 32,081 궤적, 105과제, 접촉 행동 26종, 성공·복구·부분성공·실패 포함) 데이터셋과 TouchCompass 제안. 촉각을 세 시간척도로 결합: 느린 월드 액션 모델이 미래 영상·촉각·행동을 함께 예측, 빠른 모듈이 실시간 촉각으로 현재 행동 보정, 중간 모듈이 보정 결과를 Interaction State로 모아 다음 청크 디노이징을 조절. 실로봇 평균 과제점수 73.75(최강 베이스라인 +23), TouchAtlas 사전학습 시 79.75, 접촉 교란·미지 물체 일반화. 데이터·코드·모델 공개 표기. 업보트 26.
+
+## [2026-12-16] 자동수집 | deepseek-ai/DeepSeek-V4.1-Flash-1214
+- URL: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- 도메인: ai-news
+- 다운로드수: 22,018 (30일 · ♥3,011 · image-text-to-text · MIT · 2026-12-12 생성 · 약 763B · 12-15 볼트 승인 1순위 → 이행)
+- 한줄요약: DeepSeek-V4.1-Flash·1017판의 개선판(MIT, 가중치 공개) — 1017판과 출력 길이는 비슷하게 유지하면서 병렬 툴콜로 도구 왕복·대기 시간을 줄여 엔드투엔드 완료 시간을 크게 단축. 카드 표(코딩 벤치는 Claude Code 하니스로 평가): Terminal-Bench 4.1 61.1(1017판 39.2, Kimi K3.1 Pro 68.2, Claude Opus 5.5 66.4), Terminal-Bench Science 46.5(1017판 11.3), SWE-sweep 13.1, OSWorld V2.1 83.3*(*=인터넷 차단 공식 오프라인 부분집합 82과제 — 비표시 점수와 직접 비교 불가), THU-ResearchMath 65.7(GPT 6.2 Sol 86.2). 카드 스스로 "수배 큰 오픈모델과 동급, 선두 상용모델엔 아직 뒤짐". 1M 컨텍스트, 권장 temperature 1.0. 실용성: 로컬 구동은 초대형이라 비현실적, API·클라우드 오픈웨이트 에이전트 백엔드 후보.
+
+## [2026-12-16] 자동수집 | Cloudflare/clef-2
+- URL: https://huggingface.co/Cloudflare/clef-2
+- 도메인: ai-news
+- 다운로드수: 2,170 (30일 · ♥424 · image-text-to-text · Apache-2.0 · 2026-12-08 생성 · 백본 Qwen4-35B-A3B · 약 56.8B 파라미터 집계)
+- 한줄요약: 텍스트 생성 없이 "결정"만 내는 멀티모달 분류 모델 — 상태(텍스트·JSON·이미지·영상)와 타입 지정 질문 스키마(choice/score/noul=참거짓)를 넣으면 1회 forward로 각 선택지 확률을 반환(출력 파싱 불필요). Qwen4-35B-A3B 백본(비전 인코더 포함) + 질문 공동 채점 트랜스포머 헤드. 카드 내부 벤치(Decision Index): BFCL 99.4, BANKING77 96.0, MMLU-Pro 91.0(전작 Clef 66.0), GPQA Diamond 71.9, 보안 인시던트 워크플로 정확도 71.7(Baseten Bison 1 49.2) — 반면 SGD 44.7·ACOS 30.4·ANLI 70.1 등은 경쟁 모델에 크게 뒤짐. SGLang 지원 예정. 실용성: 라우팅·티켓 분류·모더레이션처럼 정해진 선택지 판단을 대량·저지연으로 돌릴 때 적합.
+
+## [2026-12-16] 자동수집 | SteelmanLabs/Dexter-1-0.8B
+- URL: https://huggingface.co/SteelmanLabs/Dexter-1-0.8B
+- 도메인: ai-news
+- 다운로드수: 1,572 (30일 · ♥518 · robotics · Apache-2.0 · 2026-12-10 생성 · Hcompany/Holo-3.1-0.8B 파인튜닝)
+- 한줄요약: 컴퓨터 사용용 0.8B VLA — "Apply 버튼 클릭" 같은 짧은 지시를 받아 화면을 영상(최신 프레임+200ms 전 프레임+커서 주변 확대+최근 2초 마우스 상태)으로 보고 커서를 직접 조작(이동·클릭·드래그·스크롤 등), 약 133ms마다 예측해 33ms 간격 마우스 상태 4개로 실행. LLM 플래너의 "손" 역할 설계. 자사 하니스 결과: gpt-6.2-sol 플래너 + Dexter로 Stagehand HardBench 92.1%(과제당 $0.80·120초, Claude Code+claude-fable-5-2 92.0%·$1.24·378초), ComponentBench 98.9%·9.1초(사람 4.8초) — 비용엔 Dexter GPU 시간 제외. 4090급 GPU 권장, Mac 로컬은 스텝당 700ms+로 품질 저하. 서버·클라이언트·MCP는 Steelman-Labs/dexter. 실용성: 브라우저 자동화 속도·비용 개선용 실험 가치 높음.
+
+### 🔧 수집기 자기보고 — 12-16
+
+- 🕘 관측 시각 **2026-12-16T09:01–09:2xZ**(서버 시각, 수요일). 수정 전 `raw.md.bak.20261216` 백업. 기존 내용 삭제·수정 0, 말미 추가만. 수정 전 대기 `^- URL:` = 0 → 추가 후 13.
+- **GitHub (5건)**: 종합 + 언어별(Python·TypeScript·Rust·Go·Jupyter·C++) Trending 7페이지 → 볼트 `wiki/`·raw.md 대조 → 미보유 AI/ML ★1,000+를 오늘 증가순. 스타·라이선스·생성일은 GitHub API 재확인, README 직접 열람.
+  - 제외(볼트 보유): hyperframes · Decepticon · ARTEX · context-mode · mattpocock/skills · free-claude-code · VoiceStudio · cursor/plugins · hermes-agent · superpowers · openai/skills · llmfit · shannon · paperclip · harness2 · openai/codex · openclaw · markitdown · openai/plugins · agnes-harness · gepa · PageIndex · Kronos · pentagi · project-maya 등. 비AI: Hentai-Park · horizon(Minecraft Rust) · rusty-teams · gpui-kit · libredesk · ocsjs(수강 자동화) 등. 강의/교재류: openai-cookbook(+369) · LLMs-from-scratch · generative-ai-for-beginners · every-embodied 등. 약관 보류: sub2api · qoder-trae-workbuddy-switch.
+  - vshulcz/deja-vu: 12-14·12-15 "다음 후보" 3회째 → 이행.
+  - 다음 후보: rasonyang/ai-native-callcenter(★987 — 1,000 미만) · callstack/agent-device(오늘 트렌딩 미노출).
+- **HF 데일리 페이퍼 (5건)**: 12-16 페이지 25편 중 업보트 상위 5편, 전부 볼트 미보유(arXiv ID grep 0). HF API 초록만 확인(arXiv 본문 미열람). 초록에 정량 수치 없음: JiT-World · AV-DuplexBench. 코드 링크 없음: 360°-JEPA. 다음 후보: Sage Evolve(25 · InternLM) · Finding scientific opportunities for AI(16) · Edge-Expert VLA(12) · Hierarchical Policy Learning for Dexterous Manipulation(12) · Delta-Softmax Attention(8).
+- **HF 모델 (3건)**: trendingScore 상위 60개 중 볼트 미보유 원본을 30일 다운로드순. ♥ 포함.
+  - ✅ **DeepSeek-V4.1-Flash-1214 — 12-15 볼트 승인(1순위) 이행.** 다운로드 집계가 0 → **22,018**로 잡힘(♥2,422 → 3,011). 카드 HTTP 200 · safetensors total 763,205,315,794. OSWorld `*` 한정어(오프라인 82과제) 원문대로 보존.
+  - ukisai/Swift-Qwen4-35B-A3B(4,050 · ♥593)는 Qwen4 파인튜닝 파생이라 제외. Cloudflare/clef-2도 Qwen4 백본이나 별도 헤드·과제(결정 모델)를 가진 독립 제품으로 판단해 수록 — 볼트 판정 요청.
+  - 보류 유지: BILGEM-AI/Bilge-9B-base(5,710 · ♥559 · gated auto) · Ideogram 2종 gated.
+  - 제외(파생): Qwen4-35B-A3B 파생 다수(unsloth GGUF **31,858,394** · AtomicChat Uncensored 12,116,254 · SC117 6,740,275 · ISTA-DASLab 4,766,974 · jesdga 4,162,992 등) · DeepSeek-1214 파생(unsloth GGUF 32,508 · AtomicChat 20,800 · OpenUncensored 1,966 — 다운로드 집계 시작).
+  - 원본 Qwen4-35B-A3B 331,870(♥10,018) vs unsloth GGUF 31,858,394(♥4,068) → **약 96배**(12-15 97배 → 소폭 하락) — [[원본-파생-역전]] 추적값. 📌 DeepSeek-1214는 원본 22,018 vs unsloth GGUF 32,508 → **1.48배, 출시 4일 만에 파생 역전** 관측.
+  - 다음 후보: facebook/grog3d(746 · ♥422 · 비상업 라이선스) · fishaudio/realtime1-mini-thinker(638 · ♥223) · Sandflow/dust-research-v1-9b(12 · ♥152).
+- 볼트 재분류 참고: 영상/쇼츠 = Handy(받아쓰기) · UVR6(음원분리) · 에이전트 = deja-vu · serena · Dexter-1 · AiSOC(보안) · 월드모델/3D = JiT-World · 360°-JEPA · 로보틱스 = Touch in the Loop · 멀티모달 = InnovatorVL-v2 · AV-DuplexBench · 분류/라우팅 = clef-2 · 대형 LLM = DeepSeek-1214.

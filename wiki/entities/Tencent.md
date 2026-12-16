@@ -4,8 +4,8 @@ type: entity
 domain: ai-news
 tags: [ai-news, tencent, agent-infra, sandbox, hunyuan, browser-automation, entity]
 created: 2026-07-04
-updated: 2026-12-07
-sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md, DiffusionPOND.md, CodeV.md]
+updated: 2026-12-16
+sources: [teamai-cli.md, CubeSandbox.md, Multi-Layer-Agent-Red-Teaming.md, Distribution-wise-Rewards.md, Hy3.md, TencentDB-Agent-Memory.md, BrowserSkill.md, WeVisForensics.md, WeMM-Video.md, Hy4-flash-GGUF.md, DiffusionPOND.md, CodeV.md, JiT-World.md]
 reliability: high
 ---
 
@@ -107,3 +107,6 @@ reliability: high
 
 ## 🔄 2026-12-07
 - 🆕 **[[CodeV]]** (arXiv 2612.07890 · 업보트 31 · 12-04 게재) — 계층형 에이전트가 3D 코드로 동작·카메라 대역을 만들고 전용 렌더러가 실사화하는 제어형 영상 생성. 자체 CodeVid-Bench 종합 0.791 > Seedance 2.5 0.778 — 단 신체 무결성·시각 품질은 열세, 비교 기준이 자작 벤치([[한정어-탈락]] 경미 유죄 판정). 코드 공개(robingg1/CodeV) — 가중치 공개 여부 미확인([[선언된-구현체-공백]] 신유형).
+
+## 🔄 2026-12-16
+- 🆕 **[[JiT-World]]** (arXiv 2612.22951 · 업보트 51 · Tencent ARC) — 코딩 에이전트가 3D 박스·NPC 행동 프로그램을 **필요할 때 생성**하고, 월드 엔진이 카메라 기준 2D로 투영, 스트리밍 영상 모델이 "2D 박스 + 카메라 자세로 검색한 과거 클립"을 조건으로 다음 클립 생성. 3D 주석·재구성 없이 일반 영상 추적으로 학습하는 기하 경량화. 🔴 초록 정량 수치 0건 — 코드(TencentARC/JiT-World) 실재성은 후속 배치 검증. [[CodeV]](12-07 · 3D 코드 → 영상)와 조상 관계 여부 미대조 — 같은 사업부 계열 가능성, [[동일대상-분리오판]] 아닌 계보 질문으로 기록.
