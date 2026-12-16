@@ -4,7 +4,7 @@ type: domain
 domain: video-saas
 tags: [video-saas, higgsfield, seedance, kling, 영상자동화]
 created: 2026-04-09
-updated: 2026-12-15
+updated: 2026-12-16
 sources: [Vidu-S2.md, Vidu-S1.md, Programmable-World-Model.md, instagram-저장-2026-02-2026-04.md, AI영상자동화-SaaS-Higgsfield-2026.md, VGI-BENCH.md, Motion-Omni.md, video-shotcraft.md, FastVideo.md, Seoul-World-Model-2.md, Unlimited-SVG.md, H3-Style-Transfer-LoRA.md, awesome-design-md.md, Editkin.md, instagram-agent-skill.md, DnA.md, figma-mcp-server-guide.md, CodeV.md, Zoooo-WM.md, PokéWorld.md]
 ---
 
@@ -771,3 +771,7 @@ few-step 증류의 통상적 불만은 *"빠르지만 구도가 바뀐다"* 이�
 ## 2026-12-15 배치 (12-15 자동수집 13 중 video-saas 1)
 🎯 **축**: **"요령을 스킬로 굳힌다"** — YouTube 성장 노하우를 11개 스킬 묶음으로 패키징. 12-13 [[Concat]]·[[EditAnimate]]("편집 단계의 에이전트화")의 다음 단계: 편집이 아니라 **기획·성장 단계의 에이전트화** — [[에이전트-스킬]] 축의 video-saas 확장.
 - 🆕 **[[youtube-agent-skill]]** (★10,128 볼트 GitHub API 재확인 — 수집기 10,129 · 드리프트 1) — 11개 스킬(스크립트·썸네일·SEO·분석). 🏆 hookscore **74개 문구를 보정한 휴리스틱** 자인 — "74개 조정"은 효과 측정이 아니다(조정 횟수 ≠ 성과 수치). 🔴 **효과 수치 0 관측(11-16 이후) 지속** — 도메인 내 스킬형 도구가 계속 무측정. 쇼츠 BGM·기획 워크플로 볼트 연결점: [[ACE-Music-V1-Flash]](같은 배치)와 BGM 축 대조, actionable 등록(중간).
+
+## 2026-12-16 배치 (12-16 자동수집 13 중 video-saas 1 — 볼트 재분류: 영상 편집 워크플로)
+🎯 **축**: **파이프라인의 한 단계만 판다** — 음원 분리만 하는 도구 1건. 역할 분해 배치(ai-news 축)의 video-saas 버전.
+- 🆕 **[[ultimatevocalremovergui]]** (★28,012 재확인 · 당일 +105 · 코드 MIT · 모델·라이브러리 라이선스 각자 — API NOASSERTION) — 음원 분리 GUI. **연식형 6.4년**(2020-07 생성 · push 12-16 현역) — [[계수기-배수]] 최장급 연식 표본. v6 Roformer 계열 모델 편입으로 유지 중. 🔴 오픈이슈 1,623 · 파생 모델별 라이선스 개별 확인 필요([[파생표기-함정]]).

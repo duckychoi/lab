@@ -4,7 +4,7 @@ type: domain
 domain: slam-3dgs
 tags: [slam, 3dgs, gaussian-splatting, camera, robotics, nerf]
 created: 2026-04-09
-updated: 2026-12-15
+updated: 2026-12-16
 sources: [ActionPiece.md, WorldSculpt.md, Marigold-V2.md, LIT.md, GroundingPI.md, Agentic-Geometric-Perception.md, USDCraft.md, EviPilot.md, Active-Perception.md, AirViewCars.md, ArcheOne-3D.md, AuxGeoWAM.md]
 ---
 
@@ -691,3 +691,9 @@ _소스 ingest 시 자동 누적_
 🎯 **축**: **3D 기하를 VLA에 끌어온다 — 인식 입력 쪽과 감독 신호 쪽에서 독립 동시 도착** — [[ArcheOne-3D]]는 인식의 3D 좌표화(그라운딩 하위 계층), [[AuxGeoWAM]]는 학습 감독(추론 시 제거). 12-14 배치(인터페이스·견디성·데이터·스킬 4축)의 이어짐. 학습 장치는 제품에 남지 않는다 — 11-10 [[DexForesight]]의 동형 구조 재확인([[VLA]] 갱신).
 - 🆕 **[[ArcheOne-3D]]** (arXiv 2612.19038 · 업보트 38 · ArcheOne-AI · 코드 공개) — 이미지+지시 → **3D 바운딩박스 직출력** 3D 네이티브 MLLM(깊이맵 선택 경로). 데이터셋 **858K 장면 · 4.69M 박스 · 8.50M 지시쌍**. 이 그라운딩을 하위 계층으로 쓴 VLA가 RoboTwin2.0 **+4.2%** — 인식 좌표화가 조작 성공률로 이어지는 체인. [[OpenSpatial]] 계열 방향, [[3DGS]] "생성-굽기"의 반대편(인식 좌표화). 🔴 벤치 표 미판독(초록 인용).
 - 🆕 **[[AuxGeoWAM]]** (arXiv 2612.21728 · 업보트 30 · Tsinghua · **코드·가중치 미공개**) — WAM에 **XYZ 포인트맵 디노이징 보조 DiT 브랜치**를 학습 감독으로만 부착 후 추론 제거. 핵심 장치: **비대칭 어텐션으로 정책이 기하 토큰을 읽지 못하게 차단** — 보조 신호가 배포 인터페이스를 오염하지 않음. LIBERO 99.25% · RoboTwin 2.0 93.17% · LIBERO-Plus **+6.35%p(무적응)** · 실로봇 75.0%(베이스라인 +22.5%p) — 전부 초록 인용. 🏆 12-08 [[Vidu-S3]](기업이 코드 보유)와 정반대 공개 경로 — [[Tsinghua-University]] 갱신. 🔴 재현 불가 상태 — [[한정어-탈락]] 무수치형 아닌 "수치 있음·검증 불가"형.
+
+## 2026-12-16 배치 (12-16 자동수집 13 중 slam-3dgs 3 — 볼트 재분류: 인식·세계·제어 계층 분해, 로보틱스 3일 연속 유입)
+🎯 **축**: **각자 한 층만 다룬다** — 인식의 적응([[360-JEPA]])·세계의 생성([[JiT-World]])·제어의 시간척도([[Touch-in-the-Loop]]). 12-15([[ArcheOne-3D]]·[[AuxGeoWAM]] — VLA에 기하 끌어오기)에 이은 기하 축 유지.
+- 🆕 **[[360-JEPA]]** (arXiv 2612.22573 · 업보트 118 재확인(수집 117 +1 드리프트) · HF 데일리 1위) — 기존 인코더 수정 없이 360°에 적응 — **적응 층만**: 회전 등변을 JEPA 학습 신호로 · DINOv3-L 극지 의미 보존 2배+ · 85k장 1.5 GPU시간. 🔴 코드 링크 미기재([[선언된-구현체-공백]]).
+- 🆕 **[[JiT-World]]** (arXiv 2612.22951 · 업보트 51 · TencentARC) — **세계 층만**: 코딩 에이전트가 3D 박스·NPC 행동 프로그램을 필요할 때 생성 → 2D 투영 → 과거 클립 조건 영상 생성. [[월드모델]] "에이전트 생성 월드" 칸 신설. 🔴 초록 정량 수치 0건(reliability low).
+- 🆕 **[[Touch-in-the-Loop]]** (arXiv 2612.13532 · 업보트 26 · Beihang · 게재 12-08 → **데일리 8일 후행 선정**) — **제어 층만**: 촉각을 3시간척도(접촉 순간·궤적·세션 학습)로 분리한 계층형 — TouchAtlas 32,081궤적·105과제·접촉행동 26종 · 실로봇 73.75(+23) · 사전학습 79.75. [[VLA]] 갱신 · [[Beihang-University]] 신설(Tsinghua·Fudan·HKU 다음 대학 4번째 · 공개형 첫 표본).

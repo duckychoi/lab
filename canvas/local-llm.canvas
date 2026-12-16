@@ -2739,6 +2739,86 @@
       "width": 400,
       "height": 200,
       "color": "6"
+    },
+    {
+      "id": "b1216-local-llm-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-16 배치 local-llm 3 — 온디바이스도 역할 분해: Handy(입력 STT · ★42.8k · 12-16 트렌딩 1위 · 정량 0) · deja-vu(기억 · 55종 로그 FTS5 색인 · LLM 호출 0 · 3회째 후보→이행) · Dexter-1-0.8B(손 · 0.8B VLA 커서 133ms · Holo-3.1 파인튜닝)",
+      "x": 60,
+      "y": 34570,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1216-local-llm-1",
+      "type": "file",
+      "file": "wiki/sources/Handy.md",
+      "x": 60,
+      "y": 34790,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-local-llm-2",
+      "type": "file",
+      "file": "wiki/sources/deja-vu.md",
+      "x": 500,
+      "y": 34790,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-local-llm-3",
+      "type": "file",
+      "file": "wiki/sources/Dexter-1-0.8B.md",
+      "x": 940,
+      "y": 34790,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-local-llm-e1",
+      "type": "file",
+      "file": "wiki/entities/cjpais.md",
+      "x": 60,
+      "y": 35010,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-local-llm-e2",
+      "type": "file",
+      "file": "wiki/entities/vshulcz.md",
+      "x": 500,
+      "y": 35010,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-local-llm-e3",
+      "type": "file",
+      "file": "wiki/entities/SteelmanLabs.md",
+      "x": 940,
+      "y": 35010,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-local-llm-c1",
+      "type": "file",
+      "file": "wiki/concepts/에이전트-메모리-레이어.md",
+      "x": 60,
+      "y": 35230,
+      "width": 400,
+      "height": 200,
+      "color": "6"
     }
   ],
   "edges": [
@@ -4390,6 +4470,55 @@
       "id": "e1215-local-llm-c1",
       "fromNode": "b1215-local-llm-hdr",
       "toNode": "b1215-local-llm-c1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-1",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-2",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-3",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-e1",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-e2",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-e2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-e3",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-e3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-local-llm-c1",
+      "fromNode": "b1216-local-llm-hdr",
+      "toNode": "b1216-local-llm-c1",
       "fromSide": "bottom",
       "toSide": "top"
     }

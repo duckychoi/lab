@@ -4,7 +4,7 @@ type: domain
 domain: local-llm
 tags: [local-llm, edge-ai, slm, agent-memory, on-device]
 created: 2026-04-09
-updated: 2026-12-15
+updated: 2026-12-16
 sources: [XConf.md, ZGCM-1.md, MiniCPM5-2B.md, Qwen3.8-Flash-Next-NVFP4.md, Qwopus3.8-27B-Flash-GGUF.md, VoiceMem.md, Qwen3.8-27B-Uncensored-Aggressive-MTP-GGUF.md, Dont-Drop-Dropout.md, Tiel-Coder-35B-A3B-GGUF.md, Huihui-Qwen3.8-27B-abliterated-GGUF.md, openwhispr.md, kimi-k3-in-c.md, Spark-X2.5-4B.md, K2-Horizon-MoVA-36B-A4B.md, SAS.md, DeepSeek-V4.1-Flash.md, colibri.md, NeoHorse-1-4B.md, NeoHorse-1-9B.md, MiniCPM.md, DeepSeek-V4.1-Flash-Paper.md, Recurloop.md, ERNIE-5.5-Flash-Preview.md, Qwen4-35B-A3B.md, MiniCPM5-15B-A2.5B.md, agent-beacon.md, Strata.md, PaddleOCR-VL-1.8.md, granite-docling-v2-2b.md, basalt.md, MSA2.md, mirage.md, granite-docling-v2-500m.md, VisionPsy2-850M-GGUF.md, locally-uncensored.md, project-maya.md, Inkling-2-Mini-Base.md]
 ---
 
@@ -1025,3 +1025,9 @@ LoRA만 쓰거나 리플레이만 쓰는 구성은 **이 논문이 전부 실패
 🎯 **축**: **RAM에 두고 다시 방문한다** — [[project-maya]]는 MoE **추론** 오프로딩(전문가를 RAM에), [[NexTron]](ai-news 재분류)은 **학습** 쪽 오프로딩으로 같은 배치 양방향 도착 — [[MoE-오프로딩]] 신설. [[Inkling-2-Mini-Base]]는 가중치 **공유 루프**(12층×3) — [[ACE-Music]]·[[ZAYA1.5-8B-Diffusion]]와 함께 [[루프-트랜스포머]] 신설 3소스 충족.
 - 🆕 **[[project-maya]]** (★4,026 볼트 GitHub API 재확인 · MayaResearch) — RAM 상주 MoE 추론: **9개 전용 엔진**(모델별 커널), GLM-5.3 Maya-XS 170GB를 RAM 오프로딩으로 **149 tok/s**. 🏆 [[ktransformers]]·[[airllm]] 축의 2026-12 후속 — 오프로딩 추론이 "동작"에서 "전용 엔진 9개" 규모로. 🔴 벤치 수치는 자사 — 독립 재현 없음. actionable: 볼트 기기 스모크 등록(높음).
 - 🆕 **[[Inkling-2-Mini-Base]]** (thinkingmachines · Apache-2.0 · dl30 4,565 · ♥379 · API created **2026-12-09** — 볼트 HF API 실측 · 카드 전문 열람) — 24층 MoE(128/8)에 **중간 12층 가중치 3회 루프 공유** — 26.4B 총 · 5.4B 활성(1패스 3.4B) · 512K · ~20GB NVFP4/MXFP4(DGX Spark 1대). 🏆 **공식 베이스가 파생보다 2~3주 늦게 도착**(파생 GGUF 11-22 · Uncensored 11-24) — [[원본-파생-역전]] 시간축 반대 표본 · [[베이스모델-선공개]] 정석("파생이 베이스를 요구하면 제작사가 낸다" 공식화). 카드가 정직: **벤치 미공개 · 안전 사후학습 없음 · 챗봇 용도 금지 명시**([[자기제한-명시]]) — 용도는 페르소나 파인튜닝·해석가능성·도메인 전문화 원재료. 🔴 볼트 초기 표기 정정: 레포는 thinkingmachines(inklingai 아님 — HF API 확인).
+
+## 2026-12-16 배치 (12-16 자동수집 13 중 local-llm 3 — 볼트 재분류: 입력·기억·손 온디바이스 역할 분해)
+🎯 **축**: **온디바이스도 역할 분해** — 입력([[Handy]])·기억([[deja-vu]])·손([[Dexter-1-0.8B]])이 각각 독립 도구로 도착. 서버 쪽 역할 분해(ai-news 축)와 같은 방향, 다른 층.
+- 🆕 **[[Handy]]** (★42,791 재확인 · 당일 +159 · 12-16 트렌딩 1위 · Rust · MIT) — 온디바이스 STT(Silero VAD + Whisper/Parakeet 엔진 선택) — **입력단만**, LLM 호출 없는 로컬 전사. 🔴 WER 등 정량 수치 0 — ★4.2만은 채택 신호지 품질 증거가 아님([[스타-근거-비동행]]).
+- 🆕 **[[deja-vu]]** (★1,923 재확인 · 당일 +44 · Go · MIT · 12-14부터 3회째 후보 → **이행**) — **기억만**: 55종 세션 로그 FTS5 색인 · LLM 호출 0 · API 비용 0 · 18.6MB 단일 바이너리 — "후행 색인형"으로 [[에이전트-메모리-레이어]] 5번째 칸 신설. 🔴 hit@5 36/100 자사 벤치 한정([[한정어-탈락]]).
+- 🆕 **[[Dexter-1-0.8B]]** (dl30 1,572 · ♥518 · Apache-2.0 · SteelmanLabs) — **손만**: 0.8B VLA가 커서·키보드 원시연산(133ms/33ms) — 플래너의 손. Hcompany/Holo-3.1-0.8B 파인튜닝 · Stagehand 92.1%/$0.80/120초 vs Claude Code 92.0%/$1.24/378초(성공률 동률 — 차별점은 시간·비용). 🔴 GPU 시간 비용 미포함 · Mac 700ms+ 저하 자인. virattt/dexter(금융)와 동명이인([[동일대상-분리오판]]) · [[VLA]] "컴퓨터 사용 VLA" 칸.

@@ -10518,6 +10518,166 @@
       "width": 400,
       "height": 200,
       "color": "6"
+    },
+    {
+      "id": "b1216-ai-news-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-16 배치 ai-news 6 — 한 모델이 다 하지 않는다: clef-2(결정 전용 · Qwen4 백본 바이트 동일 · [[결정-모델]] 신설) · serena(읽기만 LSP MCP · ★32.3k) · DeepSeek-V4.1-Flash-1214(병렬 툴콜 · 파생 역전 1.48배 출시 4일) · AiSOC(조사=에이전트·승인=사람) + 평가 2종(AV-DuplexBench 2×2×2 · InnovatorVL-v2 하니스만 공개)",
+      "x": 60,
+      "y": 77640,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-1",
+      "type": "file",
+      "file": "wiki/sources/AiSOC.md",
+      "x": 60,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-2",
+      "type": "file",
+      "file": "wiki/sources/serena.md",
+      "x": 500,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-3",
+      "type": "file",
+      "file": "wiki/sources/AV-DuplexBench.md",
+      "x": 940,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-4",
+      "type": "file",
+      "file": "wiki/sources/InnovatorVL-v2.md",
+      "x": 1380,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-5",
+      "type": "file",
+      "file": "wiki/sources/DeepSeek-V4.1-Flash-1214.md",
+      "x": 1820,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-6",
+      "type": "file",
+      "file": "wiki/sources/clef-2.md",
+      "x": 2260,
+      "y": 77860,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-ai-news-e1",
+      "type": "file",
+      "file": "wiki/entities/DeepSeek.md",
+      "x": 60,
+      "y": 78080,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-e2",
+      "type": "file",
+      "file": "wiki/entities/Cloudflare.md",
+      "x": 500,
+      "y": 78080,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-e3",
+      "type": "file",
+      "file": "wiki/entities/Tencent.md",
+      "x": 940,
+      "y": 78080,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-e4",
+      "type": "file",
+      "file": "wiki/entities/Xiaomi.md",
+      "x": 1380,
+      "y": 78080,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-e5",
+      "type": "file",
+      "file": "wiki/entities/Qwen.md",
+      "x": 1820,
+      "y": 78080,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-ai-news-c1",
+      "type": "file",
+      "file": "wiki/concepts/결정-모델.md",
+      "x": 60,
+      "y": 78300,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1216-ai-news-c2",
+      "type": "file",
+      "file": "wiki/concepts/원본-파생-역전.md",
+      "x": 500,
+      "y": 78300,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1216-ai-news-c3",
+      "type": "file",
+      "file": "wiki/concepts/에이전트-메모리-레이어.md",
+      "x": 940,
+      "y": 78300,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1216-ai-news-c4",
+      "type": "file",
+      "file": "wiki/concepts/AI-에이전트-프레임워크.md",
+      "x": 1380,
+      "y": 78300,
+      "width": 400,
+      "height": 200,
+      "color": "6"
     }
   ],
   "edges": [
@@ -18950,6 +19110,111 @@
       "id": "e1215-ai-news-c4",
       "fromNode": "b1215-ai-news-hdr",
       "toNode": "b1215-ai-news-c4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-1",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-2",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-3",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-4",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-5",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-6",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-6",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-e1",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-e2",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-e2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-e3",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-e3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-e4",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-e4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-e5",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-e5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-c1",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-c1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-c2",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-c2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-c3",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-c3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-ai-news-c4",
+      "fromNode": "b1216-ai-news-hdr",
+      "toNode": "b1216-ai-news-c4",
       "fromSide": "bottom",
       "toSide": "top"
     }

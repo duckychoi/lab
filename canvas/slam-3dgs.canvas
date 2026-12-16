@@ -1739,6 +1739,86 @@
       "width": 400,
       "height": 200,
       "color": "5"
+    },
+    {
+      "id": "b1216-slam-3dgs-hdr",
+      "type": "text",
+      "text": "## 🆕 2026-12-16 배치 slam-3dgs 3 — 각자 한 층만: 360-JEPA(적응 · 업보트 118 데일리 1위 · 코드 미기재) · JiT-World(에이전트 생성 월드 · TencentARC · 초록 수치 0) · Touch-in-the-Loop(촉각 3시간척도 · Beihang · 게재 8일 후행 선정)",
+      "x": 60,
+      "y": 25285,
+      "width": 940,
+      "height": 160,
+      "color": "5"
+    },
+    {
+      "id": "b1216-slam-3dgs-1",
+      "type": "file",
+      "file": "wiki/sources/360-JEPA.md",
+      "x": 60,
+      "y": 25505,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-slam-3dgs-2",
+      "type": "file",
+      "file": "wiki/sources/JiT-World.md",
+      "x": 500,
+      "y": 25505,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-slam-3dgs-3",
+      "type": "file",
+      "file": "wiki/sources/Touch-in-the-Loop.md",
+      "x": 940,
+      "y": 25505,
+      "width": 400,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "b1216-slam-3dgs-e1",
+      "type": "file",
+      "file": "wiki/entities/Beihang-University.md",
+      "x": 60,
+      "y": 25725,
+      "width": 400,
+      "height": 200,
+      "color": "5"
+    },
+    {
+      "id": "b1216-slam-3dgs-c1",
+      "type": "file",
+      "file": "wiki/concepts/JEPA.md",
+      "x": 60,
+      "y": 25945,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1216-slam-3dgs-c2",
+      "type": "file",
+      "file": "wiki/concepts/월드모델.md",
+      "x": 500,
+      "y": 25945,
+      "width": 400,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "b1216-slam-3dgs-c3",
+      "type": "file",
+      "file": "wiki/concepts/VLA.md",
+      "x": 940,
+      "y": 25945,
+      "width": 400,
+      "height": 200,
+      "color": "6"
     }
   ],
   "edges": [
@@ -2790,6 +2870,55 @@
       "id": "e1215-slam-3dgs-e1",
       "fromNode": "b1215-slam-3dgs-hdr",
       "toNode": "b1215-slam-3dgs-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-1",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-2",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-3",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-e1",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-e1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-c1",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-c1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-c2",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-c2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1216-slam-3dgs-c3",
+      "fromNode": "b1216-slam-3dgs-hdr",
+      "toNode": "b1216-slam-3dgs-c3",
       "fromSide": "bottom",
       "toSide": "top"
     }
