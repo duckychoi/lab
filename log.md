@@ -6491,3 +6491,7 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 - **다음 배치 후보**: HF모델 — facebook/grog3d(746 · ♥422 · 비상업 라이선스) · fishaudio/realtime1-mini-thinker(638 · ♥223) · Sandflow/dust-research-v1-9b(12 · ♥152) · 보류 유지 BILGEM-AI/Bilge-9B-base(gated) · Ideogram 2종(gated) | HF논문 — Sage Evolve(25 · InternLM) · Finding scientific opportunities for AI(16) · Edge-Expert VLA(12) · Hierarchical Policy Learning for Dexterous Manipulation(12) · Delta-Softmax Attention(8) + 12-15 차순위(SENS 22 · Cheap to Adapt 19 · CAMEL 16 · BiSeek 10 · LoopServe 9) | GitHub — rasonyang/ai-native-callcenter(★987 — 1,000 미만 경계) · callstack/agent-device(트렌딩 미노출) | 재판정 대상 — 360-JEPA·JiT-World 코드 공개 확인 시(360°-JEPA 코드 미기재 · JiT-World 초록 수치 0)
 
 <!-- logged at 2026-12-16 09:48:56 -->
+
+## [2026-12-17 09:40] ingest | 대기 항목 없음 — 09:10~09:40 mtime 감시(20초 간격) 후에도 배치 미도착 · raw.md mtime 12-16 09:48 불변 · `^- URL:` 0 · `^- path:` 0
+
+<!-- logged at 2026-12-17 09:40:51 -->
