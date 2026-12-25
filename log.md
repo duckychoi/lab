@@ -6507,3 +6507,5 @@ ALFWorld 에서 Direct Prompting 은 **시뮬 성공률 97%** 로 Trace2Env(88%)
 
 
 ## [2026-12-24 09:12] ingest | 대기 항목 없음 — `^- URL:` 0 · `^- path:` 0 · raw.md mtime 12-16 09:48 불변
+
+## [2026-12-25 09:12] ingest | 대기 항목 없음 — `^- URL:` 0 · `^- path:` 0 · raw.md mtime 12-16 09:48 불변
